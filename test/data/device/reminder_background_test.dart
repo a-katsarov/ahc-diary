@@ -294,6 +294,17 @@ void main() {
     // От Android 15 краен срок нула хвърля грешка при създаването.
     expect(work, isNot(contains('setOverrideDeadline')));
 
+    // Убит процес: алармата пробва веднъж и отпада само щом работата свърши.
+    expect(receiver, contains('if (!retry) retryLater(app, catchUp, limit + RETRY_MS)'));
+    expect(
+      work,
+      matches(RegExp(r'cancelRetry\(this\)\s+jobFinished\(params, false\)')),
+    );
+    expect(
+      RegExp(r'fun stop\(\) \{.*?\n    \}', dotAll: true).firstMatch(work)![0],
+      isNot(contains('onDone')),
+    );
+
     // За пропуснатите се казва само след рестарт и при друг час.
     final catchUp = {
       for (final m in RegExp(r'(\w+)"? to (true|false)').allMatches(receiver))

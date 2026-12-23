@@ -39,7 +39,12 @@ internal class ReminderWork(context: Context, catchUp: Boolean, private val onDo
             .setMethodCallHandler { call, result ->
                 if (call.method == "done") {
                     result.success(null)
-                    main.post(::stop)
+                    main.post {
+                        if (!isDone) {
+                            stop()
+                            onDone()
+                        }
+                    }
                 } else {
                     result.notImplemented()
                 }
@@ -54,11 +59,11 @@ internal class ReminderWork(context: Context, catchUp: Boolean, private val onDo
         )
     }
 
+    /** Прекъсва я, без да я брои за свършена. */
     fun stop() {
         if (isDone) return
         isDone = true
         engine.destroy()
-        onDone()
     }
 }
 
@@ -69,7 +74,10 @@ class ReminderJob : JobService() {
 
     override fun onStartJob(params: JobParameters): Boolean {
         val catchUp = params.extras.getInt(CATCH_UP) == 1
-        work = ReminderWork(this, catchUp) { jobFinished(params, false) }
+        work = ReminderWork(this, catchUp) {
+            ReminderReceiver.cancelRetry(this)
+            jobFinished(params, false)
+        }
         return true
     }
 

@@ -121,11 +121,34 @@ class OpenedArchivePage extends ConsumerWidget {
 }
 
 /// На „Днес“: архивът е дошъл по време на пристъп или на друго внасяне и чака.
-class OpenedArchiveCard extends ConsumerWidget {
+class OpenedArchiveCard extends ConsumerStatefulWidget {
   const OpenedArchiveCard({super.key});
 
+  static final _built = <BuildContext>[];
+
+  /// Последно построената карта, за да се покаже, ако е под видимата част. Без
+  /// GlobalKey: докато екраните се сменят, „Днес“ може да е построен два пъти.
+  static BuildContext? get onToday => _built.lastOrNull;
+
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<OpenedArchiveCard> createState() => _OpenedArchiveCardState();
+}
+
+class _OpenedArchiveCardState extends ConsumerState<OpenedArchiveCard> {
+  @override
+  void initState() {
+    super.initState();
+    OpenedArchiveCard._built.add(context);
+  }
+
+  @override
+  void dispose() {
+    OpenedArchiveCard._built.remove(context);
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
     final l10n = context.l10n;
     if (ref.watch(openedArchiveProvider) == null) {
       if (!ref.watch(archiveCopyingProvider)) return const SizedBox.shrink();
@@ -150,10 +173,14 @@ class OpenedArchiveCard extends ConsumerWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          CardTitle(
-            l10n.settingsArchiveWaiting,
-            icon: isLargeText(context) ? null : Icons.download_outlined,
-            tone: BadgeTone.leaf,
+          // На „Днес“ няма друго съобщение за екранния четец.
+          Semantics(
+            liveRegion: true,
+            child: CardTitle(
+              l10n.settingsArchiveWaiting,
+              icon: isLargeText(context) ? null : Icons.download_outlined,
+              tone: BadgeTone.leaf,
+            ),
           ),
           Text(l10n.settingsArchiveWaitingBody),
           const SizedBox(height: 12),

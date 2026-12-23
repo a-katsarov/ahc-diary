@@ -208,12 +208,33 @@ class _DeviceGateState extends ConsumerState<DeviceGate>
       }.contains,
     );
     if (importing || await isEpisodeRunning(ref)) {
-      if (mounted) showMessage(context, context.l10n.settingsArchiveLater);
+      if (mounted) await _tellWaiting();
       return;
     }
     if (mounted) {
       unawaited(widget.router.push(SettingsRoutes.openedArchive));
     }
+  }
+
+  /// На „Днес“ самата карта е съобщението: друго отдолу би закрило бутоните ѝ.
+  Future<void> _tellWaiting() async {
+    // Картата се строи в следващия кадър.
+    await WidgetsBinding.instance.endOfFrame;
+    if (!mounted) return;
+    final router = widget.router;
+    final card = OpenedArchiveCard.onToday;
+    // Прозорец върху „Днес“ също я закрива.
+    if (card == null ||
+        !card.mounted ||
+        router.canPop() ||
+        router.routerDelegate.currentConfiguration.last.matchedLocation !=
+            TodayRoutes.today) {
+      showMessage(context, context.l10n.settingsArchiveLater);
+      return;
+    }
+    // „Файлът се отваря“ може още да стои.
+    ScaffoldMessenger.of(context).hideCurrentSnackBar();
+    card.findRenderObject()?.showOnScreen();
   }
 
   /// Вече предложеният архив.

@@ -34,6 +34,8 @@ check() { local text=$1; shift; if "$@" >/dev/null 2>&1; then ok "$text"; else n
 # --- екранът
 dump() { # екранът като XML; няколко опита, защото анимация го проваля
   local wait_at
+  # Без това при неуспех остава предишният екран и проверката съди по него.
+  echo '<hierarchy/>' > "$D/u.xml"
   for _ in 1 2 3 4 5 6; do
     adb shell rm -f /sdcard/u.xml
     adb shell uiautomator dump /sdcard/u.xml 2>/dev/null | grep -q dumped || { sleep 2; continue; }
@@ -58,7 +60,7 @@ P
 }
 # При един профил името не е на „Днес“, а в спешната карта.
 whole() { press '^Emergency card' 4 && awaits $mark; local found=$?; adb shell input keyevent 4; sleep 2; return $found; }
-hides() { ! sees "$1"; }
+hides() { ! sees "$1" && grep -q '<node' "$D/u.xml"; } # непрочетен екран не е доказателство
 place() { python3 -I - "$1" "$D/u.xml" <<'P'
 import re, sys, xml.etree.ElementTree as E
 for n in E.parse(sys.argv[2]).iter('node'):
@@ -154,7 +156,7 @@ test_install() {
   adb logcat -b all -c
   start 10; shot purvo-otvaryane
   check "първото отваряне пита за профил" awaits 'Add a profile'
-  press 'Add a profile$' 3; fields $mark 5 6 2020; press '^Save$' 2
+  press 'Add a profile$' 3; fields $mark 5 6 2020; press '^Save( and continue)?$' 2
   adb exec-out screencap -p > "$D/out/saobshtenie.png"; shot profil
   check "съобщението има бутон за затваряне" grep -qE '(content-desc|text)="(Close|Dismiss)' "$D/u.xml"
   # След първия профил идва настройката стъпка по стъпка.
@@ -180,7 +182,7 @@ test_install() {
 
 alarms() { adb shell dumpsys -t 60 alarm | grep -cE "^ *RTC_WAKEUP.*$pkg"; }
 all_set() { # всичките напомняния: по две за 14 дни и двете „скоро спират“
-  local count end=$((SECONDS + 120))
+  local count end=$((SECONDS + ${2:-120}))
   while [ $SECONDS -lt $end ]; do count=$(alarms); [ "$count" -ge 28 ] && break; sleep 5; done
   echo "      $1: $count" >&3; [ "$count" -ge 28 ]
 }
@@ -232,17 +234,22 @@ review() { # review секунди: стига до паролата
 }
 test_archive() {
   cp "$source/test/data/backup/fixtures/archive-v1.diary" "$D/proba.diary"
+  # От root правото за четене не се предава и дневникът с право отказва файла.
+  adb unroot >/dev/null 2>&1; sleep 3
   stop; adb logcat -b crash -c; open_archive "$D/proba.diary"; review 90; shot arhiv-spryano
   check "спряно приложение: пита за паролата на архива" awaits 'Backup password'
   check "показва името на файла" awaits 'proba.diary'
   fields wrong-password-123
   press '^Open$' 8; shot arhiv-greshna-parola
   check "грешна парола: остава на екрана" awaits 'Backup password'
-  adb shell input keyevent 4; sleep 3
+  # Първото „Назад“ може само да скрие клавиатурата.
+  adb shell input keyevent 4; sleep 3; sees 'Backup password' && { adb shell input keyevent 4; sleep 3; }
   check "след „Назад“ няма копие" no_copies
   # Чакащ архив, отказан от „Днес“.
   awaits 'Episode (now|in progress)'; sees 'Episode in progress' || { press 'Episode now' 6; adb shell input keyevent 4; sleep 3; }
   open_archive "$D/proba.diary"; check "при текущ пристъп чака на „Днес“" awaits 'A backup is waiting'
+  # Съобщението долу покрива бутона, докато не изчезне.
+  for _ in $(seq 15); do sees 'waiting in Today' || break; sleep 1; done
   press 'Do not import' 4; check "след „Do not import“ няма копие" no_copies
   check "няма срив" calm
 }
@@ -277,16 +284,20 @@ test_import() {
   done
 }
 
+step() { grep -oE 'Step [0-9]+ of' "$D/u.xml" | head -1 | grep -oE '[0-9]+'; }
 test_setup() { # началната настройка докрай, на нов дневник
   adb shell pm clear $pkg >/dev/null; adb logcat -b crash -c; start 10
   press 'Add a profile$' 3; fields $mark 5 6 2020; press '^Save' 4
-  local step
-  for step in $(seq 14); do
-    awaits 'Finish later|Go to' || break
-    shot nastroyka-$step
-    sees '^Go to' && break
-    if sees '^Takes nothing$'; then press '^Takes nothing$' 2; fi
-    press '^(Next|Skip|Continue|Done)$' 3
+  local before now
+  for _ in $(seq 14); do
+    awaits 'Step [0-9]+ of|^Go to' || break
+    now=$(step); sees '^Go to' && { shot nastroyka-gotovo; break; }
+    shot nastroyka-$now; echo "      стъпка $now: $(texts | cut -c1-90)"
+    before=$now
+    # „Takes nothing“ сам води напред.
+    if sees '^Takes nothing$'; then press '^Takes nothing$' 2; else press '^(Next|Skip)$' 2; fi
+    for _ in $(seq 15); do dump; now=$(step); [ "$now" != "$before" ] && break; sleep 2; done
+    [ "$now" = "$before" ] && { no "стъпка $before не продължава"; break; }
   done
   check "настройката стига до края" awaits '^Go to'
   press '^Go to' 5; check "и води в „Днес“" awaits 'Episode now'
@@ -296,17 +307,24 @@ test_setup() { # началната настройка докрай, на нов
 }
 
 test_job() { # работа, която не се събира във времето на приемника
-  adb root >/dev/null; sleep 3; adb logcat -b crash -c; stop; icon 8; home; sleep 5
-  adb shell am kill $pkg; sleep 2
-  # Висок приоритет: 8 секунди. Процесът се спира за малко, за да не стигнат.
-  adb shell am broadcast -n $pkg/.ReminderReceiver -a android.intent.action.BOOT_COMPLETED -f 0x10000000 >/dev/null 2>&1 &
-  local id end=$((SECONDS + 20))
-  while [ $SECONDS -lt $end ]; do id=$(adb shell pidof $pkg | tr -d '\r'); [ -n "$id" ] && break; done
-  adb shell kill -STOP $id; sleep 12; adb shell kill -CONT $id; wait %% 2>/dev/null; sleep 45
-  adb shell dumpsys jobscheduler > "$D/out/zadachi.txt"
-  grep -a "ReminderJob" "$D/out/zadachi.txt" | head -5 | cut -c1-160
-  check "работата е поета от задачата" grep -aq "ReminderJob" "$D/out/zadachi.txt"
-  check "и всички напомняния са насрочени" all_set "след задачата"
+  adb root >/dev/null; sleep 3; adb logcat -b crash -c
+  local dir=/data/data/$pkg/files/diary/reminders taken=1 before
+  # Принудително спряно: нито една аларма. 0x20 го буди, 0x10000000 дава 8 секунди.
+  stop; sleep 2; echo "      преди: $(alarms)"
+  # Празна ключалка се чака 20 секунди, тоест повече от времето на приемника.
+  adb shell "rm -f $dir/lock; : > $dir/lock; chown \$(stat -c %u:%g $dir) $dir/lock"
+  adb shell am broadcast -n $pkg/.ReminderReceiver -a android.intent.action.BOOT_COMPLETED -f 0x10000020 >/dev/null 2>&1 &
+  for _ in $(seq 18); do
+    adb shell dumpsys jobscheduler > "$D/out/zadachi.txt"
+    grep -aq "JOB #.*$pkg/.ReminderJob" "$D/out/zadachi.txt" && { taken=0; break; }; sleep 1
+  done
+  grep -a "$pkg/.ReminderJob" "$D/out/zadachi.txt" | head -3 | cut -c1-150
+  check "работата е поета от задачата" [ $taken = 0 ]
+  # И ако Android спре процеса, преди да е насрочил нещо, задачата я прави отначало.
+  adb shell "kill -9 \$(pidof $pkg)"; before=$(alarms); echo "      след убития процес: $before"
+  check "процесът е спрян, преди да е насрочил" [ "$before" = 0 ]
+  # Резервната аларма е неточна: до около две минути след началото.
+  check "и всички напомняния са насрочени, без отваряне" all_set "след задачата" 180
   adb unroot >/dev/null; sleep 3; check "няма срив" calm
 }
 
@@ -322,6 +340,8 @@ test_icon() { # снимките се гледат с очи
   adb root >/dev/null; sleep 3
   for language in bg-BG en-US; do
     adb shell "setprop persist.sys.locale $language; stop; start"; sleep 5; booted; home; shot ime-$language
+    # Името се гледа на снимката: часовникът се движи и текстът на списъка понякога не се чете.
+    adb shell input swipe 540 1900 540 500 300; sleep 4; shot spisak-$language; home
   done
   # Тематичните икони на Pixel Launcher.
   adb root >/dev/null; sleep 3
@@ -392,15 +412,15 @@ test_intents() {
   adb unroot >/dev/null 2>&1; sleep 3; adb logcat -b crash -c; stop
   local open="-n $pkg/.OpenArchiveActivity" refused='did not hand over the file'
   adb shell am start -a android.intent.action.VIEW -t application/octet-stream \
-    -d content://com.android.contacts/contacts/1 $open >/dev/null 2>&1; sleep 9; shot bez-pravo
+    -d content://com.android.contacts/contacts/1 $open >/dev/null 2>&1; sleep 9; review 10; shot bez-pravo
   check "адрес без право: обяснява, че файлът не е даден" awaits "$refused"
   stop
   adb shell am start -a android.intent.action.VIEW -d file:///data/data/$pkg/files/diary/diary.db \
-    $open >/dev/null 2>&1; sleep 9; shot fail
+    $open >/dev/null 2>&1; sleep 9; review 10; shot fail
   check "file:// към базата се отказва" awaits "$refused"
   stop
   adb shell am start -a $pkg.OPEN_ARCHIVE -d content://$pkg.flutter.share_provider/cache/x \
-    -n $pkg/.MainActivity >/dev/null 2>&1; sleep 9; shot sobstven
+    -n $pkg/.MainActivity >/dev/null 2>&1; sleep 9; review 10; shot sobstven
   check "адрес на самото приложение се отказва" awaits "$refused"
   adb shell am startservice -n $pkg/.QuickRecordTile 2>&1 | grep -qiE "error|exception|denial|requires" &&
     ok "плочката не се пуска отвън" || no "плочката не се пуска отвън"
@@ -418,7 +438,9 @@ test_share() { # споделяне и печат, оставени отворе
   local kind button
   for kind in share print; do
     [ $kind = share ] && button='Share the PDF' || button='Print or save as PDF'
-    stop; icon 8; enter_pin 6
+    # Код, въведен преди системния прозорец, се губи и дневникът остава заключен.
+    stop; icon 8; awaits "Confirm that it is you"; sleep 3; enter_pin 6
+    awaits '^Reports' || { no "$kind: кодът отключва дневника"; continue; }
     press '^Reports' 3; press "Doctor's report" 5; press "$button" 14; shot $kind-otvoreno
     front | grep -q "$pkg" && no "$kind: прозорецът на Android се отвори" || ok "$kind: прозорецът на Android се отвори"
     home; icon; shot $kind-ikona

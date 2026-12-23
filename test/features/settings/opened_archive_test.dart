@@ -3,6 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // This program comes with ABSOLUTELY NO WARRANTY. See LICENSE and LICENSE-EXCEPTIONS.md.
 
+import 'dart:async';
 import 'dart:io';
 import 'dart:typed_data';
 
@@ -17,6 +18,9 @@ import 'package:ahc_diary/features/backup/import_page.dart';
 import 'package:ahc_diary/features/children/children_routes.dart';
 import 'package:ahc_diary/features/settings/lock_page.dart';
 import 'package:ahc_diary/features/settings/opened_archive.dart';
+import 'package:ahc_diary/features/settings/settings_routes.dart';
+import 'package:ahc_diary/features/today/today_page.dart';
+import 'package:ahc_diary/features/today/today_routes.dart';
 import 'package:ahc_diary/widgets/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -143,12 +147,85 @@ void main() {
     phone.arrive(archive());
     await settle(tester);
     expect(find.byType(ImportPage), findsNothing);
-    expect(find.text('The backup is waiting in Today.'), findsOneWidget);
     expect(find.text('A backup is waiting'), findsOneWidget);
-    await tester.ensureVisible(find.text('Review'));
     await tester.tap(find.text('Review'));
     await settle(tester);
     expect(find.text('File: архив.diary'), findsOneWidget);
+  });
+
+  final later = find.text('The backup is waiting in Today.');
+
+  testWidgets('на „Днес“ картата се вижда и нищо не закрива бутоните', (
+    tester,
+  ) async {
+    final semantics = tester.ensureSemantics();
+    // Нисък екран: картата е под видимата част.
+    final diary = await open(tester, size: const Size(390, 520));
+    await diary.addEpisode(('2026-12-22', '14:00'), null);
+    phone.startCopying();
+    await settle(tester);
+    await tester.pump(const Duration(seconds: 1));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.byType(SnackBar), findsOneWidget);
+    phone.arrive(archive());
+    await settle(tester);
+    expect(later, findsNothing);
+    expect(find.byType(SnackBar), findsNothing);
+    expect(
+      tester.getSemantics(find.text('A backup is waiting')),
+      isSemantics(label: 'A backup is waiting', isLiveRegion: true),
+    );
+    // Превъртяно е само до картата.
+    expect(
+      Scrollable.of(tester.element(find.byType(OpenedArchiveCard)))
+          .position
+          .pixels,
+      greaterThan(0),
+    );
+    expect(find.text('Review').hitTestable(), findsOneWidget);
+    await tester.tap(find.text('Do not import').hitTestable());
+    await settle(tester);
+    expect(find.text('A backup is waiting'), findsNothing);
+    semantics.dispose();
+  });
+
+  testWidgets('на друг екран по време на пристъп съобщението остава', (
+    tester,
+  ) async {
+    final diary = await open(tester);
+    await diary.addEpisode(('2026-12-22', '14:00'), null);
+    for (final show in [
+      () => diary.go(SettingsRoutes.settings),
+      () async {
+        await diary.go(TodayRoutes.today);
+        await diary.push(ChildrenRoutes.add);
+      },
+    ]) {
+      await show();
+      phone.arrive(archive());
+      await settle(tester);
+      expect(find.byType(ImportPage), findsNothing);
+      expect(later, findsOneWidget);
+      await tester.pump(const Duration(seconds: 15));
+      await tester.pumpAndSettle();
+      expect(later, findsNothing);
+    }
+  });
+
+  testWidgets('и под прозорец върху „Днес“', (tester) async {
+    final diary = await open(tester);
+    await diary.addEpisode(('2026-12-22', '14:00'), null);
+    await settle(tester);
+    unawaited(
+      showDialog<void>(
+        context: tester.element(find.byType(TodayPage)),
+        builder: (_) => const AlertDialog(title: Text('Прозорец')),
+      ),
+    );
+    await settle(tester);
+    phone.arrive(archive());
+    await settle(tester);
+    expect(later, findsOneWidget);
   });
 
   testWidgets('отказаният от „Днес“ се изтрива', (tester) async {
