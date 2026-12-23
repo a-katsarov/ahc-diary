@@ -1,0 +1,47 @@
+AHC Diary is an offline diary for people with alternating hemiplegia of childhood (AHC) and their families, at any age. AHC is a rare neurological condition with recurring episodes of paralysis or dystonia.
+
+At an appointment patients and their families are asked what happened, when, and what was going on before it. Write it down when it happens, then view your records by date and share them with the doctor.
+
+WHAT YOU CAN RECORD
+
+• Episodes: start one with a tap, or add a past one. Note the type, the affected parts of the body, severity and what was given.
+• The day as a whole: weakness or stiffness, sleep, mood, walking, speech, eating and possible triggers that you choose.
+• A video of an episode (up to 3 minutes) and photos of medicine packages, kept encrypted in the app.
+• If you turn them on: symptoms, measurements, skills, tests, procedures and doctor visits.
+• Medicines, supplements and other care from the treatment plan, each dose as you give it, and a history of changes. You enter every name, amount and unit yourself.
+• Several profiles, for example for more than one person in a family.
+
+VIEW AND SHARE
+
+• A calendar, a timeline and a view of each day.
+• A report for the doctor that you can print or share as PDF.
+• An emergency card with the information you entered, in English or Bulgarian.
+• Export to Excel and CSV.
+• Password-encrypted backups. A backup from another phone, for example a family member's, can be merged into your diary.
+• Doctor mode: a doctor imports a backup you give them and can only read it.
+
+ON YOUR PHONE
+
+• Optional reminders for the daily entry, medicines and backups.
+• A quick button and a home screen widget to note the start of an episode.
+• Optional lock with fingerprint, face, phone code or a PIN.
+• Light and dark theme. English and Bulgarian.
+
+YOUR DATA
+
+The diary stays on your phone, in an encrypted database; a few files with settings and technical data are not encrypted. There is no account, server, advertising or analytics, and the released Android app has no internet permission. Data leaves the phone when you save, print, share or send it yourself.
+
+PDF, Excel and CSV files are not encrypted. If you lose the phone, only a backup you made can bring your records back. A forgotten backup password cannot be recovered.
+
+NOT A MEDICAL DEVICE
+
+This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not judge whether a medicine works and does not calculate doses. It does not replace the doctor. Discuss every change in treatment with the doctor. In an emergency, follow the doctor's plan and call 112 or your local emergency number.
+
+FREE SOFTWARE
+
+GNU General Public License, version 3 or later, with an additional permission for application stores. It comes with absolutely no warranty.
+Source code: https://github.com/a-katsarov/ahc-diary
+
+FEEDBACK
+
+Write to diary@ahcbg.org or use Feedback in the app. Please do not send names, health details, backups or screenshots of the diary.

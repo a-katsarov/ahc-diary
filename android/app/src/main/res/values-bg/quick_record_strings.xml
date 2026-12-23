@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="quick_record_episode">Пристъп сега</string>
+    <string name="quick_record_description">Записва началото на пристъп с едно докосване</string>
+
+    <string name="quick_record_daily">Дневен запис</string>
+    <string name="quick_record_undo">Отмени</string>
+    <string name="quick_record_child">%1$d</string>
+    <string name="quick_record_child_spoken">номер %1$d</string>
+    <string name="quick_record_running">Тече пристъп</string>
+    <string name="quick_record_since">от %1$s</string>
+    <string name="quick_record_saved">Записано %1$s</string>
+    <string name="quick_record_new">Нов пристъп</string>
+    <string name="quick_record_later">Изборът после</string>
+    <string name="quick_record_failed">Не е записано. Отворете приложението.</string>
+    <string name="quick_record_setup">Отворете приложението, за да започнете</string>
+    <string name="quick_record_undo_label">Отмени пристъпа от %1$s</string>
+</resources>

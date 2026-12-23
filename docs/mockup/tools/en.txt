@@ -1,0 +1,1513 @@
+Автоматична оценка на лекарството вероятно би направила приложението медицинско изделие в ЕС. И таблицата „преди и след“ трябва да мине през юрист.⇒Automatically judging a medicine would probably make the app a medical device in the EU. The before-and-after table also needs a lawyer's review.
+Ако е минал, натиснете „Пристъпът свърши“. Ако се върне след няколко минути, продължете този запис.⇒If it has passed, tap “Episode ended”. If it returns within minutes, continue this record.
+Ако не помните, оставете го така.⇒If you don't remember, leave it as it is.
+Ако сте дали различно количество, записва се реално даденото, а планът остава.⇒If you gave a different amount, what you actually gave is recorded and the plan stays the same.
+Алергии⇒Allergies
+Алтернираща хемиплегия (AHC)⇒Alternating Hemiplegia of Childhood (AHC)
+Анестезия⇒Anaesthesia
+Архив и експорт⇒Backup and export
+Архив от #⇒Backup from #
+Архив от „Татко“, #⇒Backup from “Dad”, #
+Архив, Excel и CSV⇒Backup, Excel and CSV
+Без втора доза вкъщи⇒No second dose at home
+без лекуващия невролог.⇒without the treating neurologist.
+Без нея файлът не може да се отвори от никого.⇒Without it nobody can open the file.
+Бележка⇒Note
+болест⇒illness
+Болест, температура⇒Illness, fever
+Боли⇒In pain
+Брой⇒Count
+Брой пристъпи⇒Episodes
+Броят се само попълнените дни. Фактори с по-малко от # дни не се показват.⇒Only completed days are counted. Factors with fewer than # days are not shown.
+Бутонът с луната сменя дневен и нощен режим.⇒The moon button switches between light and dark mode.
+бърз запис без отваряне⇒quick entry without opening the app
+Валидирана дневна скала за AHC не намерихме. Степените тук са наше предложение и трябва да се проверят с родители и невролог.⇒We found no validated daily scale for AHC. The levels here are our proposal and need checking with parents and a neurologist.
+в бузата⇒in the cheek (buccal)
+В дните с това: пристъп в⇒On days with this: an episode on
+В дните с това: скованост в⇒On days with this: stiffness on
+В дните с това: слабост в⇒On days with this: weakness on
+В останалите дни: пристъп в⇒On other days: an episode on
+В останалите дни: скованост в⇒On other days: stiffness on
+В останалите дни: слабост в⇒On other days: weakness on
+Вече ги имате⇒Already here
+Вече е записан. Всичко отдолу може да се пропусне.⇒Already saved. Everything below can be skipped.
+Вечер⇒Evening
+вечер⇒evening
+Вид⇒Type
+Видео⇒Video
+Вие: #, #, дистония, # мин⇒You: #, #, dystonia, # min
+Татко: #, #, дистония, # мин⇒Dad: #, #, dystonia, # min
+Виктор⇒Victor
+Витамин D⇒Vitamin D
+Включено⇒On
+В мокъпа може да остане празно⇒Can stay empty in this mockup
+В мокъпа не се създава файл (архив). В приложението тук се отваря менюто за споделяне.⇒The mockup does not create a file. In the app, the share sheet opens here.
+В мокъпа не се създава файл (csv). В приложението тук се отваря менюто за споделяне.⇒The mockup does not create a file. In the app, the share sheet opens here.
+В мокъпа не се създава файл (xlsx). В приложението тук се отваря менюто за споделяне.⇒The mockup does not create a file. In the app, the share sheet opens here.
+Внасяне⇒Import
+Внасяне и сливане⇒Import and merge
+Внасяне на файл⇒Import a file
+В началото на пристъпа⇒At the start of an episode
+Внеси архив на пациент⇒Import a patient's backup
+Внеси # записа⇒Import # records
+в носа⇒in the nose (nasal)
+в # от тях не е имало нито един пристъп⇒# of them had no episode at all
+В #, преди⇒At #, elapsed
+Времева линия⇒Timeline
+Всеки ден е отделна черта. Плегията и дистонията са поотделно, състоянието извън пристъпите е на свои редове, а промените, болестите и пътуванията са на същата ос.⇒Each day is its own bar. Plegia and dystonia are separate, the state between episodes has its own rows, and treatment changes, illness and travel share the same axis.
+Всеки, който го получи, може да го прочете.⇒Anyone who receives it can read it.
+Всички профили⇒All profiles
+Всички са записани⇒All are recorded
+Всичко⇒Everything
+Всичко е дадено⇒Everything was given
+всичко е дадено⇒everything was given
+всичко, и изтритите записи, и старите версии; с парола; може да се внесе обратно⇒everything, also deleted entries and old versions; with a password; can be imported back
+Всяка промяна на доза, старт и спиране се вижда на времевата линия.⇒Every dose change, start and stop appears on the timeline.
+Всяко докосване се пази веднага. Може да спрете по всяко време.⇒Every tap is saved at once. You can stop at any time.
+Факторите се избират за всеки профил.⇒Factors are chosen for each profile.
+Втора доза само по указание на лекаря⇒Second dose only if the doctor says so
+Вчера⇒Yesterday
+Въведете какво сте дали.⇒Enter what you gave.
+Въведете точно каквото е предписано или пише на опаковката. Приложението не изчислява и не проверява дози.⇒Enter exactly what was prescribed or is printed on the pack. The app does not calculate or check doses.
+Възможни повторения⇒Possible duplicates
+Вълнение, стрес⇒Excitement, stress
+Въпроси след пристъпа⇒Questions after the episode
+Върни примерните данни⇒Reset sample data
+Говор⇒Speech
+говорете с лекаря. При някои лекарства внезапното спиране е рисково.⇒talk to the doctor. Stopping some medicines suddenly is risky.
+Горе се избира какво да се вижда: пристъпи, слабост или скованост през деня.⇒Choose at the top what to show: episodes, weakness or stiffness through the day.
+Горещо или студено⇒Hot or cold
+Готово⇒Done
+Готово.⇒Done.
+гърч⇒seizure
+Гърч⇒Seizure
+Гърч, друго⇒Seizure, other
+гърч над # минути, посиняване или спиране на дишането: звънете на #.⇒seizure over # minutes, turning blue or not breathing: call #.
+Да⇒Yes
+да, възможен е продължителен гърч⇒yes, prolonged seizures possible
+Дадено⇒Given
+дадено в # от # попълнени дни⇒given on # of # completed days
+още няма приеми⇒no doses recorded yet
+# дадени досега⇒# given so far
+Дадох нещо за пристъпа⇒Gave something for it
+Дадох различно количество⇒I gave a different amount
+Да, един е⇒Yes, the same
+Дай⇒Give
+Далеч от открит огън, цигари и печки.⇒Keep away from open flames, cigarettes and stoves.
+Дали помага, не е изследвано.⇒Whether it helps has not been studied.
+Дата⇒Date
+Двама водят отделно и обединяват файловете.⇒Two people keep separate diaries and merge the files.
+двете страни⇒both sides
+Двете страни⇒Both sides
+движи, но по-слабо⇒moves, but weaker
+Двустранни: #. Свършили до # мин: # от #. Най-дълъг с известна продължителност: # ч # мин. С дадена помощ: #.⇒Both sides: #. Ended within # min: # of #. Longest of known duration: # h # min. With help given: #.
+Дебит, л/мин⇒Flow, L/min
+Делът на пристъпите до # минути е крайната точка на френското изпитване с кислород (OXYTAHANE).⇒The share of episodes ending within # minutes is the primary endpoint of the French oxygen trial (OXYTAHANE).
+Денонощието⇒The 24 hours
+Денят⇒The day
+Денят дотук⇒The day so far
+Денят е записан.⇒The day is saved.
+Денят се вижда като # часа с отделни редове за плегия, дистония и гърч, защото често се застъпват.⇒The day is shown as # hours with separate rows for plegia, dystonia and seizure, because they often overlap.
+десен крак⇒right leg
+Профил⇒Profile
+Диазепам⇒Diazepam
+Диета, храна⇒Diet, food
+Дистонично състояние⇒Dystonic state
+Дистония⇒Dystonia
+дистония⇒dystonia
+Дневен запис⇒Daily entry
+Дневник⇒Diary
+за AHC⇒for AHC
+Дневник за сън с widget е попълван в # % от случаите срещу # % без него.⇒A sleep diary with a widget was completed # % of the time, versus # % without one.
+Днес⇒Today
+Днес, # декември⇒Today, # December
+Днес: един голям бутон⇒Today: one big button
+Днес сутринта⇒This morning
+дни без пристъп⇒days without an episode
+Дни в периода⇒Days in period
+Дни с болест⇒Days with illness
+дни с пристъп⇒days with an episode
+Дни с пристъп⇒Days with an episode
+Дни с пропуснат прием⇒Days with a missed dose
+Дни с пътуване⇒Travel days
+Добави лечение⇒Add treatment
+Добави минал пристъп⇒Add a past episode
+Добавка⇒Supplement
+Добавяне⇒Add treatment
+Доза за едно даване⇒Amount per dose
+Докато беше буден⇒While awake
+Докоснете графиката, за да видите ден.⇒Touch the chart to see a day.
+Докоснете ден, за да го отворите.⇒Tap a day to open it.
+Докоснете профил, за да отворите отчета.⇒Tap a profile to open the report.
+Докоснете промяна, за да видите записаното # седмици преди и след нея.⇒Tap a change to see what was recorded # weeks before and after it.
+Докоснете ред, за да промените дозата, часа или начина на даване.⇒Tap a row to change the dose, time or route.
+д-р Примерова⇒Dr Sample
+Други формати⇒Other formats
+друг метод⇒other measure
+Друг метод⇒Other measure
+друго⇒other
+Друго⇒Other
+Думите „причина“ и „отключи“ не се използват.⇒The words “cause” and “triggered” are never used.
+дясна половина⇒right side
+Дясна половина⇒Right side
+дясна ръка⇒right arm
+дясно⇒right
+Един и същ пристъп ли е?⇒Is this the same episode?
+една страница, за печат или PDF⇒one page, to print or save as PDF
+Едно на ден. Не идва, ако денят вече е попълнен.⇒Once a day. Skipped if the day is already complete.
+Език⇒Language
+Екрани⇒Screens
+Експорт⇒Export
+Епизоди с намалено съзнание без промени в ЕЕГ има при # от # пациенти. Затова само по вида не може да се каже дали е гърч.⇒Spells of reduced awareness without EEG changes occurred in # of # patients. So appearance alone cannot tell whether it is a seizure.
+Епилепсия⇒Epilepsy
+Епилепсия, не AHC.⇒Epilepsy, not AHC.
+Забравената парола не се възстановява.⇒A forgotten password cannot be recovered.
+Заварих така⇒Found like this
+„Заварих така“ пази, че началото не е видяно.⇒“Found like this” records that nobody saw it start.
+За всеки фактор се показват дните с него и дните без него, в брой, а не в проценти.⇒For each factor you see days with it and days without it, as counts, not percentages.
+За данните на този телефон отговаря лекарят. Пациент се изтрива изцяло с едно действие.⇒The doctor is responsible for the data on this phone. A patient can be fully deleted in one action.
+за други програми⇒for other software
+за екипа на # и анестезиолога⇒for the # crew and the anaesthetist
+За кислорода има изпитване, OXYTAHANE: # участници, # л/мин за # минути, приключило през март # г.⇒Oxygen has been tested in a trial, OXYTAHANE: # participants, # L/min for # minutes, completed in March #.
+заключване, напомняне, фактори⇒lock, reminder, factors
+Заключен екран⇒Lock screen
+За кого⇒For
+За колко минути⇒Minutes
+За нощни и пропуснати пристъпи.⇒For night-time and missed episodes.
+запазване и споделяне⇒save and share
+Запазено.⇒Saved.
+Запазено. Не сте отбелязали дали е имало пристъпи, затова денят остава непотвърден.⇒Saved. You have not said whether there were episodes, so the day stays unconfirmed.
+Запази⇒Save
+„Запази като PDF“⇒“Save as PDF”
+Записани досега: #⇒Recorded so far: #
+Записано.⇒Saved.
+Записано⇒Recorded
+Дадено: Друго⇒Given: Other
+Вид: плегия⇒Type: plegia
+Опитано⇒Tried
+Пуснат⇒Started
+Записано е реално даденото. Планът не се променя.⇒Saved what you actually gave. The plan does not change.
+Записано преди и след #⇒Recorded before and after #
+Записване с една ръка по време на пристъп не е изследвано. Трябва да го изпробваме с родители.⇒One-handed entry during an episode has not been studied. We need to test it with parents.
+Домашен дневник. Не е медицинска оценка. Създадено на #.⇒Home diary. Not a medical assessment. Created on #.
+Записът вече е запазен. Въпросите се пропускат свободно и се допълват по-късно.⇒The record is already saved. Questions can be skipped and completed later.
+Записът е изтрит.⇒The record was deleted.
+Записът се отбелязва като приблизителен.⇒The record is marked as approximate.
+Запиши⇒Save
+Започнато на⇒Started on
+Засегнати части на тялото⇒Affected body parts
+Засегнато⇒Affected
+За слаб или скован крайник през деня, без ясно начало и край. Не се брои за пристъп.⇒For a weak or stiff limb during the day with no clear start or end. Not counted as an episode.
+Заснеми видео⇒Record video
+Заспа⇒Fell asleep
+Застъпените пристъпи се броят веднъж. Плегиите намаляват след #-годишна възраст, дистониите не, затова се следят отделно.⇒Overlapping episodes are counted once. Plegia eases after age #, dystonia does not, so they are tracked separately.
+Затвори⇒Close
+Защо така⇒Why it works this way
+Звънни на #⇒Call #
+и двете⇒both
+Известието води до повече отваряния, но не удължава ползването.⇒A notification leads to more opens but does not keep people using an app longer.
+Изключено⇒Off
+Изтрий записа⇒Delete record
+Имаше ли нещо преди него?⇒Was there anything before it?
+Име⇒Name
+Интервалите #, #, # и # часа съвпадат с клиничния индекс PDI и позволяват сравнение.⇒The #, #, # and # hour bands match the clinical PDI index, which allows comparison.
+инхалация⇒inhaled
+История на промените⇒Change history
+Кажете на лекаря за всяко масло и добавка: някои влияят на лекарствата.⇒Tell the doctor about every oil and supplement: some affect medicines.
+Как беше денят спрямо обичайното?⇒How was the day compared with usual?
+Какво видяхте?⇒What did you see?
+Какво виждате?⇒What do you see?
+Какво дадохте в #?⇒What did you give at #?
+Какво е?⇒What is it?
+Какво и колко реално дадохте⇒What and how much you actually gave
+Какво имаше днес?⇒What happened today?
+Какво правите, напр. приспиване, музика⇒What you do, e.g. settling to sleep, music
+Какво се е случвало в едни и същи дни.⇒What happened on the same days.
+Какво се случи?⇒What happened?
+каквото ползва семейството: мидазолам, друго лекарство, кислород или метод без лекарство. Появява се като бутон в самия пристъп и в спешната карта.⇒whatever the family uses: midazolam, another medicine, oxygen or a non-drug measure. It appears as a button during the episode and on the emergency card.
+Как е след съня?⇒How is it after sleep?
+Как свърши?⇒How did it end?
+Как се дава⇒Route
+Как се справяше?⇒How did they manage?
+Календар⇒Calendar
+капки⇒drops
+капс.⇒caps.
+Кислород⇒Oxygen
+Пусни кислород⇒Start oxygen
+л/мин⇒L/min
+Кислородът се ползва само по предписание.⇒Oxygen is used only on prescription.
+Кога?⇒When?
+Кога започна?⇒When did it start?
+Кога се дава?⇒When is it given?
+Кога се дава, по плана на лекаря⇒When to give it, per the doctor's plan
+Кой го е предписал и кога⇒Prescribed by and when
+Количество за едно даване⇒Amount each time
+Колко продължи?⇒How long did it last?
+Колко тежък беше?⇒How severe was it?
+Колко е тежък сега?⇒How severe is it now?
+Колко е тежък се отбелязва по желание и с час. За пристъпа остава най-тежкото, а след края може да се поправи. При „Очи“ не се пита.⇒Severity is optional and marked with a time. The episode keeps the most severe one, and it can be corrected after the end. For “Eyes” it is not asked.
+Консенсус.⇒Consensus.
+Концентрация или сила, както е на опаковката⇒Strength, as printed on the pack
+Крайник, който е слаб през целия ден, се отбелязва в дневния запис.⇒A limb that is weak all day goes in the daily entry.
+Кратко описание на английски за пътуване.⇒A short description in English for travel.
+Шифрован архив⇒Encrypted backup
+Шифрованият архив е за нов телефон, друг телефон или лекаря. Само той се внася обратно.⇒The encrypted backup is for a new phone, another phone or the doctor. It is the only file that can be imported back.
+Къде⇒Where
+Къде?⇒Where?
+Къпане, вода⇒Bath, water
+Лек⇒Mild
+Лека⇒Mild
+лека⇒mild
+Лекар⇒Doctor
+Лекарства и добавки⇒Medicines and supplements
+Лекарства и добавки днес⇒Medicines and supplements today
+лекарства като флунаризин, но и добавки, CBD масло и диети. Всеки прием се отбелязва с едно докосване в „Днес“.⇒medicines such as flunarizine, but also supplements, CBD oil and diets. Each dose is ticked with one tap on Today.
+Лекарство⇒Medicine
+Лечение⇒Treatment
+Лечение и дози⇒Treatment and doses
+Лечение и пристъпи⇒Treatment and episodes
+Лечение спрямо пристъпи⇒Treatment against episodes
+Липсващите данни се показват като липсващи.⇒Missing data is shown as missing.
+Лист „Пристъпи“⇒“Episodes” sheet
+лице⇒face
+лява половина⇒left side
+Лява половина⇒Left side
+лява ръка⇒left arm
+ляв крак⇒left leg
+ляво⇒left
+Малко по-добре⇒A little better
+малко по-добре⇒a little better
+Малко по-зле⇒A little worse
+малко по-зле⇒a little worse
+Марка и партида⇒Brand and batch
+Маска или канюли⇒Mask or cannula
+маска с резервоар⇒reservoir mask
+обикновена маска⇒simple mask
+назални канюли⇒nasal cannula
+Мая⇒Maya
+Мая, разпозната⇒Maya, recognised
+Медиана⇒Median
+Мелатонин⇒Melatonin
+Мидазолам⇒Midazolam
+започнато⇒started
+спряно⇒stopped
+нова доза⇒new dose
+друг час⇒new time
+увеличена доза⇒dose increased
+(при пристъп)⇒(for episodes)
+мин след началото⇒min after the start
+мин⇒min
+Мина⇒Gone
+Минал пристъп⇒Past episode
+Минути⇒Minutes
+минути до даване, медиана⇒minutes to giving, median
+Много по-добре⇒Much better
+много по-добре⇒much better
+Много по-зле⇒Much worse
+много по-зле⇒much worse
+По-добре⇒Better
+по-добре⇒better
+По-зле⇒Worse
+по-зле⇒worse
+Обичаен⇒Usual
+обичаен⇒usual
+Обичайно⇒Usual
+Може да се гледат пристъпите, но и слабостта или сковаността през деня.⇒You can look at episodes, or at weakness or stiffness through the day.
+Може да съм пропуснал⇒I may have missed some
+Мярка⇒Unit
+мястото не е отбелязано⇒body part not recorded
+над # ч⇒over # h
+под #⇒under #
+под # мин⇒under # min
+Назад⇒Back
+На заключен екран се вижда името на приложението, но не и на кого е дневникът⇒The lock screen shows the name of the app, but not who the diary is for
+Най-много едно напомняне на ден. Няма точки, серии и укори.⇒At most one reminder a day. No points, streaks or guilt.
+Накратко: колко дни са попълнени, пристъпи по вид, лекарства на обща ос.⇒In brief: how many days are complete, episodes by type, medicines on a shared axis.
+Напомняне вечер в #⇒Evening reminder at #
+напр. #⇒e.g. #
+напр. име и количество⇒e.g. name and amount
+напр. # mg CBD/ml⇒e.g. # mg CBD/ml
+напр. # mg/ml⇒e.g. # mg/ml
+напр. # л/мин⇒e.g. # L/min
+Настроение⇒Mood
+Настройки⇒Settings
+Настрой лекарствата и дозите⇒Set up medicines and doses
+Натискайте направо в телефона: бутоните работят, а записаното се вижда в справките. Хората, лекарствата и дозите са измислени.⇒Tap directly on the phone: the buttons work and what you record shows up in Reports. The people, medicines and doses are made up.
+Натоварване⇒Exertion
+Начало⇒Start
+Начало #⇒Started #
+Начало  #⇒Started #
+Начало неизвестно, заварен в #⇒Start unknown, found at #
+Началото е в бъдещето. Проверете часа.⇒The start is in the future. Check the time.
+Не⇒No
+Не видях⇒Didn't see
+не гълта, не говори или силно боли⇒can't swallow or speak, or severe pain
+Не, два са⇒No, two episodes
+Не знам⇒Not sure
+не знам⇒not sure
+не мога да преценя⇒can't tell
+Не мога да преценя⇒Can't tell
+не може да го ползва⇒can't use it
+Непопълненият ден не може да се брои за спокоен: при # деца на видео-ЕЕГ родителите са отчели # % от гърчовете.⇒An empty day cannot count as a calm one: among # children on video-EEG, parents reported # % of seizures.
+Не се брои нито като ден с пристъп, нито като ден без пристъп.⇒It counts neither as a day with an episode nor as a day without one.
+Не се виждат име и диагноза.⇒Name and diagnosis are not shown.
+не се промени⇒did not change
+Нещо друго⇒Something else
+Нищо не е избрано предварително и няма плъзгачи.⇒Nothing is preselected and there are no sliders.
+Нищо не се презаписва тихо. Внасянето може да се отмени.⇒Nothing is overwritten silently. The import can be undone.
+Нищо особено⇒Nothing special
+нищо отбелязано⇒nothing recorded
+Нови записи⇒New records
+Нощен режим⇒Dark mode
+Няколко пациенти, внесени от архиви. Записите не се променят.⇒Several patients, imported from backups. Records cannot be changed.
+няколко пациенти, само за четене⇒several patients, read-only
+Няма⇒None
+няма⇒none
+няма въведени данни⇒nothing entered
+няма въведен резултат⇒no result entered
+няма записи⇒no records
+няма данни⇒no data
+Няма данни за този ден⇒No data for this day
+Няма записани пристъпи. Това не значи, че не е имало: потвърдете в дневния запис.⇒No episodes recorded. That does not mean there were none: confirm in the daily entry.
+Няма запис и „нямаше пристъп“ са различни неща навсякъде в приложението.⇒“No record” and “no episode” are different things everywhere in the app.
+Няма проценти, „подобрение“ и извод дали лекарството помага.⇒No percentages, no “improvement” and no verdict on whether the medicine helps.
+Няма сървър, акаунт и интернет достъп.⇒No server, no account and no internet access.
+Нямаше⇒None
+Нямаше пристъпи, отбелязано изрично.⇒No episodes, confirmed.
+Обратно⇒Back
+Обстановка и фактори⇒Surroundings and factors
+Обсъдено ли е с лекар и кога⇒Discussed with a doctor, and when
+обсъдено с невролога⇒discussed with the neurologist
+Общо⇒Total
+около⇒about
+Освен това: ходене, говор, хранене, настроение и сън спрямо обичайното.⇒Also: walking, speech, eating, mood and sleep compared with what is usual.
+Основно меню⇒Main menu
+Отбелязвайте и когато не е имало пристъп. Иначе сравнението е подвеждащо.⇒Tick these even when there was no episode. Otherwise the comparison is misleading.
+Отваря се прозорецът за печат на телефона. Оттам се избира принтер или „Запази като PDF“. Файлът се създава на самия телефон, без интернет.⇒This opens the phone's print dialog, where you choose a printer or “Save as PDF”. The file is made on the phone itself, without internet.
+Отвори⇒Open
+, отделно за всеки профил. Нищо не е заложено от приложението.⇒, separately for each profile. Nothing is preset by the app.
+от друг телефон или стар телефон⇒from another phone or an old one
+От # души с мигрена с аура, сигурни в своя отключващ фактор, само # са получили пристъп с аура при проверка.⇒Of # people with migraine with aura who were sure of their trigger, only # had an attack with aura when it was tested.
+Отключване с пръст или лице⇒Fingerprint or face unlock
+Отмени⇒Undo
+От последния преглед⇒Since the last visit
+отпуснато, слабо⇒floppy, weak
+отслабна⇒eased
+Отчасти⇒Partly
+Отчет⇒Report
+Отчет за лекаря⇒Doctor's report
+Очи⇒Eyes
+очи⇒eyes
+Още⇒More
+Още листове: Дни (със слабостта и сковаността извън пристъпите), План, Приеми, Помощ при пристъп, Промени, Обобщение.⇒More sheets: Days (with weakness and stiffness between episodes), Plan, Doses, Episode help, Changes, Summary.
+Още не е попълнен. Отнема под минута.⇒Not filled in yet. Takes under a minute.
+Още няколко въпроса⇒A few more questions
+Пази се и кога е станало, и кога сте го въвели.⇒Both when it happened and when you entered it are kept.
+Парола за архива⇒Backup password
+Парола на архива⇒Backup password
+Пациенти, чиито архиви са Ви изпратени. Записите им са само за четене.⇒Patients whose backups have been sent to you. Their records are read-only.
+Период⇒Period
+Период # до #. Записано у дома.⇒Period # to #. Recorded at home.
+Печата се направо от телефона или се запазва като PDF.⇒Prints straight from the phone or saves as PDF.
+Печат или PDF⇒Print or PDF
+План от лекаря:⇒Doctor's plan:
+Плегия⇒Plegia
+плегия⇒plegia
+Повторно даване, по плана на лекаря⇒Repeat dose, per the doctor's plan
+Повърна го⇒Vomited
+По-дългият въпросник влошава отговорите повече от по-честото питане.⇒A longer questionnaire harms answers more than asking more often.
+По един файл за пристъпи, дни и лекарства.⇒One file each for episodes, days and medicines.
+По желание, може и с диктуване от клавиатурата⇒Optional; keyboard dictation works too
+По-леко е⇒Milder
+по-леко⇒milder
+мина⇒gone
+същото⇒the same
+Същото⇒The same
+След съня⇒After sleep
+Помня: нямаше пристъпи⇒I remember: no episodes
+Помощ⇒Help
+Помощ при пристъп⇒Help during episodes
+По плана⇒Per the plan
+попълнени дни⇒completed days
+Попълнени дни⇒Completed days
+Попълнени # от # дни, # пристъпа⇒# of # days complete, # episodes
+Попълнен. Може да го промените.⇒Complete. You can change it.
+Попълнете дебита и минутите.⇒Enter the flow and the minutes.
+Попълнете името.⇒Enter the name.
+Попълнете количеството.⇒Enter the amount.
+Попълни⇒Fill in
+Последен архив: преди # дни. Без архив данните се губят при счупен или загубен телефон.⇒Last backup: # days ago. Without a backup, a broken or lost phone means lost data.
+Последните # дни⇒Last # days
+Последните # месеца⇒Last # months
+Последно дадено при пристъп⇒Last given during an episode
+Постоянно⇒Ongoing
+Постоянно:⇒Ongoing:
+Постоянно лечение и добавки⇒Ongoing treatment and supplements
+потрепва, не реагира⇒jerking, unresponsive
+По GDPR лекарят отговаря за внесените данни. Затова режимът е предвиден за след семейната версия.⇒Under GDPR the doctor is responsible for imported data. That is why this mode is planned for after the family version.
+прави част от обичайните неща⇒can do some usual things
+преди⇒before
+след⇒after
+Преди внасяне се вижда какво е ново и какво може да се повтаря.⇒Before importing you see what is new and what may be a duplicate.
+Преди да се добави каквото и да е, виждате какво има във файла.⇒You see what is in the file before anything is added.
+Преди спиране⇒Before stopping,
+Преди час⇒An hour ago
+Предишен месец⇒Previous month
+Следващ месец⇒Next month
+Предложена от приложението. Запишете я извън телефона и я кажете на получателя по друг канал.⇒Suggested by the app. Write it down somewhere other than the phone, and tell the recipient by another channel.
+Предписал⇒Prescribed by
+през сонда⇒by feeding tube
+през устата⇒by mouth
+Премина в⇒Changed to
+смесен⇒mixed
+Смесен⇒Mixed
+При гърч над # минути⇒For a seizure over # minutes
+При „Гърч“ се показва планът на лекаря.⇒Choosing “Seizure” shows the doctor's plan.
+Приемите са за последните # дни.⇒Doses given are for the last # days.
+Примерните данни са върнати.⇒Sample data restored.
+При пристъп⇒During an episode
+При пристъп:⇒During an episode:
+При пристъп над # минути или силна болка⇒For an episode over # minutes or severe pain
+При пристъп, по плана на лекаря⇒During an episode, per the doctor's plan
+пристъпа⇒episodes
+пристъпа с дадена помощ⇒episodes with help given
+Пристъп в момента⇒Episode in progress
+пристъп⇒episode
+Пристъпи⇒Episodes
+Пристъпи днес⇒Episodes today
+Пристъпи и състояние по дни⇒Episodes and daily state
+Пристъпи с дадена помощ⇒Episodes with help given
+Пристъпите се колебаят и сами. Тези числа не показват дали лекарството помага. Обсъдете ги с лекаря.⇒Episodes also vary on their own. These numbers do not show whether the medicine helps. Discuss them with the doctor.
+Пристъп сега⇒Episode now
+„Пристъп сега“ записва часа с едно докосване. Всички въпроси идват после.⇒“Episode now” records the time with one tap. All questions come later.
+Пристъпът е записан.⇒Episode recorded.
+Пристъпът приключи и е записан.⇒Episode ended and saved.
+Пристъпът свърши⇒Episode ended
+Продължава, към „Днес“⇒Still going, back to Today
+Продължителността е в интервали, защото точните минути рядко се помнят.⇒Duration is in bands because exact minutes are rarely remembered.
+Променени и на двете места⇒Changed in both places
+Промени в лечението⇒Treatment changes
+Промени лекарствата и дозите⇒Change medicines and doses
+промяна в лечението⇒treatment change
+Промяната важи от⇒Change applies from
+Пропуснато⇒Missed
+пропуснато⇒missed
+Публикувани резултати не намерихме. Стойностите в примера са от изпитването и не са препоръка.⇒We found no published results. The example values come from the trial and are not a recommendation.
+Пуснат в #, спрян след # мин⇒Started at #, stopped after # min
+Пуснат в #, тече от⇒Started at #, running for
+Първо отбележете коя страна е засегната.⇒First mark which side is affected.
+Първо отговорете за възможното повторение.⇒First answer the possible duplicate.
+пъти⇒times
+пътуване⇒travel
+Пътуване, промяна⇒Travel, change
+Работи без интернет и се отваря с едно докосване от почти всеки екран.⇒Works without internet and opens with one tap from almost every screen.
+Разрешени екранни снимки⇒Allow screenshots
+Режим за лекар⇒Doctor mode
+ректално⇒rectal
+Рецензирано.⇒Peer-reviewed.
+Рецензирано, # деца.⇒Peer-reviewed, # children.
+Рецензирано, # души.⇒Peer-reviewed, # people.
+Рецензирано, епилепсия.⇒Peer-reviewed, epilepsy.
+Рецензирано, мигрена.⇒Peer-reviewed, migraine.
+Рецензирано, обзор.⇒Peer-reviewed, review.
+Рецензирано, # пациенти.⇒Peer-reviewed, # patients.
+Рецензирано, # пациенти. Описанията на нивата тук са наши и не са проверени.⇒Peer-reviewed, # patients. The level descriptions here are ours and have not been validated.
+Рецензирано, # студенти.⇒Peer-reviewed, # students.
+Рецензиран спешен протокол за AHC не намерихме. Съдържанието трябва да се одобри от невролог.⇒We found no peer-reviewed emergency protocol for AHC. A neurologist must approve this content.
+Рискове⇒Risks
+риск от усложнения; уведомете анестезиолога⇒risk of complications; tell the anaesthetist
+Изберете само важните фактори и добавете свои. Така дневният запис остава кратък.⇒Pick only the factors that matter and add your own. That keeps the daily entry short.
+Само отбелязвате какво е имало, не каква е причината.⇒You are only noting what was there, not what caused it.
+Само от естественото колебание # % от симулираните дневници при епилепсия показват „поне наполовина по-малко“ пристъпи без никакво лечение.⇒From natural variation alone, # % of simulated epilepsy diaries show “at least half as many” seizures with no treatment at all.
+Семействата искат записването да се разпределя. Дали сливането с файл е удобно, трябва да се изпробва.⇒Families want to share the recording. Whether merging by file is convenient has to be tested.
+се отбелязват отделно от пристъпите: колко силна, кой крайник и кога. Така ден с отпусната ръка се вижда, без да се брои за пристъп.⇒are recorded separately from episodes: how strong, which limb and when. A day with a floppy arm is visible without counting as an episode.
+Силна⇒Severe
+силна⇒severe
+Силна светлина⇒Bright light
+Силната светлина е сред описаните отключващи фактори, затова има тъмен режим.⇒Bright light is among the reported triggers, so there is a dark mode.
+Скованост през деня⇒Stiffness through the day
+Скованост, усукване⇒Stiffness, twisting
+сковано, усукано⇒stiff, twisted
+скованост⇒stiffness
+слабост⇒weakness
+Слабо доказателство.⇒Weak evidence.
+Слабост и скованост през деня⇒Weakness and stiffness through the day
+Слабост, отпуснат крайник⇒Weakness, floppy limb
+Слабост през деня⇒Weakness through the day
+Слабост през деня, извън пристъпите: от # (няма) до # (силна). Защриховано: няма данни.⇒Weakness through the day, outside episodes: from # (none) to # (severe). Hatched: no data.
+Сутрин⇒Morning
+сутрин⇒morning
+Следобед⇒Afternoon
+следобед⇒afternoon
+Цял ден⇒All day
+цял ден⇒all day
+След помощта пристъпът⇒After the help, the episode
+След промяната има само # дни, по-малко от # седмици.⇒Only # days since the change, less than # weeks.
+Промяната е от днес. Още няма записи след нея.⇒The change is from today. Nothing recorded after it yet.
+Смени страната⇒Switched sides
+Смяна на вида, страната, заспиване и лекарство се записват с час в „Ход на пристъпа“, без да се спира пристъпът.⇒Changes of type or side, falling asleep and medicines are time-stamped in “Course of the episode” without stopping it.
+Смяната на страната е същият пристъп по консенсуса на работната група за ATP#A#.⇒Switching sides is the same episode, by consensus of the ATP#A# task force.
+Спешна карта⇒Emergency card
+Спешната карта е горе вдясно.⇒The emergency card is at the top right.
+Спиране на дишането⇒Breathing pauses
+Спирането е записано.⇒The stop is recorded.
+спира, но гълта и се успокоява⇒stops, but swallows and can be calmed
+Според Вас гърч ли беше?⇒Do you think it was a seizure?
+„Според Вас гърч ли беше?“ е мнение, не диагноза.⇒“Do you think it was a seizure?” is an opinion, not a diagnosis.
+Справки⇒Reports
+спря⇒stopped
+Спрян кислород, след # мин⇒Oxygen stopped, after # min
+Спряно е от тази дата⇒Stopped from this date
+Спрях кислорода⇒Oxygen stopped
+Среден⇒Moderate
+Средна⇒Moderate
+средна⇒moderate
+Старата доза остава в историята, а промяната се вижда на времевата линия. Вече записаните пристъпи пазят дозата, която е била дадена тогава.⇒The old dose stays in the history and the change appears on the timeline. Episodes already recorded keep the dose given at the time.
+Събуди се⇒Woke up
+Събуждания⇒Wake-ups
+Създай и сподели⇒Create and share
+Сън през нощта⇒Night sleep
+Сън⇒Sleep
+Сънят често спира пристъпа, но слабостта може да се върне #–# минути след събуждане.⇒Sleep often stops an episode, but weakness can return #–# minutes after waking.
+Сърце, QTc⇒Heart, QTc
+Със съня⇒With sleep
+Състояние извън пристъпите⇒State between episodes
+табл.⇒tabs.
+таблица за лекар или за Вас⇒a table for the doctor or for you
+Табло с пристъпи и лекарства на обща ос е оценено като по-полезно от # клиницисти и # пациенти и родители.⇒A dashboard with episodes and medicines on one axis was rated more useful by # clinicians and # patients and parents.
+Тази нощ⇒Last night
+Таймерът тече и при затворено приложение. Може да трае минути или дни.⇒The timer runs even when the app is closed. It can run for minutes or days.
+Тежест⇒Severity
+Тежка⇒Severe
+тежка⇒severe
+Тежък⇒Severe
+Тече пристъп⇒Episode in progress
+тече пристъп⇒in progress
+видът не е избран⇒type not chosen
+, спи⇒, asleep
+Това не показва причина.⇒This does not show cause.
+Топирамат⇒Topiramate
+трептят, бягат⇒flickering, darting
+Три нива на тежест, описани с поведение, плюс „не мога да преценя“.⇒Three severity levels described by behaviour, plus “can't tell”.
+Три нива ползва и новата скала AHC-RS.⇒The new AHC-RS scale also uses three levels.
+трудно го ползва⇒hard to use it
+Трудно диша или гълта⇒Trouble breathing or swallowing
+Тук записите биха се добавили. В мокъпа данните не се променят.⇒The records would be added here. The mockup does not change the data.
+Тук се настройват дозите⇒Doses are set here
+Тъмна и тиха стая⇒Dark, quiet room
+Търпеше ли маската?⇒Did they tolerate the mask?
+тяло⇒trunk
+Умора, малко сън⇒Tired, little sleep
+Усложнения при анестезия има при # от # пациенти.⇒# of # patients had complications with anaesthesia.
+Файл: дневник-#-#-#⇒File: diary-#-#-#
+Файлът не е защитен.⇒The file is not protected.
+Фактори⇒Factors
+Фактори, които показваме⇒Factors shown
+Факторите се отбелязват и в дни без пристъп.⇒Factors are also recorded on days without an episode.
+Флунаризин⇒Flunarizine
+Флунаризинът да не се спира внезапно⇒Do not stop flunarizine suddenly
+Флунаризинът не бива да се спира внезапно, затова пропуснатите дни се виждат.⇒Flunarizine should not be stopped suddenly, so missed days are visible.
+Хемиплегично състояние⇒Hemiplegic state
+Ходене⇒Walking
+Ход на пристъпа⇒Course of the episode
+Храна, пропуснато ядене⇒Food, missed meal
+Хранене и гълтане⇒Eating and swallowing
+Цветът и числото показват часовете в пристъп или степента. Щрихът значи, че няма данни.⇒Colour and number show hours in episodes or the level. Hatching means no data.
+чайник-облак-седем-ябълка-мост⇒kettle-cloud-seven-apple-bridge
+Час⇒Time
+часа⇒hours
+Часове в пристъп⇒Hours in episodes
+Часове на прием⇒Dose times
+Часове плегия и дистония и състоянието извън пристъпите за всеки ден, с промените в лекарствата⇒Hours of plegia and dystonia and the state between episodes for each day, with treatment changes
+Часове сън⇒Hours of sleep
+Часът е приблизителен⇒Approximate time
+Часът е точен⇒Exact time
+Шум, много хора⇒Noise, crowds
+ще реша после⇒decide later
+AHC дневник: отчет за лекаря⇒AHC diary: doctor's report
+CBD и THC в # ml, както е на етикета⇒CBD and THC per # ml, from the label
+CBD масло⇒CBD oil
+CBD, масло⇒CBD, oil
+CBD при AHC е описан ретроспективно при # пациенти.⇒CBD in AHC has been described retrospectively in # patients.
+Excel и CSV са за четене и не са защитени.⇒Excel and CSV are for reading and are not protected.
+Excel файл с истинско шифроване засега няма надеждна библиотека за Flutter. Затова паролата е само на архива.⇒There is no reliable Flutter library yet for a truly encrypted Excel file. So only the backup has a password.
+от етикета⇒from the label
+ректален разтвор⇒rectal solution
+готова спринцовка⇒prefilled syringe
+# мин по‑рано⇒# min earlier
+Спрямо обичайното⇒Compared with usual
+Имаше⇒There was
+през деня⇒during the day
+През деня⇒Through the day
+не е⇒is not
+пн⇒Mon
+вт⇒Tue
+ср⇒Wed
+чт⇒Thu
+пт⇒Fri
+сб⇒Sat
+нд⇒Sun
+понеделник⇒Monday
+вторник⇒Tuesday
+сряда⇒Wednesday
+четвъртък⇒Thursday
+петък⇒Friday
+събота⇒Saturday
+неделя⇒Sunday
+септември⇒September
+октомври⇒October
+ноември⇒November
+декември⇒December
+от⇒of
+до⇒to
+и⇒and
+в⇒at
+г.⇒yrs
+ч⇒h
+дни⇒days
+Частично⇒Partly
+По-късно⇒Later
+Друго състояние⇒Other status
+голяма бутилка⇒large cylinder
+малка бутилка⇒small cylinder
+концентратор⇒concentrator
+лекарствен CBD⇒pharmaceutical CBD
+изолат⇒isolate
+без THC (broad-spectrum)⇒no THC (broad-spectrum)
+с THC (full-spectrum)⇒with THC (full-spectrum)
+винаги с храна⇒always with food
+винаги на гладно⇒always without food
+различно⇒varies
+Откъде е кислородът⇒Oxygen source
+Вид на маслото⇒Type of oil
+Храна⇒Food
+Не дадохте кислород? Защо:⇒Didn't give oxygen? Why:
+Не е под ръка⇒Not at hand
+Не търпи маската⇒Won't tolerate the mask
+Пристъпът свърши преди това⇒Episode ended first
+Кислород не е даден.⇒Oxygen not given.
+Резултатите са представени в Париж на #, но не са публикувани. Стойностите в примера са от изпитването и не са препоръка.⇒Results were presented in Paris on # but are not published. The example values come from the trial and are not a recommendation.
+При # CBD продукта без рецепта # % не отговарят на етикета с повече от # %. Затова се пазят марка и партида.⇒Of # over-the-counter CBD products, # % were off the label by more than # %. That is why brand and batch are kept.
+по Ваши записи⇒per your records
+дадени досега⇒given so far
+Напомняне за дневния запис⇒Daily entry reminder
+Час на напомнянето⇒Reminder time
+Ако дотогава не е попълнен, още веднъж след час?⇒If the entry is still empty, remind once more after an hour?
+Така ще изглежда:⇒It will look like this:
+Как мина денят?⇒How was the day?
+Отнема под минута.⇒Takes under a minute.
+След 1 час⇒In 1 hour
+След # час⇒In # hour
+Не идва, ако денят вече е попълнен за всички профили. На заключен екран се вижда името на приложението, но не и на кого е дневникът.⇒Skipped if the day is already complete for all profiles. The lock screen shows the name of the app, but not who the diary is for.
+Ще напомни пак в #.⇒Will remind you again at #.
+напомняне, заключване, език⇒reminder, lock, language
+Напомнянето за дневния запис е в час, който Вие избирате, и се изключва оттук.⇒The daily entry reminder comes at the time you choose and can be turned off here.
+Идва най-много още веднъж след час и само ако денят не е попълнен. Няма точки, серии и укори.⇒It repeats at most once, an hour later, and only if the day is not complete. No points, streaks or guilt.
+Напомняния за лекарства⇒Medicine reminders
+Часовете идват от „Лечение“. Там се включва и изключва всяко поотделно.⇒Times come from Treatment, where each one can be turned on or off.
+Няма лекарства с час на прием.⇒No medicines with a dose time.
+Промени часовете⇒Change times
+Ако не е отбелязано, още веднъж след # минути?⇒If not ticked, remind once more after # minutes?
+Името на лекарството в известието⇒Medicine name in the notification
+Скрито⇒Hidden
+Показано⇒Shown
+#: време е за прием⇒#: time for a dose
+Отворете, за да видите подробности.⇒Open to see the details.
+След # мин⇒In # min
+Лекарствата в един и същи час идват в едно известие. То изчезва, когато дойде следващият прием на същото лекарство. Не идва за вече отбелязаните. Неотбелязаният прием остава „няма запис“, а не „пропуснат“. При повече от един профил в този час известието отваря списъка, вместо да отбелязва.⇒Medicines due at the same time share one notification. It goes away when the next dose of the same medicine comes. None is sent for doses already ticked. An unticked dose stays “no record”, not “missed”. When more than one profile has a dose at that time, the notification opens the list instead of ticking.
+Отбелязано като дадено в „Днес“.⇒Ticked as given on Today.
+Ще напомни пак след # минути.⇒Will remind you again in # minutes.
+Да напомня ли в тези часове?⇒Remind at these times?
+Напомнянията за лекарства следват часовете от плана и могат да се отбележат направо от известието.⇒Medicine reminders follow the times in the plan, and a dose can be ticked straight from the notification.
+На заключен екран по подразбиране не пише кое е лекарството.⇒By default the lock screen does not say which medicine it is.
+AHC дневник: отчет за лекаря⇒AHC Diary: doctor's report
+AHC дневник⇒AHC Diary
+Профили⇒Profiles
+добавяне и промяна⇒add and edit
+Промени⇒Edit
+Добави профил⇒Add a profile
+При един профил изборът горе в „Днес“ не се показва. Появява се, щом добавите втори.⇒With one profile, Today shows no selector at the top. It appears when you add a second one.
+Нов профил⇒New profile
+Данни за профила⇒Profile details
+Рождена дата⇒Date of birth
+Генетичен вариант, по желание⇒Genetic variant, optional
+напр. ATP1A3, D801N⇒e.g. ATP1A3, D801N
+Стигат име и рождена дата. Рисковете, алергиите и контактите се попълват в спешната карта, когато имате време.⇒A name and date of birth are enough. Risks, allergies and contacts go in the emergency card when you have time.
+Името остава на този телефон. Никога не се показва в известия.⇒The name stays on this phone. It is never shown in notifications.
+Изтриване на профила и всичките му записи от този телефон?⇒Delete this profile and all its records from this phone?
+Не може да се отмени. Първо направете архив.⇒This cannot be undone. Make a backup first.
+Направи архив⇒Make a backup
+Изтрий окончателно⇒Delete permanently
+Изтрий профила⇒Delete profile
+Добре дошли⇒Welcome
+Добавете профил, за да започнете⇒Add a profile to get started
+Стигат име и рождена дата. Всичко остава на този телефон, без акаунт и без интернет.⇒A name and date of birth are enough. Everything stays on this phone, with no account and no internet.
+Имам архив от друг телефон⇒I have a backup from another phone
+Дневникът записва и показва въведеното от Вас. Не поставя диагноза и не замества лекаря.⇒The diary records and shows what you enter. It does not diagnose and does not replace your doctor.
+Първо стартиране⇒First start
+Започва се с език и профил. Други въпроси няма.⇒It starts with a language and a profile. There are no other questions.
+Който сменя телефона или поема записите от друг телефон, внася архив вместо това.⇒Anyone changing phones, or taking over records from another phone, imports a backup instead.
+Няма акаунт и регистрация, защото няма сървър. „Регистриране“ значи само запис на този телефон.⇒There is no account or sign-up because there is no server. “Registering” only means saving on this phone.
+Тук се добавят, променят и изтриват профили. Стига се от „Още“.⇒Profiles are added, edited and deleted here. Open it from More.
+При един профил изборът горе в „Днес“ е скрит. При два и повече се вижда кой е избран и в кой тече пристъп.⇒With one profile, the selector at the top of Today is hidden. With two or more, it shows which is selected and which has an episode running.
+Как близък избира бързо правилния профил при пристъп, не е изследвано. Затова името и цветът стоят най-горе.⇒How a family member quickly picks the right profile during an episode has not been studied. That is why the name and colour stay at the top.
+Изберете рождената дата.⇒Choose the date of birth.
+Профилът е добавен.⇒The profile has been added.
+Профилът и записите в него са изтрити.⇒The profile and its records have been deleted.
+Още няма въведено нищо за пристъп.⇒Nothing has been added for episodes yet.
+Още няма въведено нищо.⇒Nothing has been added yet.
+Няма въведено лекарство.⇒No medicine has been added.
+Двустранни: #. Свършили до # мин: # от #. Най-дълъг с известна продължителност: # мин. С дадена помощ: #.⇒Both sides: #. Ended within # min: # of #. Longest of known duration: # min. With help given: #.
+Магнезий⇒Magnesium
+Всички дадени⇒All given
+прием # от #⇒dose # of #
+Колко пъти на ден?⇒How many times a day?
+Повече⇒More
+# и още един⇒# and one more
+Без час⇒No set time
+Количеството еднакво ли е всеки път?⇒Is the amount the same each time?
+Не, различно⇒No, it differs
+Прием #, час⇒Dose #, time
+В кои дни?⇒On which days?
+Всеки ден⇒Every day
+всеки ден⇒every day
+В избрани дни⇒On chosen days
+други дни⇒different days
+Попълнете часа на всеки прием.⇒Enter a time for each dose.
+Два приема са в един и същи час.⇒Two doses have the same time.
+Попълнете количеството за всеки прием.⇒Enter the amount for each dose.
+Изберете поне един ден.⇒Choose at least one day.
+Количество⇒Amount
+Обратна връзка⇒Feedback
+грешка, идея или въпрос⇒a problem, an idea or a question
+Приложението спря неочаквано на 21 декември.⇒The app stopped unexpectedly on 21 December.
+Вече записаното не е изтрито. Проверете последния си запис. Описанието на грешката е само на този телефон, докато не решите да го изпратите.⇒What was already saved has not been deleted. Check your last entry. The error details stay on this phone unless you choose to send them.
+Вече записаното не е изтрито. Проверете последния си запис. Описанието на грешката е само на този телефон, докато не решите да го изпратите. Да прегледаме ли описанието?⇒What was already saved has not been deleted. Check your last entry. The error details stay on this phone unless you choose to send them. Shall we look at the details?
+Прегледай⇒Review
+Не, изтрий го⇒No, delete them
+Изчисти съобщението⇒Clear the message
+Съобщението е изчистено.⇒The message has been cleared.
+нашият адрес, докоснете за копиране⇒our address, tap to copy
+Адресът е копиран.⇒The address has been copied.
+Покажи неуспешно отваряне (само в мокъпа)⇒Show a failed start (mockup only)
+Покажи непоказана част (само в мокъпа)⇒Show a part that failed (mockup only)
+Приложението не можа да се отвори⇒The app could not open
+Нищо не е изтрито.⇒Nothing has been deleted.
+Опитайте пак. Ако не помогне, не премахвайте приложението: така дневникът ще се изтрие. Копирайте описанието и го изпратете на diary@ahcbg.org.⇒Try again. If it does not help, do not uninstall the app: that would delete the diary. Copy the details and send them to diary@ahcbg.org.
+Опитай пак⇒Try again
+Копирай описанието⇒Copy the details
+Тази част не се показа. Отворете друг екран или пуснете приложението отново.⇒This part was not shown. Open another screen or restart the app.
+За какво пишете?⇒What is it about?
+Грешка⇒Problem
+Идея⇒Idea
+Въпрос⇒Question
+Съобщение⇒Message
+Какво направихте и какво се случи?⇒What did you do, and what happened?
+Какво Ви липсва или пречи?⇒What is missing or in your way?
+Какво искате да попитате?⇒What would you like to ask?
+Не пишете име, здравни данни и не прикачвайте архив или снимки от дневника.⇒Do not include names or health details, or attach a backup or screenshots of the diary.
+За да помогнем, те не са нужни.⇒We do not need them to help you.
+Технически данни⇒Technical details
+Помагат да намерим грешката. В тях няма нищо от дневника.⇒They help us find the problem. They contain nothing from the diary.
+Добави⇒Include
+Без тях⇒Leave out
+Скрий⇒Hide
+Виж какво точно се изпраща⇒See exactly what is sent
+Отвори в пощата⇒Open in email
+Копирай текста⇒Copy the text
+Приложението не се свързва с интернет и не изпраща нищо само. Отваря се Вашата поща и Вие решавате дали да изпратите.⇒The app does not connect to the internet and never sends anything by itself. Your email app opens and you decide whether to send.
+Изтрий описанието на грешката⇒Delete the error details
+Покажи след срив (само в мокъпа)⇒Show after a crash (mockup only)
+Грешка, идея или въпрос. Отваря се Вашата поща с готов текст.⇒A problem, an idea or a question. Your email app opens with the text ready.
+След срив или екран, който не се е показал, приложението пита при следващото отваряне. Нищо не се праща само.⇒After a crash or a screen that was not shown, the app asks the next time it opens. Nothing is sent automatically.
+Вижда се точно какво се изпраща. В техническите данни няма нищо от дневника.⇒You see exactly what is sent. The technical details contain nothing from the diary.
+Автоматичните отчети за сривове искат интернет достъп и външна услуга. Така ще отпадне обещанието, че нищо не напуска телефона, а ние ще отговаряме за чужди здравни данни.⇒Automatic crash reports need internet access and an outside service. That would break the promise that nothing leaves the phone and make us responsible for other people's health data.
+Описанието на грешката е изтрито.⇒The error details have been deleted.
+Напишете съобщение.⇒Write a message.
+Тук се отваря пощата с готов текст.⇒Your email app would open here with the text ready.
+Текстът е копиран.⇒The text has been copied.
+Фигурата е с лице към Вас: ляво и дясно са на самия човек, не Вашите.⇒The figure faces you: left and right are the person's own, not yours.
+в пристъп⇒in episodes
+най-дълъг известен⇒longest known
+# ч⇒# h
+#,# ч⇒#,# h
+# мин в пристъп⇒# min in episodes
+няма записан пристъп, не е потвърдено⇒no episode recorded, not confirmed
+? няма записан пристъп, не е потвърдено⇒? no episode recorded, not confirmed
+В още # попълнен ден няма записан пристъп, но не е потвърдено, че е нямало.⇒On # more completed day no episode is recorded, but it is not confirmed that there was none.
+В още # попълнени дни няма записан пристъп, но не е потвърдено, че е нямало.⇒On # more completed days no episode is recorded, but it is not confirmed that there was none.
+Няма записани пристъпи. Това не значи, че не е имало.⇒No episodes recorded. That does not mean there were none.
+За # прием двамата са отбелязали различно, показано е по-новото.⇒For # dose two people recorded different answers, the newer one is shown.
+дадени #, пропуснати #, без запис # от # дължими⇒given #, missed #, no record # of # due
+Постоянно лечение и добавки, по записите в дневника⇒Ongoing treatment and supplements, as recorded in the diary
+няма отбелязани приеми⇒no doses recorded
+# от #⇒# of #
+В този период има и друга промяна:⇒In this period there is also another change:
+В този период има и други промени:⇒In this period there are also other changes:
+Слабостта, сковаността и пропуснатите приеми са от дните, за които има отговор за тях.⇒Weakness, stiffness and missed doses are out of the days for which something was recorded about them.
+Болестта и пътуването се броят само когато са отбелязани. Без отметка не значи, че не е имало.⇒Illness and travel are counted only when recorded. No record does not mean there was none.
+За # от попълнените дни не е потвърдено, че е нямало пристъп. Броят се като дни без записан пристъп.⇒On # of the completed days it is not confirmed that there was no episode. They are counted as days without a recorded episode.
+Вече е отбелязано. Маха се от дневния запис.⇒Already marked. Remove it from the daily entry.
+Отметката е махната. Няма запис.⇒The mark is removed. There is no record.
+Махни отметката⇒Remove the mark
+Записано: ⇒Saved: 
+Броят се отделните приеми, дължими през последните # дни до вчера.⇒Counts are of single doses due in the last # days, up to yesterday.
+Спрени⇒Stopped
+спряно от⇒stopped from
+Започва отново⇒Start again
+Прекъсването остава в записите. Продължава със същата доза; ако е нова, променете я след това.⇒The break stays in the records. It continues with the same dose; if the dose is new, change it afterwards.
+Лекарят каза да не се спира внезапно⇒The doctor said not to stop it suddenly
+Чия е картата⇒Whose card
+Да не се дава (по думите на лекаря)⇒Do not give (as the doctor said)
+План от лекаря⇒Doctor's plan
+Гърч над # минути, посиняване или спиране на дишането: звънете на #.⇒Seizure over # minutes, turning blue or not breathing: call #.
+Последна промяна: #.#⇒Last changed: #.#
+Последна промяна: #⇒Last changed: #
+Общо за AHC⇒In general for AHC
+Анестезия: риск от усложнения; уведомете анестезиолога⇒Anaesthesia: risk of complications; tell the anaesthetist
+Контакти⇒Contacts
+Концентрация или сила: ⇒Strength: 
+Марка и партида: ⇒Brand and batch: 
+Да не се спира внезапно (по думите на лекаря):⇒Not to be stopped suddenly (as the doctor said):
+Спрени през последните # дни⇒Stopped in the last # days
+количеството не е потвърдено⇒amount not confirmed
+Номер за спешна помощ⇒Emergency number
+Набира се от картата. # работи в целия Европейски съюз.⇒It is dialled from the card. # works across the European Union.
+Видео от 18.12, 17:00⇒Video from 18.12, 17:00
+На другия телефон това видео е изтрито, а файлът му е на този телефон. Ако го изтриете и тук, то изчезва завинаги.⇒This video has been deleted on the other phone, and its file is on this phone. If you delete it here too, it is gone for good.
+Остава⇒Keep it
+Изтрий и тук⇒Delete it here too
+Съгласие⇒Consent
+Внасяте здравни данни за пациент. Те остават само на този телефон и за тях отговаряте Вие.⇒You are importing a patient's health data. They stay only on this phone and you are responsible for them.
+Пациентът или законният му представител е съгласен да пазя тези записи.⇒The patient or their legal representative has agreed that I keep these records.
+Внеси като пациент⇒Import as patient
+При разлика важи по-новата версия. Внасянето може да се отмени.⇒If versions differ, the newer one is used. The import can be undone.
+Променени след предишния архив⇒Changed since the last backup
+Първо потвърдете съгласието.⇒Confirm the consent first.
+Попълнен ден без отметка за фактора се брои в останалите дни. Без отметка не значи, че го е нямало.⇒A completed day with no record for a factor is counted among the other days. No record does not mean the factor was not there.
+Отговорите са различни⇒The answers differ
+Вие: Нямаше⇒You: None
+Вие: Всички са записани⇒You: All are recorded
+Татко: Може да съм пропуснал⇒Dad: I may have missed some
+Изберете кое остава. Другият отговор се пази в своя запис.⇒Choose which one stays. The other answer is kept in its own entry.
+Избрано е: Нямаше.⇒You have chosen: None.
+Избрано е: Всички са записани.⇒You have chosen: All are recorded.
+Избрано е: Може да съм пропуснал.⇒You have chosen: I may have missed some.
+Остава „Нямаше“⇒Keep “None”
+Остава „Всички са записани“⇒Keep “All are recorded”
+Остава „Може да съм пропуснал“⇒Keep “I may have missed some”
+# продукта.⇒# products.
+Последен архив за Мая: преди # дни. Без архив данните се губят при счупен или загубен телефон.⇒Last backup for Maya: # days ago. Without a backup, a broken or lost phone means lost data.
+Пристъп, #, #⇒Episode, #, #
+Отговорили сте различно. Изберете за всяко поле кое да остане; другото остава в историята на пристъпа. Частите от тялото, ходът и помощта остават и от двамата.⇒You answered differently. Choose which answer stays for each field; the other one stays in the history of the episode. The body parts, the course and the aid stay from both of you.
+На този телефон: начало #, # мин⇒On this phone: start #, # min
+Татко: начало #, # мин⇒Dad: start #, # min
+И двамата сте променили едно и също. Изберете за всяко поле. Останалите промени вече са събрани.⇒You both changed the same thing. Choose for each field. The other changes are already combined.
+На този телефон: тежест лека⇒On this phone: severity mild
+Татко: тежест средна⇒Dad: severity moderate
+Настройки от другия телефон⇒Settings from the other phone
+Отбелязаното ще се промени и тук. PIN кодът и заключването не се пренасят.⇒What is ticked will change here too. The PIN and the lock are not carried over.
+Дневно напомняне в #⇒Daily reminder at #
+Сега тук: дневно напомняне в #⇒Now here: daily reminder at #
+Откажи⇒Cancel
+# още не е дошъл⇒# has not come yet
+Отбележете сега само ако вече е дадено или решено.⇒Mark it now only if it has already been given or decided.
+Отбележи⇒Mark it
+Изберете какво стана.⇒Choose what happened.
+# в кой ден е било?⇒Which day was #?
+По плана: #⇒Per the plan: #
+По плана: ⇒Per the plan: 
+На следващия ден, #⇒Next day, #
+Същия ден, #⇒Same day, #
+Числото „#“ се чете по два начина. Кое е вярното?⇒“#” can be read in two ways. Which one is it?
+Всичко дотук е дадено⇒Everything so far was given
+Реален час, по желание⇒Actual time, optional
+Реално количество, по желание⇒Amount actually given, optional
+Снощи: # приема без отметка⇒Yesterday evening: # doses without a mark
+Покажи „Днес“ през деня⇒Show “Today” during the day
+Покажи „Днес“ след полунощ⇒Show “Today” after midnight
+приемите от вчера⇒yesterday's doses
+отбелязано от двама⇒marked by two people
+На # вече има отбелязан прием⇒A dose is already marked on #
+От кога важи новият час? Ако изберете по-ранната дата, отметките се местят в новия час и даденото остава дадено.⇒When does the new time apply from? If you choose the earlier date, the marks move to the new time and what was given stays given.
+От #⇒From #
+Отметките от #⇒Marks at #
+Сменени са няколко часа. Кой нов час е същият прием?⇒Several times have changed. Which new time is the same dose?
+Сега е #⇒It is now #
+Да останат в #⇒Leave them at #
+Дадено при пристъп: последния и през последните # часа⇒Given during episodes: the last one and the last # hours
+Приеми по плана през последните # часа⇒Planned doses in the last # hours
+по планирания час⇒planned time
+Първо е безопасността. Снимайте само ако е безопасно.⇒Safety comes first. Film only if it is safe.
+Отдръпнете се малко, за да се вижда цялото тяло. Говорете по време на записа, за да личи реакцията.⇒Step back a little so the whole body is in view. Talk while filming, so the video shows the response.
+Видеото се пази в приложението, шифровано, и не влиза в галерията. В архив влиза само ако изберете.⇒The video is kept in the app, encrypted, and does not go to the gallery. It enters a backup only if you choose.
+Какво вижда камерата⇒What the camera sees
+Само в мокъпа:⇒Mockup only:
+без разрешение⇒no permission
+записването не става⇒saving fails
+Снима се, най-много 3 минути⇒Recording, up to 3 minutes
+Видеото се записва⇒Saving the video
+Шифрова се. Не затваряйте приложението за момент.⇒It is being encrypted. Please keep the app open for a moment.
+Видеото още не е записано.⇒The video is not saved yet.
+На телефона няма свободно място. Заснетото чака тук и в „Днес“. Не затваряйте приложението, докато не се запише.⇒There is no free space left on the phone. The recording waits here and on Today. Do not close the app until it is saved.
+Откажи се от видеото⇒Give up on the video
+Приложението няма достъп до камерата.⇒The app may not use the camera.
+Разрешете го от настройките на телефона, ако искате да снимате. Всичко останало работи и без това.⇒Allow it in the phone settings if you want to record video. Everything else works without it.
+Започни снимането⇒Start recording
+Спри и запази⇒Stop and save
+Място във видеото⇒Position in the video
+Пауза⇒Pause
+Пусни⇒Play
+Изтрий видеото⇒Delete video
+Пациент:⇒Patient:
+Само за четене. Съгласието е потвърдено на 22.12.2026⇒Read-only. Consent confirmed on 22.12.2026
+1 възможно повторение на пристъп. На 1 място отговорите са различни, показва се по-новият.⇒1 possible duplicate episode. In 1 place the answers differ; the newer one is shown.
+Календар, времева линия и фактори⇒Calendar, timeline and factors
+по дни, с промените в лечението⇒by day, with treatment changes
+Внеси по-нов архив⇒Import a newer backup
+обновява същия пациент⇒it updates the same patient
+Изтрий пациента⇒Delete patient
+Видеа⇒Videos
+22 декември,⇒22 December,
+дължина 1:05, 34 МБ⇒length 1:05, 34 MB
+Има незаписано видео⇒There is an unsaved video
+Видеото е запазено, само в приложението.⇒Video saved, only in the app.
+Заснетото е изтрито. Пристъпът остава.⇒The recording was deleted. The episode stays.
+Видеото е изтрито.⇒Video deleted.
+Пациентът е изтрит.⇒The patient has been deleted.
+Още няма пациенти⇒No patients yet
+Поискайте архив с парола от пациента или от близките му. Паролата е най-добре да дойде отделно от файла.⇒Ask the patient or their family for a backup with a password. The password is best sent separately from the file.
+Включи видеата и снимките⇒Include the videos and photos
+2 видеа, 68 МБ. Архивът става по-голям и изпращането може да се забави.⇒2 videos, 68 MB. The backup becomes larger and sending it may take longer.
+Мина ли, или беше грешка?⇒Has it passed, or was it a mistake?
+Грешка беше⇒It was a mistake
+Боли: мина⇒In pain: passed
+Трудно диша или гълта: мина⇒Trouble breathing or swallowing: passed
+Премахнато⇒Removed
+Не съм го дал⇒I did not give it
+Смени⇒Change
+Часове в пристъп. ≥ поне, ~ около, >0 с неизвестен край, ? не е потвърдено⇒Hours in episodes. ≥ at least, ~ about, >0 end not known, ? not confirmed
+# прием е отбелязан от двамата, брои се веднъж.⇒# dose was recorded by two people, it counts once.
+концентрация⇒strength
+от #.#.#⇒from #.#.#
+Домашен дневник. Не е медицинска оценка. Данни към #.#.#, отпечатано на #.#.#.⇒Home diary. Not a medical assessment. Data as of #.#.#, printed on #.#.#.
+Домашен дневник. Не е медицинска оценка. Данни към #, отпечатано на #.⇒Home diary. Not a medical assessment. Data as of #, printed on #.
+от #⇒from #
+Премести в друг профил⇒Move to another profile
+Мести се всичко към пристъпа: ходът, засегнатите части, дадената помощ, наблюденията и видеото. Дневният запис и факторите за деня не се местят. И планът за лечение остава в този профил.⇒Everything about the episode is moved: its course, affected parts, help given, observations and video. The daily entry and the factors for the day are not moved. The treatment plan stays in this profile too.
+Пристъпът е преместен.⇒The episode was moved.
+Умора⇒Fatigue
+по желание⇒optional
+Сега⇒Now
+От кога⇒Since
+Усложнения⇒Complications
+Стойност⇒Value
+няма запис⇒no entry
+Пациентът или близък⇒Patient or family
+празно⇒empty
+Снимай⇒Take a photo
+ЕЕГ⇒EEG
+Подробности: ⇒Details:
+Подробности⇒Details
+Дни без запис⇒Days with no record
+Ако си спомняте нещо, може да го добавите. Ако не, оставете ги така: в справките те са „няма запис“, а не „нямаше“.⇒If you remember something, you can add it. If not, leave them as they are: in reports they count as “no record”, not as “no episodes”.
+Отбелязано към⇒Recorded with
+Сънливост сутрин⇒Sleepy in the morning
+Качва стълби без помощ⇒Climbs stairs without help
+Магнитен резонанс⇒MRI scan
+кг⇒kg
+За Мая⇒For Maya
+Край⇒End
+Татко⇒Dad
+Вие⇒You
+Всичко тук е скрито, докато не се включи за дадения профил. В мокъпа за Мая са включени няколко неща, за Виктор нито едно.⇒Everything here is hidden until it is turned on for that profile. In this mockup a few things are on for Maya and none for Victor.
+Измерванията се показват, както са въведени: без норми, цветове и предупреждения.⇒Measurements are shown as entered: no normal ranges, colours or warnings.
+Страничният ефект може да се отбележи към продукт. Това е наблюдение, а не причина.⇒A side effect can be linked to a product. That is an observation, not a cause.
+Поправките не се губят: вижда се какво е пишело преди, кога и от кого е сменено.⇒Corrections are not lost: you can see what it said before, when it was changed and by whom.
+Колкото по-дълъг е въпросникът, толкова по-лоши са отговорите.⇒The longer the questionnaire, the worse the answers.
+Кои от тези полета наистина помагат при AHC, не е изследвано. Затова изборът е на пациента, близките му и лекаря.⇒Which of these fields really help in AHC has not been studied. So the choice belongs to the patient, the family and the doctor.
+странични ефекти, измервания, прегледи⇒side effects, measurements, visits
+Прояви и събития⇒Signs and events
+Измервания⇒Measurements
+В дневния запис⇒In the daily entry
+Прояви и странични ефекти⇒Signs and side effects
+какво, от кога до кога и колко силно⇒what, from when to when and how strong
+Умения⇒Skills
+ново или загубено умение, с дата⇒a new or lost skill, with a date
+Процедури и анестезия⇒Procedures and anaesthesia
+с усложненията, ако е имало⇒with complications, if there were any
+ЕКГ и ЕЕГ⇒ECG and EEG
+дата и какво е казал лекарят⇒the date and what the doctor said
+Посещения при лекар⇒Doctor's visits
+при кого и какво е казано⇒who you saw and what was said
+Снимка на опаковката или етикета⇒Photo of the package or label
+към всеки продукт от лечението⇒for each product in the treatment
+кислород в кръвта, ако имате уред⇒oxygen in the blood, if you have a device
+Болка⇒Pain
+Падания⇒Falls
+Падания, брой⇒Falls, count
+Задавяне⇒Choking
+при хранене, пиене или със слюнка⇒on food, drink or saliva
+Задавяне, брой пъти⇒Choking, times
+Ходене по голяма нужда⇒Bowel movement
+Повръщане⇒Vomiting
+Включете само това, което Ви трябва или което лекарят е поискал. Колкото по-малко полета има, толкова по-лесно е да се попълва всеки ден и толкова по-точни остават записите.⇒Turn on only what you need or what the doctor asked for. The fewer fields there are, the easier it is to fill them in every day and the more accurate the records stay.
+Изборът е отделен за всеки профил. Ако изключите поле, записаното в него остава.⇒The choice is separate for each profile. If you turn a field off, what you recorded in it stays.
+Още нищо не е включено⇒Nothing is turned on yet
+Тук може да записвате странични ефекти, измервания, умения, процедури и прегледи. Повечето хора нямат нужда от всичко.⇒Here you can record side effects, measurements, skills, procedures and visits. Most people do not need all of it.
+Изберете какво да се показва⇒Choose what is shown
+Ново записване⇒New record
+Записано досега⇒Recorded so far
+Още няма записано.⇒Nothing recorded yet.
+Изберете вид.⇒Choose the kind.
+Изберете дата.⇒Choose the date.
+Този час днес още не е дошъл.⇒This time has not come yet today.
+Краят е преди началото.⇒The end is before the start.
+Напишете какво.⇒Write what it was.
+Ако не помните часа, оставете го празен.⇒If you don't remember the time, leave it empty.
+До кога⇒Until
+Оставете празно, ако още продължава или не знаете.⇒Leave it empty if it is still going on or you don't know.
+Какво забелязахте?⇒What did you notice?
+Кое умение?⇒Which skill?
+Каква процедура?⇒Which procedure?
+При кого бяхте и какво Ви казаха?⇒Who did you see and what were you told?
+Какво каза лекарят?⇒What did the doctor say?
+Колко силно⇒How strong
+Към кой продукт?⇒With which product?
+По желание. Записва се Вашето наблюдение; то не значи, че продуктът е причината.⇒Optional. This records what you noticed; it does not mean the product is the cause.
+Упойка или седация⇒Anaesthesia or sedation
+Какви усложнения?⇒What complications?
+удара в минута⇒beats per minute
+Още за деня⇒More about the day
+Попълнете само това, което сте забелязали. Празното остава „няма данни“.⇒Fill in only what you noticed. What you leave empty stays “no data”.
+История на поправките⇒Correction history
+Какво е пишело преди всяка поправка. Последната е първа.⇒What was written before each correction. The latest is first.
+Няма поправки⇒No corrections
+Записът е такъв, какъвто е въведен.⇒The record is as it was entered.
+Преди това пишеше:⇒Before this it said:
+Снимките остават само в приложението, шифровани. Не влизат в галерията.⇒Photos stay only in the app, encrypted. They are not saved to the gallery.
+Снимайте отблизо и на светло, за да се чете надписът. Името на аптечния етикет може да закриете.⇒Take it up close and in good light so the text can be read. You can cover the name on a pharmacy label.
+Снимката е запазена, само в приложението.⇒The photo is saved, only in the app.
+Снимката е изтрита.⇒The photo is deleted.
+Температура⇒Temperature
+Сатурация⇒Oxygen saturation
+Пулс⇒Pulse
+Тегло⇒Weight
+Проява или страничен ефект⇒Symptom or side effect
+Загубено умение⇒Lost skill
+Ново умение⇒New skill
+Процедура или анестезия⇒Procedure or anaesthesia
+ЕКГ⇒ECG
+Посещение при лекар⇒Doctor's visit
+Изтрий⇒Delete
+Записът започва с едно докосване, без търсене на приложението. Работи ли без отключване, зависи от телефона.⇒Recording starts with one tap, without finding the app. Whether it works without unlocking depends on the phone.
+Повторно докосване не отменя, а показва „Записано“. Отмяна има с отделния бутон, а отмененото може да се върне в „Днес“.⇒A second tap does not undo: it shows “Saved”. Undo is a separate button, and an undone entry can be brought back in Today.
+Ако пристъп тече повече от час, ново докосване се пази отделно и приложението пита дали е нов.⇒If an episode has been running for more than an hour, a new tap is kept separately and the app asks whether it is a new one.
+„Дневен запис“ е само в големия widget.⇒“Daily entry” is only in the large widget.
+Записано от #⇒Saved, since #
+Отменен бърз запис от #. Да се върне ли?⇒Undone quick entry from #. Bring it back?
+Върни го⇒Bring it back
+Не, изтрий записа⇒No, delete it
+Няма въведен план от лекаря за гърч.⇒No doctor's plan for seizures has been added.
+Ако се притеснявате, звънете на #, без да чакате.⇒If you are worried, call # without waiting.
+Помолете лекаря за писмен план и го въведете в спешната карта.⇒Ask the doctor for a written plan and add it to the emergency card.
+За деня е отбелязан и фактор. Двете остават: факторът може да е бил след пристъпа.⇒A factor is also marked for this day. Both stay: the factor may have come after the episode.
+Още продължава⇒It is still going
+Още ли продължава?⇒Is it still going?
+Краят ще отпадне и цялото време оттогава ще се брои за пристъпа.⇒The end will be removed, and all the time since then will count as part of the episode.
+Пристъпът пак тече.⇒The episode is running again.
+Вече тече пристъп.⇒An episode is already in progress.
+Вече тече пристъп⇒An episode is already in progress
+Да се запише ли и втори, който още трае?⇒Save a second one that is still going?
+Запиши и втори⇒Save a second one
+Повече от 24 часа?⇒Longer than 24 hours?
+По-често е сбъркана датата. Така ли е?⇒More often the date is wrong. Is this right?
+Ще го поправя⇒Correct it
+Още трае⇒Still going
+Знам кога свърши⇒I know when it ended
+Дата на края⇒End date
+Час на края⇒End time
+Краят е преди началото. Проверете часа.⇒The end is before the start. Check the time.
+Краят е в бъдещето. Проверете часа.⇒The end is in the future. Check the time.
+Първо потвърдете колко сте дали.⇒First confirm how much you gave.
+Прекъсването остава в записите. Продължава с попълненото във формата.⇒The break stays in the records. It continues with what is filled in in the form.
+Започва отново от⇒Starts again from
+Не може да е преди спирането.⇒It cannot be before the stop.
+Спешната карта да се отваря ли без отключване?⇒Open the emergency card without unlocking?
+Без отключване всеки, който държи телефона, ще вижда цялата карта на всеки профил: име, рождена дата, тегло, диагноза и генетичен вариант, алергии, рискове, телефони, лечение, последно дадените лекарства и всичко, което сте написали в нея.⇒Without unlocking, anyone holding the phone will see the whole card of every profile: name, date of birth, weight, diagnosis and genetic variant, allergies, risks, contact phones, treatment, recently given medicines and whatever you wrote in it.
+Телефон на д-р Примерова⇒Phone of Dr Sample
+Телефонът не набира вътрешен номер. Напишете го в бележката.⇒The phone cannot dial an extension. Write it in the note.
+Отбелязани приеми през последните # часа⇒Marked doses in the last # hours
+реалният не е записан⇒actual time not recorded
+час по план⇒planned time
+дадено⇒given
+Още за пристъпите⇒More about the episodes
+Започнали до # часа след края на предишния: # от #, за които краят на предишния се знае.⇒Started within # hours after the previous one ended: # of # for which the end of the previous one is known.
+Започнали, докато друг още е траел: #.⇒Started while another one was still going on: #.
+Пристъпи по времетраене: #⇒Episodes by duration: #
+Продължителност⇒Duration
+до # ч⇒up to # h
+над # до # ч⇒over # to # h
+Плегия и дистония по страна⇒Plegia and dystonia by side
+Страна⇒Side
+страната не е отбелязана⇒side not recorded
+Пристъп със смяна на страната е и в двата реда. Часовете са само за периода и включват и пристъпи, започнали преди него.⇒An episode that changed sides is in both rows. The hours cover only this period and include episodes that started before it.
+Какво е записано в дневника и кога. Това не показва от какво е.⇒What was recorded in the diary and when. This does not show what caused it.
+прояви и странични ефекти⇒symptoms and side effects
+≥ поне, ~ около, ># с неизвестен край, ? не е потвърдено⇒≥ at least, ~ about, ># end not known, ? not confirmed
+Покажи липсващ дневник (само в мокъпа)⇒Show a missing diary (mockup only)
+Дневникът не е намерен⇒The diary was not found
+На този телефон е воден дневник, но файлът му сега го няма. Приложението не го е изтрило.⇒A diary has been kept on this phone, but its file is not here now. The app has not deleted it.
+Рестартирайте телефона и опитайте пак. Ако имате архив, внесете го. Новият дневник започва празен.⇒Restart the phone and try again. If you have a backup, import it. A new diary starts empty.
+Внеси архив⇒Import a backup
+Започни нов дневник⇒Start a new diary
+Да започне ли празен дневник?⇒Start an empty diary?
+Ако старият файл се появи по-късно, приложението вече няма да го ползва.⇒If the old file turns up later, the app will no longer use it.
+Реагира ли⇒Whether there is a response
+Промяна в цвета⇒Change of colour
+Пауза в дишането⇒Pause in breathing
+Свистене при вдишване (стридор)⇒Whistling breath (stridor)
+Трудно гълтане⇒Trouble swallowing
+Свой вид пристъп⇒My own type of episode
+Серия от кратки пристъпи⇒Series of short episodes
+Продължение след сън⇒Continues after sleep
+Къде се случи⇒Where it happened
+Според лекар или ЕЕГ гърч ли беше?⇒According to a doctor or EEG, was it a seizure?
+Върна ли се към обичайното⇒Back to usual afterwards
+Чака архив⇒A backup is waiting
+Отворихте го от друго приложение. Нищо не се внася, докато не го прегледате.⇒You opened it from another app. Nothing is imported until you review it.
+Не го внасяй⇒Do not import
+Архивът чака в „Днес“.⇒The backup is waiting in Today.
+Чий е дневникът в този архив?⇒Whose diary is in this backup?
+Мой профил⇒My profile
+На пациент, лекар съм⇒A patient's, I am a doctor
+в архива има непознат профил⇒the backup has an unknown profile
+Ния⇒Nia
+Ако не сте лекар, изберете „Мой профил“, и когато архивът е от друг телефон.⇒If you are not a doctor, choose “My profile”, also when the backup is from another phone.
+архивът е отворен по време на пристъп⇒the backup was opened during an episode
+Не е записано: понеделник, #⇒Not recorded: Monday, #
+Докоснахте „Дадено“, след като беше дошъл следващият прием. Отворете и отбележете правилния.⇒You tapped “Given” after the next dose was due. Open and tick the right one.
+Приеми в #⇒Doses at #
+понеделник, 21 декември⇒Monday, 21 December
+вторник, 22 декември⇒Tuesday, 22 December
+Дневникът е заключен⇒The diary is locked
+PIN код⇒PIN
+Отключи⇒Unlock
+Забравих PIN кода⇒I forgot the PIN
+Ако сте забравили PIN кода⇒If you forgot the PIN
+Записите са цели и нищо не се изтрива, но без PIN кода не могат да се отворят, дори от нас. Не бързайте и опитайте пак.⇒The records are intact and nothing is deleted, but without the PIN they cannot be opened, not even by us. Take your time and try again.
+Ако имате архив: първо се уверете, че файлът е извън този телефон и че знаете паролата му. Записите след архива ще се загубят.⇒If you have a backup: first make sure that you have the file outside this phone and its password. Records added after the backup will be lost.
+После премахнете приложението, инсталирайте го пак и изберете „Имам архив от друг телефон“.⇒Then uninstall the app, install it again and choose “I have a backup from another phone”.
+Ако нямате архив, не премахвайте приложението: така записите ще се изтрият завинаги.⇒If you have no backup, do not uninstall the app: that would delete the records for good.
+Други известия:⇒Other notifications:
+Не е отбелязан приемът в #⇒The # dose is not ticked
+Отворете, за да проверите.⇒Open to check.
+# продукта за двама.⇒# products for two.
+Първото идва, ако телефонът е бил изключен в този час.⇒The first one comes if the phone was off at that time.
+Само в мокъпа: „Дадено“ е докоснато късно⇒Only in the mockup: “Given” was tapped late
+Напомняне за архив⇒Backup reminder
+Колко седмици след последния архив?⇒How many weeks after the last backup?
+1 седмица⇒1 week
+# седмици⇒# weeks
+Добро време за архив⇒A good time for a backup
+Той пази дневника, ако телефонът се загуби.⇒It keeps the diary if the phone is lost.
+Най-много едно известие за периода и нито едно, ако за всеки профил има скорошен архив. Без архив записите са само на този телефон.⇒At most one notification per period, and none if every profile has a recent backup. Without a backup the records are only on this phone.
+Ако телефонът няма заключване, може да изберете PIN код само за дневника.⇒If the phone has no lock, you can choose a PIN just for the diary.
+Виж екрана с PIN код⇒See the PIN screen
+Късно „Дадено“ не се записва за грешен ден: приложението казва и отваря приемите.⇒A late “Given” is not recorded for the wrong day: the app says so and opens the doses.
+Напомнянето за архив е изключено, докато не го включите.⇒The backup reminder is off until you turn it on.
+Неотбелязаният прием остава „няма запис“, а не „пропуснат“.⇒A dose that is not ticked stays “no entry”, not “missed”.
+Пристъпът е изтрит и няма към какво да се запише. Ако върнете пристъпа с „Отмени“, опитайте пак; иначе се изтрива и видеото.⇒The episode has been deleted, so the video has nowhere to go. If you undo the deletion, try again; otherwise the video is deleted too.
+Пристъпът е изтрит и няма към какво да се запише.⇒The episode has been deleted, so the video has nowhere to go.
+пристъпът е изтрит⇒the episode is deleted
+Серия от кратки пристъпи: # запис, брои се за един, а в него са около # пристъпа.⇒Series of short episodes: # record, counted as one, with about # episodes in it.
+# пристъп е записан на части, отбелязани като един; трае, колкото частите му заедно.⇒# episode is recorded in parts marked as one; its duration is the sum of the parts.
+част # от # на същия пристъп⇒part # of # of the same episode
+серия, около #⇒series, about #
+Следващи части на същия пристъп, които тук не се броят: #.⇒Later parts of the same episode, not counted here: #.
+Това не показва от какво е.⇒This does not show what caused it.
+Отговори за дните⇒Answers about the days
+Отговори за пристъпите⇒Answers about the episodes
+отговорено за # ден⇒answered for # day
+отговорено за # дни⇒answered for # days
+отговорено за # пристъп⇒answered for # episode
+отговорено за # пристъпа⇒answered for # episodes
+общо #⇒# in total
+не⇒no
+
+От кога важи новата доза? Отметката пази даденото.⇒When does the new dose apply from? The mark keeps what was given.
+Да, всички с новата⇒Yes, all with the new one
+Не, със старата⇒No, with the old one
+Не всички⇒Not all
+Мама⇒Mum
+Колко приблизително⇒About how many
+Един запис за цялата серия. Брои се за един пристъп.⇒One record for the whole series. It counts as one episode.
+серия, около⇒series, about
+Как го наричате?⇒What do you call it?
+Ако още няма отговор, оставете празно.⇒If there is no answer yet, leave it empty.
+Трудно диша⇒Trouble breathing
+Ако е един и същ пристъп, двата записа се броят за един. Времето между тях не се брои.⇒If it is the same episode, both records count as one. The time between them is not counted.
+Един пристъп с⇒One episode with
+В 24-те часа преди този няма свършил пристъп.⇒No episode ended in the 24 hours before this one.
+У дома⇒At home
+Извън дома⇒Away from home
+извън дома⇒away from home
+у дома⇒at home
+да⇒yes
+При лечението⇒In the treatment
+Лекарствена форма⇒Form
+таблетки⇒tablets
+капсули⇒capsules
+разтвор⇒solution
+масло⇒oil
+прах⇒powder
+Капки в 1 ml, от опаковката⇒Drops in 1 ml, from the pack
+Само се записва. Приложението не изчислява доза.⇒This is only recorded. The app does not calculate a dose.
+Срок на годност⇒Expiry date
+Защо не е даден или не е даден цял⇒Why it was not given or not given in full
+забравихме⇒we forgot
+отказа⇒refused
+повръщаше⇒was vomiting
+спеше⇒was asleep
+имаше пристъп⇒had an episode
+свърши⇒ran out
+лекарят каза⇒doctor's advice
+Кой даде дозата⇒Who gave the dose
+Защо спря кислородът?⇒Why was the oxygen stopped?
+Ако е спрян по-рано от плана.⇒If it was stopped earlier than planned.
+пристъпът свърши⇒the episode ended
+маската не се търпеше⇒the mask could not be tolerated
+кислородът свърши⇒the oxygen ran out
+Какво забелязахте след кислорода?⇒What did you notice after the oxygen?
+суха уста или нос⇒dry mouth or nose
+дразнене на кожата⇒skin irritation
+кашлица⇒cough
+запушен нос⇒blocked nose
+гадене⇒nausea
+промяна в дишането⇒change in breathing
+сънливост⇒sleepiness
+нищо не забелязах⇒I noticed nothing
+След кислорода⇒After oxygen
+защо е спрян и какво сте забелязали⇒why it was stopped and what you noticed
+За безопасност с кислорода⇒Oxygen safety
+Никой не пуши наблизо. Без открит пламък и искри.⇒Nobody smokes nearby. No open flames or sparks.
+Далеч от открит пламък, електроуреди и радиатори, на разстоянието, посочено от доставчика.⇒Away from open flames, electrical appliances and radiators, at the distance your supplier gives.
+Без мазни кремове, масла и вазелин по лицето и ръцете.⇒No greasy creams, oils or petroleum jelly on the face and hands.
+Вкъщи има работещи датчици за дим.⇒There are working smoke alarms at home.
+Бутилката е изправена, закрепена и пазена от удар.⇒The cylinder stands upright, is secured and protected from knocks.
+Напомняне по указанията на NHS за кислород вкъщи, листовката на медицинския кислород (HPRA) и указанията на London Fire Brigade. Дебитът и времето са само от Вашия лекар.⇒A reminder based on the NHS guidance on home oxygen, the medicinal oxygen product information (HPRA) and London Fire Brigade advice. The flow and the time come only from your doctor.
+Обичайният пристъп⇒The usual episode
+Какво успокоява⇒What helps calm
+Хранене⇒Feeding
+Дни без отговор за пристъпите⇒Days with no answer about episodes
+Ако си спомняте нещо, може да го добавите. Ако не, оставете ги така: в справките остават без отговор, а не „нямаше“.⇒If you remember something, you can add it. If not, leave them as they are: in reports they stay without an answer, not as “no episodes”.
+има друг запис за деня⇒something else is recorded for the day
+Общи данни⇒General details
+измерено на⇒measured on
+Отпуска се едната ръка, после кракът. Реагира на гласа ни.⇒One arm goes limp, then the leg. Responds to our voice.
+Тъмна стая и тишина, мама до нея⇒A dark, quiet room with Mum next to her
+През устата, гъсти течности⇒By mouth, thickened liquids
+Отговор за пристъпите⇒Answer about episodes
+Няма отговор⇒No answer
+Децата нямат достъп до оборудването.⇒Children cannot reach the equipment.
+Ако на опаковката е само месец, изберете последния му ден.⇒If the pack shows only a month, choose its last day.
+Файлът се отваря…⇒Opening the file…
+голям архив, още се копира⇒a large backup, still being copied
+е в плана два пъти и двата реда важат. Спрете единия.⇒is in the plan twice and both rows apply. Stop one of them.
+е в плана два пъти и двата реда важат. Не е сигурно кой се дава.⇒is in the plan twice and both rows apply. It is not certain which one is given.
+Спри⇒Stop
+друга промяна⇒other change
+Махни примера с двойния ред⇒Remove the double-row example
+Покажи лекарство, записано два пъти⇒Show a medicine recorded twice
+Насрочена промяна⇒Planned change
+Махни насрочената промяна⇒Remove the planned change
+Махни насрочената промяна?⇒Remove the planned change?
+Насрочената промяна изчезва от историята. Остава каквото важи днес.⇒The planned change disappears from the history. What applies today stays.
+Лечението се промени⇒The treatment changed
+остава в историята⇒kept in the history
+Поправям грешка⇒I am fixing a typing mistake
+никога не е било така⇒it was never given like that
+Поправката важи от #, последната промяна на режима. По-ранните дни остават, както са.⇒The correction applies from #, the last change of the treatment. Earlier days stay as they are.
+Поправката важи от самото начало.⇒The correction applies from the start.
+# прием е отбелязан със старото количество⇒# dose is marked with the old amount
+# приема са отбелязани със старото количество⇒# doses are marked with the old amount
+# прием е без записани капки в # ml⇒# dose has no drops in # ml recorded
+# приема са без записани капки в # ml⇒# doses have no drops in # ml recorded
+Помощ при пристъп е записана веднъж без капки в # ml⇒Aid during an episode is recorded once with no drops in # ml
+Помощ при пристъп е записана # пъти без капки в # ml⇒Aid during an episode is recorded # times with no drops in # ml
+Да се поправи ли и записаното за тях?⇒Correct what is recorded for them too?
+Поправи и тях⇒Correct those too
+Остави ги, както са записани⇒Leave them as recorded
+Помощ при пристъп е записана веднъж със старата доза или концентрация⇒Aid during an episode is recorded once with the old dose or strength
+Помощ при пристъп е записана # пъти със старата доза или концентрация⇒Aid during an episode is recorded # times with the old dose or strength
+От # до # при пристъп е дадено веднъж⇒From # to # it was given once during an episode
+От # до # при пристъп е дадено # пъти⇒From # to # it was given # times during an episode
+Днес при пристъп вече е дадено веднъж⇒It was already given once during an episode today
+Днес при пристъп вече е дадено # пъти⇒It was already given # times during an episode today
+# в #⇒# at #
+✓ # в #⇒✓ # at #
+Данни за спешната карта⇒Emergency card details
+Попълни или промени картата⇒Fill in or change the card
+Запиши тегло⇒Record weight
+Как започва, коя страна, колко трае и какво е различно при гърч.⇒How it starts, which side, how long it lasts and what is different in a seizure.
+Например тъмнина, тишина, позната вещ, близък човек наблизо.⇒For example darkness, quiet, a familiar object, someone close nearby.
+През устата или със сонда, гъстота, трудно гълтане.⇒By mouth or by tube, thickness, trouble swallowing.
+Данни от спешната карта⇒Emergency card details
+Непопълненото в дневника не се показва.⇒Fields not filled in in the diary are not shown.
+Видеа от предишния дневник⇒Videos from the previous diary
+На телефона има 2 видеа и снимки без запис в този дневник. Ако внесете архива от предишния, те пак ще са при пристъпите си, дори архивът да е без видеата.⇒There are 2 videos and photos on this phone with no record in this diary. If you import the backup of the previous diary, they return to their episodes, even if the backup has no videos.
+Да се изтрият ли 2 видеа и снимки?⇒Delete 2 videos and photos?
+Не могат да се върнат. Архив без видеа също не ги връща.⇒They cannot be recovered. A backup without videos does not bring them back either.
+Изтрий ги завинаги⇒Delete them for good
+Остави ги засега⇒Keep them for now
+Остават и в „Архив и експорт“.⇒They are also in “Backup and export”.
+Видеата са изтрити.⇒The videos have been deleted.
+Отказ⇒Cancel
+Дни с различни отговори⇒Days with different answers
+При различни отговори в броя за деня влиза първият.⇒When answers differ, the first one is counted for the day.
+Изтрий и видеата без запис⇒Delete the videos with no record too
+На телефона има 2 видеа и снимки без запис. Не се знае на кой профил или пациент са. Изтритото не може да се върне; без избор остават.⇒There are 2 videos and photos on this phone with no record. It is not known which profile or patient they belong to. Deleted ones cannot be recovered; if you do not choose this, they stay.
+Падна на двора следобед.⇒Fell in the yard in the afternoon.
+Вечерта беше спокойно.⇒The evening was calm.
+След докосване погледнете: бутонът светва и пише „Записано“ с часа на този пристъп, а widget-ът започва да брои. Ако не, докоснете пак. Заключеният телефон понякога не приема докосването, а второ докосване не прави втори запис.⇒After a tap, look: the button lights up and says “Saved” with the start time of this episode, and the widget starts counting. If not, tap again. A locked phone sometimes ignores a tap, and a second tap does not make a second entry.
+За приложението⇒About the app
+лиценз и изходен код⇒licence and source code
+Записва и показва въведеното от Вас. Не поставя диагноза и не замества лекаря.⇒It records and shows what you enter. It does not diagnose and does not replace a doctor.
+Свободен софтуер под GPL 3 или по-нов.⇒Free software under GPL 3 or later.
+Изходен код⇒Source code
+В GitHub. Отваря се браузърът на телефона.⇒On GitHub. Opens the phone's browser.
+Не е намерен браузър⇒No browser was found
+Изходният код е на адрес https://github.com/a-katsarov/ahc-diary. Може да го копирате и да го отворите от друго устройство.⇒The source code is at https://github.com/a-katsarov/ahc-diary. You can copy the address and open it on another device.
+Копирай адреса⇒Copy the address
+Покажи без браузър (само в мокъпа)⇒Show without a browser (mockup only)
+Отваря се браузърът на телефона.⇒The phone's browser opens.
+Затворете прегледа за печат, преди да дадете телефона на друг: заключването на дневника не го покрива.⇒Close the print preview before you hand the phone to someone: the diary lock does not cover it.
+ако я мерите при болест или пристъп⇒if you take it during illness or an episode
+ако имате уред⇒if you have a device
+показва се и в спешната карта⇒also shown on the emergency card
+колко силна е била през деня⇒how strong it was during the day
+брой за деня⇒number for the day
+имало ли е през деня⇒whether it happened during the day
+таблетки, капки, разтвор и други⇒tablets, drops, solution and others
+за всеки продукт от лечението⇒for each product in the treatment
+причината остава при приема⇒the reason stays with the dose
+ако лекарствата се дават от няколко души⇒if several people give the medicines
+отговаря ли по време на пристъпа⇒whether there is a response during the episode
+на кожата или устните⇒of the skin or lips
+дали е спирало дишането⇒whether breathing stopped
+шум при вдишване по време на пристъпа⇒noise on breathing in during the episode
+отделно от трудното дишане⇒separately from trouble breathing
+Вашето име, когато видовете не стигат⇒your own name, when the kinds are not enough
+един запис за много поредни⇒one entry for many in a row
+когато пристъпът се върне след събуждане⇒when the episode returns after waking
+у дома или другаде⇒at home or elsewhere
+отговорът на лекаря, отделно от Вашето мнение⇒the doctor's answer, separate from your opinion
+и след колко време⇒and after how long
+Начална настройка⇒First setup
+Настройка⇒Setup
+Стъпка # от #⇒Step # of #
+Лечение, което се приема редовно⇒Treatment taken regularly
+Напомняния за приемите⇒Dose reminders
+Какво още да се следи⇒What else to track
+Бърз запис от заключен екран⇒Quick entry from the lock screen
+Пазене на данните⇒Keeping the data safe
+Известията са разрешени.⇒Notifications are allowed.
+След докосването телефонът ще попита дали приложението може да показва известия. Нужни са само за напомняния, реклами няма.⇒After you tap, the phone asks whether the app may show notifications. They are only for reminders; there are no ads.
+Разреши известията⇒Allow notifications
+За напомняне е нужно разрешение от телефона.⇒A reminder needs permission from the phone.
+Довърши настройката⇒Finish the setup
+Следва:⇒Next:
+. Записаното досега е запазено.⇒. What you have entered so far is saved.
+Продължи⇒Continue
+Не показвай повече⇒Do not show again
+Остава в „Още“.⇒It stays in “More”.
+Дневникът работи. Всичко може да се промени по всяко време.⇒The diary is ready. Everything can be changed at any time.
+въведени: #⇒entered: #
+телефони: #⇒phone numbers: #
+въведени: #, телефони: #⇒entered: #, phone numbers: #
+включени: #⇒turned on: #
+не приема нищо, по Ваш отговор⇒takes nothing, as you answered
+включени⇒turned on
+всеки ден в #⇒every day at #
+заключването е включено⇒the lock is on
+има напомняне за архив⇒there is a backup reminder
+заключването е включено, има напомняне за архив⇒the lock is on, there is a backup reminder
+Къде: „Лечение“⇒Where: “Treatment”
+Къде: „Още“, „Настройки“⇒Where: “More”, “Settings”
+Къде: „Лечение“ и „Спешна карта“⇒Where: “Treatment” and “Emergency card”
+Къде: „Още“, „Подробности“⇒Where: “More”, “Details”
+Къде: „Още“, „Заключен екран“⇒Where: “More”, “Lock screen”
+Къде: „Още“, „Настройки“ и „Архив“⇒Where: “More”, “Settings” and “Backup”
+Към „Днес“⇒Go to “Today”
+Лекарства, добавки, CBD масло, диета. Добавяйте едно по едно, точно както са предписани. После приемите се отбелязват с едно докосване в „Днес“.⇒Medicines, supplements, CBD oil, diet. Add them one by one, exactly as prescribed. Doses are then marked with one tap in “Today”.
+Добави още⇒Add another
+Не приема нищо⇒Takes nothing
+Напомнянето идва в часовете, които въведохте. Приемът се отбелязва направо от известието.⇒The reminder comes at the times you entered. The dose can be marked right from the notification.
+Името на лекарството не се вижда в известието, докато не го разрешите в „Настройки“.⇒The name of the medicine is not shown in the notification unless you allow it in “Settings”.
+Въведете само това, което лекарят е предписал за пристъп. Появява се като бутон в самия пристъп и в спешната карта. Приложението не предлага лекарство, доза или кога да се даде.⇒Enter only what the doctor has prescribed for an episode. It appears as a button during the episode and on the emergency card. The app does not suggest a medicine, a dose or when to give it.
+По плана от лекаря⇒From the doctor's plan
+Телефони за спешната карта⇒Phone numbers for the emergency card
+Телефон за спешната карта⇒Phone number for the emergency card
+Още няма въведени телефони.⇒No phone numbers entered yet.
+Добави телефон⇒Add a phone number
+Телефон⇒Phone number
+Попълнете името и телефона.⇒Fill in the name and the phone number.
+Пристъпите, дневният запис и лечението вече се следят. Това е по желание. Включете само нужното: по-малко полета се попълват по-лесно.⇒Episodes, the daily entry and the treatment are already tracked. This is optional. Turn on only what you need: fewer fields are easier to fill in.
+Дневният запис отнема под минута. С него и спокойните дни се виждат в справките, а не само пристъпите.⇒The daily entry takes under a minute. With it, reports show the calm days too, not only the episodes.
+Не идва, ако денят вече е попълнен.⇒It does not come if the day is already filled in.
+Пристъпът се записва с едно докосване, без да търсите приложението. Подробностите се добавят после.⇒An episode is recorded with one tap, without looking for the app. Details are added later.
+Бутон на заключения екран⇒Button on the lock screen
+Плъзнете два пъти надолу от горния край на екрана.⇒Swipe down twice from the top of the screen.
+Докоснете молива или „Редактиране“.⇒Tap the pencil or “Edit”.
+Преместете „Пристъп сега“ горе при другите бутони.⇒Move “Episode now” up to the other buttons.
+Добави бутона⇒Add the button
+Widget на началния екран⇒Widget on the home screen
+Задръжте празно място на началния екран.⇒Press and hold an empty spot on the home screen.
+Докоснете „Приспособления“ и намерете „AHC дневник“.⇒Tap “Widgets” and find “AHC Diary”.
+Преместете го, където искате.⇒Move it where you want.
+Добави widget⇒Add the widget
+Тук телефонът пита дали да го добави.⇒Here the phone asks whether to add it.
+Записите са само на този телефон. Няма акаунт и нищо не се изпраща.⇒The records are only on this phone. There is no account and nothing is sent.
+При счупен или загубен телефон записите се връщат само от архив. Прави се от „Още“.⇒If the phone breaks or is lost, records can only come back from a backup. It is made from “More”.
+Напред⇒Next
+Пропусни⇒Skip
+Довърши по-късно⇒Finish later
+стъпка по стъпка⇒step by step
+Щом го запишете, дневникът работи. Следват няколко кратки стъпки и всяка може да се пропусне.⇒Once you save it, the diary is ready. A few short steps follow and each can be skipped.
+Запази и продължи⇒Save and continue
+Запази и настрой стъпка по стъпка⇒Save and set up step by step
+Настрой стъпка по стъпка⇒Set up step by step
+Започва се с език и профил. Езикът е този на телефона, докато не изберете друг. После следват кратки стъпки, които могат да се пропуснат.⇒It starts with the language and a profile. The language is that of the phone until you choose another. Short steps follow and they can be skipped.
+Води през възможностите, за които иначе човек не знае: лечение, напомняния, план при пристъп, допълнителни полета, бърз запис.⇒It leads through things people would not otherwise know about: treatment, reminders, a plan for episodes, extra fields, quick entry.
+Задължителен е само профилът. Всичко друго се пропуска, а „Довърши по-късно“ пази мястото.⇒Only the profile is required. Everything else can be skipped, and “Finish later” keeps the place.
+„Пристъп сега“ е на всяка стъпка: пристъпът не чака настройка.⇒“Episode now” is on every step: an episode does not wait for setup.
+„Не приема нищо“ и „По-късно“ са различни отговори. Пропуснатото никога не се записва като „няма“.⇒“Takes nothing” and “Later” are different answers. What is skipped is never recorded as “none”.
+Разрешението за известия се иска тук, след обяснение защо.⇒Permission for notifications is asked for here, after explaining why.
+Архив, режим за лекар и втори профил не минават през стъпките насила.⇒A backup, doctor mode and a second profile are not forced through the steps.
+Обяснения с картинки не помагат: 70 души, успех 91 % с тях и 94 % без тях, а задачите изглеждат по-трудни. Затова всяка стъпка е истинска форма.⇒Picture tutorials do not help: 70 people, 91% success with them and 94% without, and tasks seem harder. So every step is a real form.
+Приложно изследване, не е здравно приложение.⇒Applied research, not a health app.
+Обяснението преди искане на разрешение влияе на решението.⇒An explanation before asking for permission affects the decision.
+Рецензирано, 473 души.⇒Peer-reviewed, 473 people.
+За начална настройка в здравен дневник няма намерени изследвания.⇒No research was found on first setup in a health diary.
+не е настроено⇒not set up
+проверете дали се вижда на екрана⇒check that it shows on the screen
+Странични ефекти и умения⇒Side effects and skills
+какво сте забелязали и от кога⇒what you noticed and since when
+Умора, болка и падания⇒Tiredness, pain and falls
+въпроси в дневния запис⇒questions in the daily entry
+Хранене и храносмилане⇒Eating and digestion
+задавяне, повръщане и ходене по голяма нужда⇒choking, vomiting and bowel movements
+Измервания с уред⇒Measurements with a device
+температура, сатурация, пулс и тегло⇒temperature, saturation, pulse and weight
+Прегледи и изследвания⇒Visits and tests
+посещения при лекар, ЕКГ и ЕЕГ, процедури⇒doctor visits, ECG and EEG, procedures
+Повече за пристъпите⇒More about episodes
+реакция, цвят, дишане, къде се случи и други⇒response, colour, breathing, where it happened and more
+# от #⇒# of #
+Избери поотделно⇒Choose one by one
+Там са и полетата към лечението: лекарствена форма, капки в 1 ml, срок на годност, кой даде дозата, снимка.⇒The fields for the treatment are there too: dosage form, drops in 1 ml, expiry date, who gave the dose, a photo.
+Там са и полетата към лечението: лекарствена форма, капки в # ml, срок на годност, кой даде дозата, снимка.⇒The fields for the treatment are there too: dosage form, drops in # ml, expiry date, who gave the dose, a photo.
+Няма запис⇒No record
+повърна го⇒vomited
+частично⇒partly
+по-късно⇒later

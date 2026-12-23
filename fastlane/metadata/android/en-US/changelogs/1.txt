@@ -1,0 +1,1 @@
+First version: record episodes and days, medicines and doses, reminders, calendar and timeline, a report for the doctor, an emergency card, videos and photos, quick entry, encrypted backups, doctor mode, and Excel and CSV export. English and Bulgarian.

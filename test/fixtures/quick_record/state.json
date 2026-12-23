@@ -1,0 +1,28 @@
+{
+ "version": 1,
+ "language": "bg",
+ "theme": "dark",
+ "buttonChild": "child-2",
+ "children": [
+  {
+   "id": "child-1",
+   "number": 1,
+   "color": 4288619052,
+   "name": "Първо"
+  },
+  {
+   "id": "child-2",
+   "number": 3,
+   "color": 4282350129,
+   "name": "Второ"
+  }
+ ],
+ "open": {
+  "child-2": {
+   "id": "01a29ed8-0000-7000-8000-000000000001",
+   "at": 1797941400000,
+   "offset": 120,
+   "undoUntil": 1797941700000
+  }
+ }
+}

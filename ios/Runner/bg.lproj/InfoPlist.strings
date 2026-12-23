@@ -1,0 +1,6 @@
+/* Името под иконата и над известията. */
+"CFBundleDisplayName" = "AHC дневник";
+"CFBundleName" = "AHC дневник";
+"NSFaceIDUsageDescription" = "За отключване на дневника.";
+"NSCameraUsageDescription" = "За видео на пристъп или снимка на опаковка. Пазят се в приложението и влизат в архив само ако изберете.";
+"NSMicrophoneUsageDescription" = "За звука във видеото на пристъпа.";

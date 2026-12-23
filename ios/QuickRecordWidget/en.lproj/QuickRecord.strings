@@ -1,0 +1,15 @@
+"episode" = "Episode now";
+"description" = "Records the start of an episode with one tap";
+"daily" = "Daily entry";
+"undo" = "Undo";
+"undo_label" = "Undo the episode since %@";
+"child" = "%ld";
+"child_spoken" = "number %ld";
+"running" = "Episode running";
+"since" = "since %@";
+"tap" = "Tap to record";
+"setup" = "Open the app to start";
+"saved" = "Saved";
+"new" = "New episode";
+"later" = "Choose later";
+"failed" = "Not saved. Open the app.";

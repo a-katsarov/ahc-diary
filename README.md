@@ -10,7 +10,7 @@
 <p align="center">
   <a href="#license"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-informational?style=flat" alt="License: GPL-3.0-or-later"></a>
   <a href="#status"><img src="https://img.shields.io/badge/platforms-Android%20%7C%20iOS-informational?style=flat" alt="Platforms: Android, iOS"></a>
-  <a href="#status"><img src="https://img.shields.io/badge/built%20with-Flutter-informational?style=flat" alt="Built with Flutter"></a>
+  <a href="#building"><img src="https://img.shields.io/badge/built%20with-Flutter-informational?style=flat" alt="Built with Flutter"></a>
   <a href="#languages"><img src="https://img.shields.io/badge/languages-English%20%7C%20%D0%91%D1%8A%D0%BB%D0%B3%D0%B0%D1%80%D1%81%D0%BA%D0%B8-informational?style=flat" alt="Languages: English, Bulgarian"></a>
   <a href="#status"><img src="https://img.shields.io/badge/status-in%20development-orange?style=flat" alt="Status: in development"></a>
 </p>
@@ -18,14 +18,14 @@
 <p align="center">
   <a href="#features"><b>Features</b></a> ·
   <a href="PRIVACY.md"><b>Privacy</b></a> ·
-  <a href="#status">Status</a> ·
+  <a href="#building">Building</a> ·
   <a href="#на-български">Български</a>
 </p>
 
 ![Three screens of the app: the day so far, an episode being timed, and the calendar of the last weeks](docs/images/app-overview.webp)
 
-> **An early version.** There is no release yet, it has not been tried on a real phone, and the iPhone version has
-> never been built. It is not a medical device.
+> **An early version.** There is no release yet, trying it on a real phone has only just begun, and the iPhone
+> version has never been built. It is not a medical device.
 
 AHC is a rare neurological condition with recurring episodes of paralysis or dystonia and, in some people, epileptic
 seizures. At each appointment the person or their family is asked again what happened, when, and what was going on
@@ -46,10 +46,13 @@ encrypted. The [privacy policy](PRIVACY.md) ([Български](PRIVACY.bg.md)
 
 ## Features
 
-- **Episodes.** Start one with a tap or add a past one, with type, body parts, severity and the help given.
+- **A guided start.** Step by step through the profile, regular medicines, reminders and the emergency card. Only the
+  profile is required; the rest can be skipped and finished later.
+- **Episodes.** Start one with a tap or add a past one, with type, body parts and the help given. If the severity
+  changes while it lasts, each change is kept with its time.
 - **The day as a whole.** Weakness or stiffness, sleep, mood, walking, speech, eating and factors you choose.
 - **Treatment.** Medicines, supplements, diet, CBD, oxygen and rescue medicines from the doctor's plan, each dose as
-  it is given, and a history of changes. Every name and amount is typed by you; the app has none of its own.
+  given or missed, and a history of changes. A dose nobody marked stays “no record”. Every name and amount is typed by you; the app has none of its own.
 - **More detail, when wanted.** Videos of episodes, photos of medicine packages, symptoms, measurements, skills,
   tests, procedures and doctor visits. These fields are hidden until you turn them on.
 - **For the doctor.** A calendar, a timeline and a report to print or save as PDF.
@@ -82,8 +85,9 @@ The pictures are of the app itself, with made-up data.
 
 AHC Diary is in development.
 
-- There is **no release**, so there is nothing to install. The source code is not here yet; it will be added soon.
-- It is checked by automated tests and, in part, in an Android emulator. It has **not been tried on a real phone**.
+- There is **no release**, so there is nothing to install. It can be built from the source.
+- It is checked by automated tests and, in part, in an Android emulator. Trying it
+  on a **real phone has only just begun**.
 - The **iPhone version has never been built**.
 - The medical wording has not been reviewed by a neurologist, and the privacy texts have not been reviewed by a
   lawyer.
@@ -98,20 +102,46 @@ follow your doctor's plan and call 112 or your local emergency number.
 
 ## На български
 
-„Дневник за AHC“ е офлайн дневник за хора с алтернираща хемиплегия и близките им, на всяка възраст. С едно
+„AHC дневник“ е офлайн дневник за хора с алтернираща хемиплегия и близките им, на всяка възраст. С едно
 докосване записвате пристъп, отбелязвате как е минал денят и какво е дадено, а после показвате на лекаря календар
 и отчет. Дневникът остава на телефона Ви: няма акаунт, сървър, реклами и статистика. Приложението е на български и
 английски.
 
-Това е **ранна версия**: още няма издание, не е пробвана на истински телефон, а версията за iPhone не е сглобявана.
+Това е **ранна версия**: още няма издание, пробата на истински телефон едва започва, а версията за iPhone не е сглобявана.
 Приложението **не е медицинско изделие** и не замества лекаря. При спешен случай следвайте плана от лекаря и се
 обадете на 112. Вижте [политиката за поверителност](PRIVACY.bg.md).
 
+## The repository
+
+| | |
+|---|---|
+| `lib/` | the app (Flutter): data, rules and screens |
+| `android/`, `ios/` | the parts for each system: quick entry, reminders, opening a backup |
+| `test/` | the automated tests |
+| `third_party/` | the source of SQLite3 Multiple Ciphers |
+| `assets/`, `drift_schemas/` | fonts, licence texts, word lists for passwords; the database schema |
+| `tool/` | build, check and screenshot scripts |
+| `docs/` | [developing](docs/DEVELOPMENT.md), the product description and the mock-up (in Bulgarian) |
+| `fastlane/` | texts for the app stores |
+
+## Building
+
+You need Flutter 3.50.2.
+
+```sh
+flutter pub get
+dart run build_runner build
+flutter run
+```
+
+How the code is organised, how to test it and what must not be changed lightly is in
+[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md).
+
 ## Contributing
 
-The source code will be added to this repository soon. Until then, questions and ideas are welcome at
-diary@ahcbg.org. Report vulnerabilities as described in [SECURITY.md](SECURITY.md), not in a public issue. Never put
-real health data, names, photos or videos of a real person in an issue.
+See [CONTRIBUTING.md](CONTRIBUTING.md), and report vulnerabilities as described in [SECURITY.md](SECURITY.md), not in a
+public issue. Never put real health data, names, photos or videos of a real person in an issue, a test or a
+screenshot. The source is at <https://github.com/a-katsarov/ahc-diary>.
 
 ## Languages
 
@@ -130,7 +160,7 @@ The full text is in [LICENSE](LICENSE). [LICENSE-EXCEPTIONS.md](LICENSE-EXCEPTIO
 application stores and covers names and trademarks. This project is not made or endorsed by any organisation.
 
 The Raleway and Source Sans Pro fonts are under the SIL Open Font License 1.1, and SQLite3 Multiple Ciphers is under
-the MIT License; their texts come with the source code. Other packages keep their own licenses, which
+the MIT License; their texts are in [assets/licenses](assets/licenses). Other packages keep their own licenses, which
 the app lists under More → Licences.
 
 The word lists for suggested backup passwords (`assets/backup/words_bg.txt` and `words_en.txt`) were written for this

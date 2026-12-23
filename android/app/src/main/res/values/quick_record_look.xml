@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="quick_record_text">#0B3447</color>
+    <color name="quick_record_button_text">#FFFFFF</color>
+    <drawable name="quick_record_panel">@drawable/quick_record_panel_light</drawable>
+    <drawable name="quick_record_button">@drawable/quick_record_button_light</drawable>
+    <drawable name="quick_record_soft">@drawable/quick_record_soft_light</drawable>
+</resources>

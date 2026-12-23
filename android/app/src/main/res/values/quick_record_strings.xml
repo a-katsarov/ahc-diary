@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Името на бутона е до 18 знака. Тези надписи системата взима на езика на телефона. -->
+    <string name="quick_record_episode">Episode now</string>
+    <string name="quick_record_description">Records the start of an episode with one tap</string>
+
+    <string name="quick_record_daily">Daily entry</string>
+    <string name="quick_record_undo">Undo</string>
+    <string name="quick_record_child">%1$d</string>
+    <string name="quick_record_child_spoken">number %1$d</string>
+    <string name="quick_record_running">Episode running</string>
+    <string name="quick_record_since">since %1$s</string>
+    <string name="quick_record_saved">Saved %1$s</string>
+    <string name="quick_record_new">New episode</string>
+    <string name="quick_record_later">Choose later</string>
+    <string name="quick_record_failed">Not saved. Open the app.</string>
+    <string name="quick_record_setup">Open the app to start</string>
+    <string name="quick_record_undo_label">Undo the episode since %1$s</string>
+</resources>

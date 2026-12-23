@@ -126,7 +126,8 @@ and import it.
 
 ## Notifications, the lock screen and quick entry
 
-Notifications never contain a name or the diagnosis. A medicine name
+Notifications never contain a person's name. The phone shows the name of the app,
+“AHC Diary”, above each of them, so the condition can be guessed from it. A medicine name
 appears only if you allow it. The phone keeps the waiting notifications outside
 the encrypted database, with the times and internal numbers, and with the medicine
 name if you allowed it.
@@ -135,7 +136,8 @@ The quick entry button and widget do not show the diagnosis, the type of episode
 or the number of records. A tap saves only the time and an internal number; the
 app adds it to the diary when it is opened. They work while the diary is locked,
 and while an episode is running its start time can be seen. On Android the button
-also records while the phone is locked, if the phone allows that. If you allow the
+also records while the phone is locked, if the phone allows that. A locked phone sometimes treats a tap as
+accidental; then the button does not show “Saved” and nothing is recorded. If you allow the
 names, anyone holding the phone will see them.
 
 You can also choose to let the emergency card open without unlocking the diary.
@@ -221,6 +223,9 @@ remove backups or other files you have saved or sent, or copies on other phones.
 A phone with malicious software, an unlocked phone in someone else's hands when
 the diary lock is off, a screenshot you allow and send, and a backup whose
 password someone else knows.
+
+The print preview is a window of Android and can stay visible from the recent apps
+until you close it. Close it before you hand the phone to someone.
 
 ## Changes
 

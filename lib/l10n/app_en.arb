@@ -1,0 +1,4430 @@
+{
+  "@@locale": "en",
+  "appName": "AHC Diary",
+  "@appName": {
+    "description": "Full name, only inside the app"
+  },
+  "appTaskName": "AHC Diary",
+  "@appTaskName": {
+    "description": "Name in the task switcher, the same as under the icon"
+  },
+  "appFileName": "Diary",
+  "@appFileName": {
+    "description": "Start of the names of shared files: no diagnosis"
+  },
+  "navToday": "Today",
+  "navReports": "Reports",
+  "navTreatment": "Treatment",
+  "navMore": "More",
+  "commonBack": "Back",
+  "commonSave": "Save",
+  "commonDone": "Done",
+  "commonCancel": "Cancel",
+  "commonClose": "Close",
+  "commonUndo": "Undo",
+  "commonDelete": "Delete",
+  "commonRetry": "Try again",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonNotSure": "Not sure",
+  "commonOn": "On",
+  "commonOff": "Off",
+  "commonOther": "Other",
+  "commonNoData": "no data",
+  "commonDate": "Date",
+  "commonTime": "Time",
+  "commonDecrease": "Decrease: {label}",
+  "@commonDecrease": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "commonIncrease": "Increase: {label}",
+  "@commonIncrease": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "commonSelected": "selected",
+  "commonLoadError": "This could not be loaded. Your records are not deleted.",
+  "commonSaveError": "This could not be saved. Please try again.",
+  "commonComingSoon": "This part is not ready yet.",
+  "formatMinutes": "{minutes} min",
+  "@formatMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "formatHours": "{hours} h",
+  "@formatHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "formatHoursMinutes": "{hours} h {minutes} min",
+  "@formatHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "formatAtLeast": "at least {duration}",
+  "@formatAtLeast": {
+    "description": "An episode is still open",
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "formatCountOf": "{count} of {total}",
+  "@formatCountOf": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "formatAge": "{years, plural, =0{under 1 year} =1{1 year} other{{years} years}}",
+  "@formatAge": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "todayTitle": "Today, {date}",
+  "@todayTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "todayDarkMode": "Dark mode",
+  "todayEmergencyCard": "Emergency card",
+  "todayEpisodeNow": "Episode now",
+  "todayAddPast": "Add a past episode",
+  "todayDailyTitle": "Daily entry",
+  "todayDailyHint": "Takes under a minute.",
+  "todayEpisodeRunning": "Episode in progress",
+  "todayTypeNotChosen": "type not chosen",
+  "todayAsleep": "{type}, asleep",
+  "@todayAsleep": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "todayStillGoing": "Is it still going?",
+  "todayStillGoingYes": "Yes, still going",
+  "todayStillGoingNo": "No, it has ended",
+  "todayDayTitle": "The day so far",
+  "todayNoEpisodes": "No episodes recorded. That does not mean there were none: confirm in the daily entry.",
+  "todayDailyEmpty": "Not filled in yet. Takes under a minute.",
+  "todayDailyStarted": "Started. You have not said whether there were episodes.",
+  "todayDailyDone": "Complete. You can change it.",
+  "todayDailyConflict": "It says there were no episodes, but one is recorded. Please check.",
+  "todayDailyView": "Open",
+  "todayWeekTitle": "Last 7 days",
+  "todayWeekEpisodes": "Hours in episodes",
+  "todayWeekLegend": "≥ at least, ~ about, >0 end not known, ? not confirmed",
+  "todayWeekWeakness": "Weakness through the day, outside episodes: from 0 (none) to 3 (severe). Hatched: no data.",
+  "todayWeekUnclear": "no episode recorded, not confirmed",
+  "todayWeekUnknown": "episode of unknown duration",
+  "todayDailyOpen": "Fill in",
+  "todayNoChildTitle": "Add a profile to start",
+  "todayNoChildBody": "A name and a date of birth are enough. Everything stays on this phone.",
+  "episodeLiveTitle": "{name}: episode",
+  "@episodeLiveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeDetailsTitle": "Episode",
+  "episodeStartSaved": "Episode recorded.",
+  "episodeStartSavedHint": "The time is saved. Everything else can wait.",
+  "episodeStartedAt": "Started {time}",
+  "@episodeStartedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeStartedAbout": "Started about {time}",
+  "@episodeStartedAbout": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeFoundAt": "Start unknown, found at {time}",
+  "@episodeFoundAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAbout": "about {time}",
+  "@episodeAbout": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeEarlier": "{minutes} min earlier",
+  "@episodeEarlier": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "episodeOtherStart": "Another time",
+  "episodeFound": "Found like this",
+  "episodeWhatSee": "What do you see?",
+  "episodeWhatSeeHint": "A limb that is weak all day goes in the daily entry.",
+  "episodeWhatSaw": "What did you see?",
+  "episodeWhere": "Where?",
+  "episodeWhatHappened": "What happened?",
+  "episodeSwitchSides": "Switched sides",
+  "episodeSideMissing": "First mark which side is affected.",
+  "episodeFellAsleep": "Fell asleep",
+  "episodeWokeUp": "Woke up",
+  "episodeGave": "Gave something for it",
+  "episodeVideo": "Record video",
+  "episodeLogPassed": "{sign}: passed",
+  "@episodeLogPassed": {
+    "placeholders": {
+      "sign": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeSignQuestion": "Has it passed, or was it a mistake?",
+  "episodeSignPassed": "It passed",
+  "episodeSignMistake": "It was a mistake",
+  "episodeBothSides": "Both sides are already affected.",
+  "episodeSecondTitle": "An episode is already in progress",
+  "episodeSecondBody": "It started at {start}. Save a second one that is still going?",
+  "@episodeSecondBody": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeSecondSave": "Save a second one",
+  "episodeReopened": "The episode is running again.",
+  "episodeReopenTitle": "Is it still going?",
+  "episodeReopenBody": "The end at {end} will be removed, and all the time since then will count as part of the episode.",
+  "@episodeReopenBody": {
+    "placeholders": {
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLongTitle": "Longer than 24 hours?",
+  "episodeLongBody": "From {start} to {end}. Is that right?",
+  "@episodeLongBody": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLongFix": "Correct it",
+  "episodeAfterEnd": "Recorded after the end: {what}. Check the end time.",
+  "@episodeAfterEnd": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidNotGiven": "I did not give it",
+  "episodeLogVideo": "Video",
+  "episodeLogResponds": "Responds: {answer}",
+  "@episodeLogResponds": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeBreathing": "Trouble breathing or swallowing",
+  "episodeBreathingOnly": "Trouble breathing",
+  "episodeBreathingHint": "The emergency card is at the top right.",
+  "episodePain": "In pain",
+  "episodeAfterSleep": "How is it after sleep?",
+  "episodeAfterSleepGone": "Gone",
+  "episodeAfterSleepMilder": "Milder",
+  "episodeAfterSleepSame": "The same",
+  "episodeAfterSleepGoneHint": "If it has passed, tap “Episode ended”. If it returns within minutes, continue this record.",
+  "episodeSeizureAsk": "Ask the doctor for a written plan and add it to the emergency card.",
+  "episodeSeizureTitle": "No doctor's plan for seizures has been added.",
+  "episodeSeizureBody": "If you are worried, call {number} without waiting.",
+  "@episodeSeizureBody": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeDoctorPlan": "Doctor's plan:",
+  "episodeCourse": "Course of the episode",
+  "episodeLogStart": "Start",
+  "episodeLogEnd": "End",
+  "episodeLogType": "Type: {type}",
+  "@episodeLogType": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogChanged": "Changed to: {type}",
+  "@episodeLogChanged": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogParts": "Affected: {parts}",
+  "@episodeLogParts": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogSwitched": "Switched sides: {parts}",
+  "@episodeLogSwitched": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogAfterSleep": "After sleep: {state}",
+  "@episodeLogAfterSleep": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogNoOxygen": "Oxygen not given. {reason}",
+  "@episodeLogNoOxygen": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogGiven": "Given: {what}",
+  "@episodeLogGiven": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogTried": "Tried: {what}",
+  "@episodeLogTried": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogOxygenOn": "Started: {what}",
+  "@episodeLogOxygenOn": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogOxygenOff": "Oxygen stopped, after {duration}",
+  "@episodeLogOxygenOff": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogRemove": "Remove: {text}",
+  "@episodeLogRemove": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeLogRemoved": "Removed: {text}",
+  "@episodeLogRemoved": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeEnded": "Episode ended",
+  "episodeStillGoing": "Still going, back to Today",
+  "episodeEndedEarlier": "It ended earlier, or I don't know when",
+  "episodeNoneOpen": "No episode in progress",
+  "episodeOtherOpen": "Another episode is in progress",
+  "episodeMissing": "This episode is not here",
+  "episodeMissingBody": "It may have been deleted.",
+  "episodeToToday": "Back to Today",
+  "episodeMove": "Move to another profile",
+  "episodeMoveBody": "Everything about the episode is moved: its course, affected parts, help given, observations and video. The daily entry and the factors for the day are not moved. The treatment plan stays in this profile too.",
+  "episodeMoved": "Moved to {name}.",
+  "@episodeMoved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeMoveUnsavedVideo": "Save the video first, then move the episode.",
+  "episodeMoveUnconfirmed": "First confirm how much you gave: {what}. The plan stays in this profile.",
+  "@episodeMoveUnconfirmed": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeNotSavedStay": "This could not be saved. Please try again, or leave with “Back”.",
+  "episodeBeforeBoth": "It says “{answer}”, and for this day there is also: {factors}. Both stay: the factor may have come after the episode.",
+  "@episodeBeforeBoth": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      },
+      "factors": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeSeriesHint": "One record for the whole series. It counts as one episode.",
+  "episodeSeriesCount": "About how many",
+  "episodeSeriesAbout": "series, about {count}",
+  "@episodeSeriesAbout": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "episodeContinuesHint": "If it is the same episode, both records count as one. The time between them is not counted.",
+  "episodeContinuesSame": "One episode with: {type}, {range}",
+  "@episodeContinuesSame": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeContinuesNone": "No episode ended in the 24 hours before this one.",
+  "episodeOwnTypeLabel": "What do you call it?",
+  "episodeOwnTypeHint": "Optional. Your own name is shown instead of “Other”.",
+  "episodeDoctorConfirmedHint": "If there is no answer yet, leave it empty.",
+  "episodePastSaved": "Saved.",
+  "episodeDelete": "Delete record",
+  "episodeDeleted": "The record was deleted.",
+  "episodeAidTitle": "What did you give at {time}?",
+  "@episodeAidTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidTitlePast": "What did you give?",
+  "episodeAidNone": "Nothing has been entered for episodes yet.",
+  "episodeAidOther": "Something else",
+  "episodeAidSetUp": "Set up medicines and doses",
+  "episodeAidStartOxygen": "Start oxygen",
+  "episodeAidNoOxygen": "Didn't give oxygen? Why:",
+  "episodeAidNotAtHand": "Not at hand",
+  "episodeAidMaskRefused": "Won't tolerate the mask",
+  "episodeAidEndedFirst": "Episode ended first",
+  "episodeAidAgo": "At {time}, {duration} ago",
+  "@episodeAidAgo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidAfterStart": "At {time}, {duration} after the start",
+  "@episodeAidAfterStart": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidRunning": "Started at {time}, running for {duration}",
+  "@episodeAidRunning": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidStopped": "Started at {time}, stopped after {duration}",
+  "@episodeAidStopped": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidNotStopped": "Started at {time}, stop time not recorded",
+  "@episodeAidNotStopped": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidStop": "Oxygen stopped",
+  "episodeAidTolerated": "Did they tolerate the mask?",
+  "episodeAidPartly": "Partly",
+  "episodeAidPlan": "Per the plan: {text}",
+  "@episodeAidPlan": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidConfirm": "Did you give exactly this much?",
+  "episodeAidConfirmYes": "Yes, {amount}",
+  "@episodeAidConfirmYes": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidDifferent": "I gave a different amount",
+  "episodeAidUnconfirmed": "amount not confirmed",
+  "episodeAidActual": "What and how much you actually gave",
+  "episodeAidName": "What you gave",
+  "episodeAidAmount": "How much you actually gave",
+  "episodeAidMissing": "Enter what you gave.",
+  "episodeAidKept": "What you actually gave is recorded. The plan does not change.",
+  "episodeAidGone": "Removed from the plan",
+  "episodeAidEdit": "Change",
+  "episodeAidDelete": "Delete",
+  "episodeAidFlow": "{flow} L/min",
+  "@episodeAidFlow": {
+    "placeholders": {
+      "flow": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeAidGivenOn": "Date given",
+  "episodeAidGivenAt": "Time given",
+  "episodeAidStoppedOn": "Date stopped",
+  "episodeAidStoppedAt": "Time stopped",
+  "episodeQuestionsTitle": "A few more questions",
+  "episodeQuestionsHint": "Already saved. Everything below can be skipped.",
+  "episodeShowAll": "Correct the time, type or place",
+  "episodeRange": "{start} to {end}",
+  "@episodeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeOpenSince": "{start}, still going",
+  "@episodeOpenSince": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeEndUnknown": "{start}, end not known",
+  "@episodeEndUnknown": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeDurationUnknown": "end not known",
+  "episodeTypeTitle": "Type",
+  "episodeTypesSeen": "During the episode: {types}. If it was both plegia and dystonia, choose “Mixed”.",
+  "@episodeTypesSeen": {
+    "placeholders": {
+      "types": {
+        "type": "String"
+      }
+    }
+  },
+  "episodeSeverityNow": "How severe is it now?",
+  "episodeLogSeverityUnclear": "Severity: can't tell",
+  "episodeSeverity": "How severe was it?",
+  "episodeBefore": "Was there anything before it?",
+  "episodeBeforeHint": "Recorded for the whole day. You are only noting what was there, not what caused it.",
+  "episodeAidEffect": "After the help, the episode",
+  "episodeAidEffectStopped": "stopped",
+  "episodeAidEffectEased": "eased",
+  "episodeAidEffectUnchanged": "did not change",
+  "episodeAidEffectCannotTell": "can't tell",
+  "episodeHowEnded": "How did it end?",
+  "episodeEndingAwake": "While awake",
+  "episodeEndingSleep": "With sleep",
+  "episodeEndingNotSeen": "Didn't see",
+  "episodeSeizureOpinion": "Do you think it was a seizure?",
+  "episodeNote": "Note",
+  "episodeNoteHint": "Optional; keyboard dictation works too",
+  "episodeWhenStarted": "When did it start?",
+  "episodeWhenEnded": "When did it end?",
+  "episodeEndDate": "End date",
+  "episodeEndTime": "End time",
+  "episodeTimeExact": "Exact time",
+  "episodeTimeApproximate": "Approximate time",
+  "episodeSaveEnd": "Save the end",
+  "episodeEndNotKnown": "I don't know when it ended",
+  "episodeEndNotKnownHint": "It will be closed without a made-up end time.",
+  "episodeReopen": "It is still going",
+  "episodeErrorStartFuture": "The start is in the future. Check the time.",
+  "episodeErrorEndFuture": "The end is in the future. Check the time.",
+  "episodeErrorEndBefore": "The end is before the start. Check the time.",
+  "episodeErrorTimeMissing": "Choose a time.",
+  "episodeErrorFuture": "This time is in the future.",
+  "episodeErrorStopBefore": "Stopped before it was given.",
+  "episodeNotSavedYet": "Not saved. The earlier time is kept until you correct this.",
+  "episodePastHour": "An hour ago",
+  "episodePastMorning": "This morning",
+  "episodePastNight": "Last night",
+  "episodePastYesterday": "Yesterday",
+  "episodeHowLong": "How long did it last?",
+  "episodeBandUnder5": "under 5 min",
+  "episodeBand5": "5–30 min",
+  "episodeBand30": "30–60 min",
+  "episodeBand60": "1–6 h",
+  "episodeBand360": "6–12 h",
+  "episodeBand720": "12–24 h",
+  "episodeBandOngoing": "Still going",
+  "episodeBandExact": "I know when it ended",
+  "episodeLengthMissing": "Choose how long it lasted.",
+  "episodeLengthTooLong": "Less time than that has passed since the start.",
+  "episodePastKept": "Both when it happened and when you entered it are kept.",
+  "episodePastTitle": "Past episode",
+  "dailyPreviousDay": "Previous day",
+  "dailyNextDay": "Next day",
+  "dailyToday": "Today, {date}",
+  "@dailyToday": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "dailySavedHint": "Every tap is saved at once. Tap an answer again to clear it.",
+  "dailyEpisodesToday": "Episodes today",
+  "dailyEpisodesDay": "Episodes on this day",
+  "dailyRecorded": "Recorded so far: {count}",
+  "@dailyRecorded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyStatusNone": "None",
+  "dailyStatusAll": "All are recorded",
+  "dailyStatusMissed": "I may have missed some",
+  "dailyConflict": "The two do not match.",
+  "dailyConflictBody": "You marked “None”, but an episode is recorded for this day. Nothing was changed: correct the answer or the episode.",
+  "dailyOverall": "How was the day compared with usual?",
+  "dailyStates": "State between episodes",
+  "dailyStatesHint": "For a weak or stiff limb during the day with no clear start or end. Not counted as an episode.",
+  "dailyWeakness": "Weakness, floppy limb",
+  "dailyWeaknessHint": "Hemiplegic state",
+  "dailyStiffness": "Stiffness, twisting",
+  "dailyStiffnessHint": "Dystonic state",
+  "dailyWhere": "Where?",
+  "dailyWhen": "When?",
+  "dailyCleared": "The answer was cleared.",
+  "dailyManaged": "How did they manage?",
+  "dailyWalking": "Walking",
+  "dailySpeech": "Speech",
+  "dailyEating": "Eating and swallowing",
+  "dailyMood": "Mood",
+  "dailySleep": "Night sleep",
+  "dailySleepHours": "Hours of sleep",
+  "dailyAwakenings": "Wake-ups",
+  "dailyClear": "Clear: {label}",
+  "@dailyClear": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "dailyFactorsToday": "What happened today?",
+  "dailyFactorsDay": "What happened that day?",
+  "dailyFactorsHint": "Tick these even when there was no episode. Otherwise the comparison is misleading.",
+  "dailyNote": "Note",
+  "dailyNoteHint": "Optional; keyboard dictation works too",
+  "dailySaved": "The day is saved.",
+  "dailySavedUnconfirmed": "Saved. You have not said whether there were episodes, so the day stays unconfirmed.",
+  "dailyTitle": "Daily entry: {name}",
+  "@dailyTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentTitle": "Treatment: {name}",
+  "@treatmentTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentAdd": "Add treatment",
+  "treatmentAddTitle": "Add treatment",
+  "treatmentEditTitle": "Edit treatment",
+  "treatmentRowHint": "Tap a row to change the dose, time or route.",
+  "treatmentDuring": "During an episode",
+  "treatmentOngoing": "Ongoing",
+  "treatmentDuringEmpty": "Nothing entered for episodes yet.",
+  "treatmentOngoingEmpty": "Nothing entered yet.",
+  "treatmentAllDay": "during the day",
+  "treatmentNoRecords": "no doses recorded yet",
+  "treatmentLastDays": "Counts are of single doses due in the last 30 days, up to yesterday.",
+  "treatmentReminderOn": "with a reminder",
+  "treatmentPending": "from {date}: {value}",
+  "@treatmentPending": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPendingForm": "This is what applies from {date}. The current one is in the list.",
+  "@treatmentPendingForm": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPendingDrop": "Remove the planned change",
+  "treatmentPendingDropBody": "The planned change disappears from the history. What applies today stays.",
+  "treatmentStartsOn": "starts on {date}",
+  "@treatmentStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentStopsOn": "stops on {date}",
+  "@treatmentStopsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentStoppedTitle": "Stopped",
+  "treatmentStoppedOn": "stopped from {date}",
+  "@treatmentStoppedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentHistory": "Change history",
+  "treatmentHistoryEmpty": "No changes recorded yet.",
+  "treatmentDuplicate": "{name} is in the plan twice and both rows apply. Stop one of them.",
+  "@treatmentDuplicate": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentDuplicateStop": "Stop: {what}",
+  "@treatmentDuplicateStop": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentSince": "from {date}",
+  "@treatmentSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentHistoryAll": "Show all: {count}",
+  "@treatmentHistoryAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentHistoryChange": "was {before}, now {after}",
+  "@treatmentHistoryChange": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentHistoryWas": "was {before}",
+  "@treatmentHistoryWas": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentHistoryReason": "Reason: {reason}",
+  "@treatmentHistoryReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentNothing": "none",
+  "treatmentExact": "Enter exactly what was prescribed or is printed on the pack. The app does not calculate or check doses.",
+  "treatmentWhen": "When is it given?",
+  "treatmentWhat": "What is it?",
+  "treatmentName": "Name",
+  "treatmentMeasureName": "What you do",
+  "treatmentOxygenName": "Name, optional",
+  "treatmentDose": "Amount per dose",
+  "treatmentAmount": "Amount each time",
+  "treatmentUnit": "Unit",
+  "treatmentUnitOther": "another unit",
+  "treatmentUnitText": "The unit in your own words",
+  "treatmentStrength": "Strength",
+  "treatmentStrengthUnknown": "strength at that time was not recorded",
+  "treatmentStrengthHint": "As printed on the pack.",
+  "treatmentCbdStrength": "CBD and THC per 1 ml",
+  "treatmentCbdStrengthHint": "From the label.",
+  "treatmentCbdType": "Type of oil",
+  "treatmentCbdPharmaceutical": "pharmaceutical CBD",
+  "treatmentCbdIsolate": "isolate",
+  "treatmentCbdBroad": "no THC (broad-spectrum)",
+  "treatmentCbdFull": "with THC (full-spectrum)",
+  "treatmentUnknown": "not sure",
+  "treatmentFood": "Food",
+  "treatmentFoodWith": "always with food",
+  "treatmentFoodWithout": "always without food",
+  "treatmentFoodVaries": "varies",
+  "treatmentBrand": "Brand and batch",
+  "treatmentRoute": "Route",
+  "treatmentFlow": "Flow, L/min",
+  "treatmentMinutes": "Minutes",
+  "treatmentFlowValue": "{flow} L/min",
+  "@treatmentFlowValue": {
+    "placeholders": {
+      "flow": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentWrittenUnits": "mg=mg|mg.|milligram|milligrams; ml=ml|ml.|milliliter|milliliters|millilitre|millilitres; mcg=\u00b5g|\u03bcg|ug|mcg|mcg.|microgram|micrograms; g=g|g.|gram|grams; iu=iu|iu.; drops=drop|drops; tablets=tablet|tablets|tab|tab.|tabs|tabs.; capsules=capsule|capsules|cap|cap.|caps|caps.",
+  "@treatmentWrittenUnits": {
+    "description": "Not shown. Exact lower-case forms people type for each unit, as unit=form|form. Forms are only added, never removed."
+  },
+  "treatmentMinutesValue": "{minutes} min",
+  "@treatmentMinutesValue": {
+    "placeholders": {
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentDevice": "Mask or cannula",
+  "treatmentDeviceReservoir": "reservoir mask",
+  "treatmentDeviceSimple": "simple mask",
+  "treatmentDeviceCannula": "nasal cannula",
+  "treatmentSource": "Oxygen source",
+  "treatmentSourceLarge": "large cylinder",
+  "treatmentSourceSmall": "small cylinder",
+  "treatmentSourceConcentrator": "concentrator",
+  "treatmentOther": "other",
+  "treatmentNotSet": "not entered",
+  "treatmentOxygenNotice": "Oxygen is used only on prescription.",
+  "treatmentWhenToGive": "When to give it",
+  "treatmentRepeat": "Repeat dose",
+  "treatmentPerPlan": "Per the doctor's plan.",
+  "treatmentTimes": "Dose times",
+  "treatmentTimesHint": "Without a time it is marked once, during the day.",
+  "treatmentTimesPerDay": "How many times a day?",
+  "treatmentTimesMore": "More",
+  "treatmentTimesOneMore": "{count} and one more",
+  "@treatmentTimesOneMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentTimesNone": "No set time",
+  "treatmentTimesMissing": "Choose how many times a day.",
+  "treatmentTime": "Time",
+  "treatmentTimeOf": "Dose {number}, time",
+  "@treatmentTimeOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentTimeMissing": "Enter a time for each dose.",
+  "treatmentTimeRepeated": "Two doses have the same time.",
+  "treatmentSameAmount": "Is the amount the same each time?",
+  "treatmentDifferentAmount": "No, it differs",
+  "treatmentSameAmountMissing": "Choose whether the amount is the same each time.",
+  "treatmentAmountOf": "Amount {number}",
+  "@treatmentAmountOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentAmountEachMissing": "Enter the amount for each dose.",
+  "treatmentDays": "On which days?",
+  "treatmentDaysEvery": "Every day",
+  "treatmentDaysChosen": "On chosen days",
+  "treatmentDaysQuestion": "Choose every day or chosen days.",
+  "treatmentDaysMissing": "Choose at least one day.",
+  "treatmentWeekdays": "Mon Tue Wed Thu Fri Sat Sun",
+  "@treatmentWeekdays": {
+    "description": "Monday first, separated by single spaces. The history is read back by these words."
+  },
+  "treatmentTimeAdd": "Add a time",
+  "treatmentTimeRemove": "Remove {time}",
+  "@treatmentTimeRemove": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentRemind": "Remind at these times?",
+  "treatmentPrescribedBy": "Prescribed by and when",
+  "treatmentKeepGoing": "The doctor said not to stop it suddenly",
+  "treatmentDiscussed": "Discussed with a doctor, and when",
+  "treatmentTellDoctor": "Tell the doctor about every oil and supplement: some affect medicines.",
+  "treatmentStartedOn": "Started on",
+  "treatmentStartedHint": "If you don't remember, leave it empty.",
+  "treatmentChooseWhen": "Choose when it is given.",
+  "treatmentChooseWhat": "Choose what it is.",
+  "treatmentNameMissing": "Enter the name.",
+  "treatmentAmountMissing": "Enter the amount.",
+  "treatmentUnitMissing": "Choose the unit.",
+  "treatmentFlowMissing": "Enter the flow.",
+  "treatmentMinutesMissing": "Enter the minutes.",
+  "treatmentNumberInvalid": "Enter a number. A decimal comma or point is fine.",
+  "treatmentAmbiguous": "“{number}” can be read in two ways. Which one is it?",
+  "@treatmentAmbiguous": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentChangeQuestion": "What happened?",
+  "treatmentChangeReal": "The treatment changed",
+  "treatmentChangeRealHint": "kept in the history",
+  "treatmentChangeFix": "I am fixing a typing mistake",
+  "treatmentChangeFixHint": "it was never given like that",
+  "treatmentChangeMissing": "Choose whether the treatment changed or you are fixing a mistake.",
+  "treatmentFixSince": "The correction applies from {date}, the last change of the treatment. Earlier days stay as they are.",
+  "@treatmentFixSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentFixAll": "The correction applies from the start.",
+  "treatmentFixMarksTitle": "{count, plural, one{1 dose is marked with the old amount} other{{count} doses are marked with the old amount}}",
+  "@treatmentFixMarksTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentFixMarksBody": "Correct what is recorded for them too?",
+  "treatmentFixMarksYes": "Correct those too",
+  "treatmentFixMarksNo": "Leave them as recorded",
+  "treatmentPastTitle": "{count, plural, one{From {from} to {to} there is 1 dose marked with {old}} other{From {from} to {to} there are {count} doses marked with {old}}}",
+  "@treatmentPastTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "old": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPastBody": "Were they given with {now}?",
+  "@treatmentPastBody": {
+    "placeholders": {
+      "now": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPastAll": "Yes, all with the new one",
+  "treatmentPastNone": "No, with the old one",
+  "treatmentPastSome": "Not all",
+  "treatmentPastAidTitle": "{count, plural, one{From {from} to {to} it was given once during an episode} other{From {from} to {to} it was given {count} times during an episode}}",
+  "@treatmentPastAidTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentTodayAidTitle": "{count, plural, one{It was already given once during an episode today} other{It was already given {count} times during an episode today}}",
+  "@treatmentTodayAidTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentPastAidRecorded": "Recorded with: {old}.",
+  "@treatmentPastAidRecorded": {
+    "placeholders": {
+      "old": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentPastAidKept": "The amount you entered does not change.",
+  "treatmentPastAidChoose": "Which were given with {now}?",
+  "@treatmentPastAidChoose": {
+    "placeholders": {
+      "now": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentFixAidTitle": "{count, plural, one{Aid during an episode is recorded once with the old dose or strength} other{Aid during an episode is recorded {count} times with the old dose or strength}}",
+  "@treatmentFixAidTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentChangeFrom": "Change applies from",
+  "treatmentMarkedTitle": "A dose is already marked on {date}",
+  "@treatmentMarkedTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentMarkedBody": "When does the change apply from? What is already marked keeps the amount it was marked with. If the time is new and you choose the earlier date, the marks move to the new time.",
+  "treatmentMoveTitle": "Marks at {time}",
+  "@treatmentMoveTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentMoveBody": "Several times have changed. Which new time is the same dose?",
+  "treatmentMoveTo": "It is now {time}",
+  "@treatmentMoveTo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentMoveStay": "Leave them at {time}",
+  "@treatmentMoveStay": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentFromDay": "From {date}",
+  "@treatmentFromDay": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentReason": "Reason, optional",
+  "treatmentDateMissing": "Choose the date.",
+  "treatmentSaved": "Saved.",
+  "treatmentSavedDose": "Saved: {what}.",
+  "@treatmentSavedDose": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentDoseCount": "{count, plural, one{1 dose} other{{count} doses}}",
+  "@treatmentDoseCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentStopTitle": "Stopping",
+  "treatmentStopNotice": "Before stopping,",
+  "treatmentStopNoticeBody": "talk to the doctor. Stopping some medicines suddenly is risky.",
+  "treatmentStopFrom": "First day without it",
+  "treatmentStop": "Stopped from this date",
+  "treatmentStopSaved": "The stop is recorded.",
+  "treatmentStopMistake": "It was not stopped",
+  "treatmentResumeTitle": "Starting again",
+  "treatmentResumeHint": "The break stays in the records. It continues with what is filled in above.",
+  "treatmentResumeFrom": "Starts again from",
+  "treatmentResume": "Start again from this date",
+  "treatmentContinuesFrom": "Started again from {date}.",
+  "@treatmentContinuesFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentHistoryHint": "The old dose stays in the history and the change appears on the timeline. Episodes already recorded keep the dose given at the time.",
+  "treatmentDelete": "Added by mistake, delete",
+  "treatmentDeleteTitle": "Delete {name}?",
+  "@treatmentDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentDeleteBody": "It will disappear together with its history. If it was really given, record a stop instead.",
+  "treatmentDeleteUsed": "There are doses, aid given or signs recorded for this, so it cannot be deleted. Record a stop instead.",
+  "treatmentDeleted": "Deleted.",
+  "treatmentIntakes": "Medicines and supplements",
+  "treatmentIntakesToday": "Medicines and supplements today",
+  "treatmentHourGiven": "All given",
+  "treatmentDoseOf": "dose {number} of {total}",
+  "@treatmentDoseOf": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentIntakesOpen": "Doses by day",
+  "treatmentIntakesTitle": "Doses: {name}",
+  "@treatmentIntakesTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentIntakesEmpty": "There is nothing in the plan for this day.",
+  "treatmentIntakesHint": "A dose without a mark stays “no record”, not “missed”.",
+  "treatmentNoRecord": "No record",
+  "treatmentLateDoses": "{count, plural, one{Yesterday evening: 1 dose without a mark} other{Yesterday evening: {count} doses without a mark}}",
+  "@treatmentLateDoses": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "treatmentMarkedByTwo": "marked by two people: {marks}",
+  "@treatmentMarkedByTwo": {
+    "placeholders": {
+      "marks": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentOtherStatus": "Other",
+  "treatmentAllGiven": "Everything was given",
+  "treatmentAllGivenSoFar": "Everything so far was given",
+  "treatmentPreviousDay": "Previous day",
+  "treatmentNextDay": "Next day",
+  "treatmentPlanned": "Per the plan: {value}",
+  "@treatmentPlanned": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentStatusMissing": "Choose what happened.",
+  "treatmentActualTime": "Actual time, optional",
+  "treatmentActualDay": "Day of the actual time",
+  "treatmentWhichDay": "Which day was {time}?",
+  "@treatmentWhichDay": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentSameDayAt": "Same day, {date}",
+  "@treatmentSameDayAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentNextDayAt": "Next day, {date}",
+  "@treatmentNextDayAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentActualAmount": "Amount actually given, optional",
+  "treatmentActualHint": "If you gave a different amount, what you actually gave is recorded and the plan stays the same.",
+  "treatmentActualAt": "at {time}",
+  "@treatmentActualAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentTimeAhead": "This time has not come yet.",
+  "treatmentAheadTitle": "{time} has not come yet",
+  "@treatmentAheadTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentAheadBody": "Mark it now only if it has already been given or decided.",
+  "treatmentAheadConfirm": "Mark it",
+  "treatmentMarkedByOther": "Marked by {who}. That mark is removed on the phone where it was made; here you can record your own.",
+  "@treatmentMarkedByOther": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "treatmentOtherParent": "another phone",
+  "treatmentThisPhone": "this phone",
+  "treatmentOtherPhone": "another phone",
+  "treatmentClearMark": "Remove the mark",
+  "treatmentCleared": "The mark is removed. There is no record.",
+  "reportsTitle": "Reports: {name}",
+  "@reportsTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTabCalendar": "Calendar",
+  "reportsTabTimeline": "Timeline",
+  "reportsTabFactors": "Factors",
+  "reportsDoctorReport": "Doctor's report",
+  "reportsModeLabel": "What to show",
+  "reportsModeEpisodes": "Episodes",
+  "reportsPreviousMonth": "Previous month",
+  "reportsNextMonth": "Next month",
+  "reportsChooseMonth": "Choose a month, now {month}",
+  "@reportsChooseMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsCellHours": "{date}: {hours} in episodes",
+  "@reportsCellHours": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsCellAtLeast": "{date}: at least {hours} in episodes",
+  "@reportsCellAtLeast": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsCellNoEpisode": "{date}: no episodes, confirmed",
+  "@reportsCellNoEpisode": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsCellUnconfirmed": "{date}: no recorded episode, not confirmed",
+  "@reportsCellUnconfirmed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsCellNoData": "{date}: no data",
+  "@reportsCellNoData": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsLegendZero": "0 h",
+  "reportsLegendUnder1": "under 1 h",
+  "reportsLegend1to3": "1–3 h",
+  "reportsLegend3to6": "3–6 h",
+  "reportsLegendOver6": "over 6 h",
+  "reportsFilledDays": "completed days",
+  "reportsDaysWithEpisode": "days with an episode",
+  "reportsDaysWithoutEpisode": "days without an episode",
+  "reportsEpisodesCount": "{count, plural, =1{episode} other{episodes}}",
+  "@reportsEpisodesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsHoursTotal": "in episodes",
+  "reportsHoursLongest": "longest known",
+  "reportsEpisodesWithAid": "{count, plural, =1{episode with help given} other{episodes with help given}}",
+  "@reportsEpisodesWithAid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsUnclearDays": "{count, plural, =1{On 1 more completed day no episode is recorded, but it is not confirmed that there was none.} other{On {count} more completed days no episode is recorded, but it is not confirmed that there was none.}}",
+  "@reportsUnclearDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsStatesTitle": "State between episodes",
+  "reportsStateDays": "{count} of {total} days",
+  "@reportsStateDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsStateWithoutEpisode": "{count} of them had no episode at all",
+  "@reportsStateWithoutEpisode": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsChartTitle": "Episodes and daily state",
+  "reportsChartHint": "Touch the chart to see a day.",
+  "reportsChartDescription": "Hours of plegia and dystonia and the state between episodes for each day, {period}.",
+  "@reportsChartDescription": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsChartNoDataDays": "No data for {count} of {total} days.",
+  "@reportsChartNoDataDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsChartEarlier": "Earlier period",
+  "reportsChartLater": "Later period",
+  "reportsChartIllness": "Illness",
+  "reportsChartTravel": "Travel",
+  "reportsLegendSeizure": "seizure",
+  "reportsLegendOtherType": "other type",
+  "reportsLegendChange": "1, 2: treatment change",
+  "reportsOpenDay": "Open this day",
+  "reportsPeriodRange": "{from} to {to}",
+  "@reportsPeriodRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsChangesTitle": "Treatment changes",
+  "reportsChangesNone": "No treatment changes recorded in this period.",
+  "reportsChangeFromTo": "from {before} to {after}",
+  "@reportsChangeFromTo": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsChangeUnknownItem": "treatment",
+  "reportsComparisonTitle": "Recorded before and after {date}",
+  "@reportsComparisonTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsBefore": "before",
+  "reportsAfter": "after",
+  "reportsRowDays": "Days in period",
+  "reportsRowFilled": "Completed days",
+  "reportsRowWithEpisode": "Days with an episode",
+  "reportsRowEpisodes": "Episodes",
+  "reportsRowWithAid": "Episodes with help given",
+  "reportsRowMissed": "Days with a missed dose",
+  "reportsRowState": "{state}, days",
+  "@reportsRowState": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsRowIllness": "Days with illness",
+  "reportsRowTravel": "Travel days",
+  "reportsComparisonStates": "Weakness, stiffness and missed doses are out of the days for which something was recorded about them.",
+  "reportsComparisonBeforeShort": "{days, plural, =0{No recorded days before the change.} =1{Only 1 day before the change, less than 4 weeks.} other{Only {days} days before the change, less than 4 weeks.}}",
+  "@reportsComparisonBeforeShort": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsComparisonAfterShort": "{days, plural, =1{Only 1 day since the change, less than 4 weeks.} other{Only {days} days since the change, less than 4 weeks.}}",
+  "@reportsComparisonAfterShort": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsComparisonNoneAfter": "No full day has passed since the change yet.",
+  "reportsComparisonNote": "Episodes also vary on their own. These numbers do not show whether the medicine helps. Discuss them with the doctor.",
+  "reportsFactorsIntro": "What happened on the same days.",
+  "reportsFactorsNoCause": "This does not show cause.",
+  "reportsOutcomeEpisode": "episode",
+  "reportsOutcomeWeakness": "weakness",
+  "reportsOutcomeStiffness": "stiffness",
+  "reportsFactorWith": "Days with this: {outcome} on {hits} of {days}",
+  "@reportsFactorWith": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      },
+      "hits": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsFactorWithout": "Other days: {outcome} on {hits} of {days}",
+  "@reportsFactorWithout": {
+    "placeholders": {
+      "outcome": {
+        "type": "String"
+      },
+      "hits": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsFactorsNote": "Only completed days are counted. Factors with fewer than {days} days are not shown.",
+  "@reportsFactorsNote": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsFactorsEmpty": "No factor to show for this period",
+  "reportsPeriodLabel": "Period",
+  "reportsPeriod4Weeks": "4 weeks",
+  "reportsPeriod12Weeks": "12 weeks",
+  "reportsPeriod6Months": "6 months",
+  "reportsPeriodYear": "1 year",
+  "reportsFrom": "From",
+  "reportsTo": "To",
+  "reportsReportHeading": "{name}, {age}, AHC",
+  "@reportsReportHeading": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "age": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsReportPeriod": "Period: {from} to {to}. Recorded at home.",
+  "@reportsReportPeriod": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsReportTitle": "AHC Diary: doctor's report",
+  "reportsReportFooter": "Home diary. Not a medical assessment. Created on {date}.",
+  "@reportsReportFooter": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsReportPage": "Page {page} of {total}",
+  "@reportsReportPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsReportEmpty": "Nothing is recorded in this period",
+  "reportsColumnType": "Type",
+  "reportsColumnCount": "Count",
+  "reportsColumnMedian": "Median",
+  "reportsColumnTotal": "Total",
+  "reportsColumnTimes": "times",
+  "reportsColumnMinutes": "time to giving, median",
+  "reportsTypesTitle": "Episodes by type",
+  "reportsTypesNote": "An episode is counted on the day it started. The total time covers only this period, and overlapping minutes count once.",
+  "reportsBilateral": "Both sides: {count} of {total} with an arm or leg marked.",
+  "@reportsBilateral": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsEndUnknown": "With an unknown end: {count}. They are not part of the median or of “ended within 30 min”.",
+  "@reportsEndUnknown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsWithin30": "Ended within 30 min: {count} of {total} with a known end.",
+  "@reportsWithin30": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsLongest": "Longest of known duration: {duration}.",
+  "@reportsLongest": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsWithAid": "With help given: {count} of {total}.",
+  "@reportsWithAid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsStartNotSeen": "Start or end time approximate: {count} of {total}.",
+  "@reportsStartNotSeen": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsAidTitle": "Help during episodes",
+  "reportsAidNone": "No help recorded.",
+  "reportsLegendUnclear": "no episode recorded, not confirmed",
+  "reportsDoses": "given {given}, missed {missed}, no record {unmarked} of {due} due",
+  "@reportsDoses": {
+    "placeholders": {
+      "given": {
+        "type": "int"
+      },
+      "missed": {
+        "type": "int"
+      },
+      "unmarked": {
+        "type": "int"
+      },
+      "due": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsDosesOther": "partly, vomited or not sure: {count}",
+  "@reportsDosesOther": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsDosesOffPlan": "outside the plan: {count}",
+  "@reportsDosesOffPlan": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsDosesDiffer": "{count, plural, =1{for 1 dose two people recorded different answers; the newer one counts} other{for {count} doses two people recorded different answers; the newer ones count}}",
+  "@reportsDosesDiffer": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsOtherMark": "the other record: {text}",
+  "@reportsOtherMark": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsMarkedDetails": "recorded by two people, with a different dose, amount or time",
+  "reportsMarkedByTwo": "recorded by two people",
+  "reportsMarkedDiffers": "two people recorded different answers, the newer one is shown",
+  "reportsAnsweredDiffers": "two people answered differently",
+  "reportsComparisonOther": "{count, plural, =1{In this period there is also another change: {list}.} other{In this period there are also other changes: {list}.}}",
+  "@reportsComparisonOther": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsComparisonFactors": "Illness and travel are counted only when recorded. No record does not mean there was none.",
+  "reportsFactorsMissing": "A completed day with no record for a factor is counted among the other days. No record does not mean the factor was not there.",
+  "reportsFactorsUnclear": "{count, plural, =1{On 1 of the completed days it is not confirmed that there was no episode. It is counted as a day without a recorded episode.} other{On {count} of the completed days it is not confirmed that there was no episode. They are counted as days without a recorded episode.}}",
+  "@reportsFactorsUnclear": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsReportFooterPatient": "Home diary. Not a medical assessment. Data as of {archive}, printed on {date}.",
+  "@reportsReportFooterPatient": {
+    "placeholders": {
+      "archive": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTreatmentTitle": "Ongoing treatment and supplements, as recorded in the diary",
+  "reportsTreatmentNoRecord": "no doses recorded",
+  "reportsDoseStrength": "strength {value}",
+  "@reportsDoseStrength": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTreatmentFrom": "from {date}",
+  "@reportsTreatmentFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTreatmentAgain": "started again on {date}",
+  "@reportsTreatmentAgain": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsSeries": "{records, plural, =1{Series of short episodes: 1 record, counted as one, with about {episodes} episodes in it.} other{Series of short episodes: {records} records, each counted as one, with about {episodes} episodes in all.}}",
+  "@reportsSeries": {
+    "placeholders": {
+      "records": {
+        "type": "int"
+      },
+      "episodes": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsInParts": "{count, plural, =1{1 episode is recorded in parts marked as one; its duration is the sum of the parts.} other{{count} episodes are recorded in parts marked as one; their duration is the sum of the parts.}}",
+  "@reportsInParts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsOwnTypes": "Under “Other”: {list}.",
+  "@reportsOwnTypes": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsRecurrenceContinued": "Later parts of the same episode, not counted here: {count}.",
+  "@reportsRecurrenceContinued": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsPart": "part {number} of {total} of the same episode",
+  "@reportsPart": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsMoreTitle": "More about the episodes",
+  "reportsRecurrence": "Started within 2 hours after the previous one ended: {count} of {total} for which the end of the previous one is known.",
+  "@reportsRecurrence": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsRecurrenceOverlap": "Started while another one was still going on: {count}.",
+  "@reportsRecurrenceOverlap": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsRecurrenceUnknown": "The end of the previous one is not known: {count}.",
+  "@reportsRecurrenceUnknown": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsDurationsTitle": "Episodes by duration: {count}",
+  "@reportsDurationsTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsColumnDuration": "Duration",
+  "reportsBandUpTo1": "up to 1 h",
+  "reportsBandUpTo6": "over 1 to 6 h",
+  "reportsBandUpTo12": "over 6 to 12 h",
+  "reportsBandUpTo24": "over 12 to 24 h",
+  "reportsBandOver24": "over 24 h",
+  "reportsBandOpen": "still going on",
+  "reportsSidesTitle": "Plegia and dystonia by side",
+  "reportsColumnSide": "Side",
+  "reportsSideUnmarked": "side not recorded",
+  "reportsSidesNote": "An episode that changed sides is in both rows. The hours cover only this period and include episodes that started before it.",
+  "reportsMeasures": "{kind}: {count} measurements",
+  "@reportsMeasures": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsMeasuresRange": "from {low} to {high}; first {first}, last {last}",
+  "@reportsMeasuresRange": {
+    "placeholders": {
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      },
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsMixedTypes": "{count, plural, =1{1 of the episodes in parts has parts of different types: it is counted under the type of the first part, and the hours of each part are under its own type.} other{{count} of the episodes in parts have parts of different types: they are counted under the type of the first part, and the hours of each part are under its own type.}}",
+  "@reportsMixedTypes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsNoDiaryYet": "There are no daily records yet.",
+  "reportsCountedSince": "The diary starts on {date}. The days before it are not counted.",
+  "@reportsCountedSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsStartedNoEnd": "started on {start}, no end recorded",
+  "@reportsStartedNoEnd": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsAnswersDayTitle": "Answers about the days",
+  "reportsAnswersEpisodeTitle": "Answers about the episodes",
+  "reportsAnswersDays": "{count, plural, =1{answered for 1 day} other{answered for {count} days}}",
+  "@reportsAnswersDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsAnswersEpisodes": "{count, plural, =1{answered for 1 episode} other{answered for {count} episodes}}",
+  "@reportsAnswersEpisodes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsAnswerTotal": "{count} in total",
+  "@reportsAnswerTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reportsAnswerBefore": "Before the episode",
+  "reportsAnswerEnding": "How it ended",
+  "reportsAnswerSeizure": "Seizure, as judged at home",
+  "reportsDetailsNoCause": "This does not show what caused it.",
+  "reportsDetailsNote": "What was recorded in the diary and when. This does not show what caused it.",
+  "reportsTreatmentCountedFrom": "start date not given; counted from the first recorded dose, {date}",
+  "@reportsTreatmentCountedFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTreatmentNoStart": "start date not given",
+  "reportsUnprintable": "Characters that cannot be printed are shown as [?].",
+  "reportsTreatmentUntil": "until {date}",
+  "@reportsTreatmentUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsTreatmentNone": "No ongoing treatment recorded.",
+  "reportsPrint": "Print or save as PDF",
+  "reportsShare": "Share the PDF",
+  "reportsPrintHint": "This opens the phone's print dialog, where you choose a printer or “Save as PDF”. The file is made on the phone itself, without internet.",
+  "reportsShareWarning": "The PDF has no password. Whoever receives it sees the name and the records.",
+  "reportsOutputError": "The report could not be created. Please try again.",
+  "reportsOtherFormats": "Other formats",
+  "reportsDayLanes": "The 24 hours",
+  "reportsDifferingTitle": "Days with different answers",
+  "reportsDifferingNote": "When answers differ, the first one is counted for the day.",
+  "reportsDayStatus": "Answer about episodes",
+  "reportsDayStatusOpen": "No answer",
+  "reportsDayNoneConfirmed": "No episodes, confirmed.",
+  "reportsDayNoneRecorded": "No episodes recorded. That does not mean there were none.",
+  "reportsDayNoData": "No episode data for this day",
+  "reportsDayNoDataBody": "It counts neither as a day with an episode nor as a day without one.",
+  "reportsDayRememberNone": "I remember: no episodes",
+  "reportsDayLeave": "If you don't remember, leave it as it is.",
+  "reportsDayMarked": "Marked: no episodes on this day.",
+  "reportsDayTitle": "The day",
+  "reportsDayOverall": "Compared with usual",
+  "reportsDayWalking": "Walking",
+  "reportsDaySpeech": "Speech",
+  "reportsDayEating": "Eating",
+  "reportsDayMood": "Mood",
+  "reportsDaySleep": "Sleep",
+  "reportsDaySleepHours": "{hours} h",
+  "@reportsDaySleepHours": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsDayAwakenings": "Awakenings",
+  "reportsDayFactors": "Factors",
+  "reportsDayNothing": "nothing recorded",
+  "reportsDayNote": "Note",
+  "reportsDayIntakes": "Medicines and supplements",
+  "reportsDayEdit": "Fill in or change the day",
+  "reportsEpisodeSince": "from {date}, {time}",
+  "@reportsEpisodeSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsEpisodeAbout": "about {time}",
+  "@reportsEpisodeAbout": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reportsEpisodeFound": "found at {time}",
+  "@reportsEpisodeFound": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "videoTitle": "Video",
+  "videoListTitle": "Videos",
+  "videoRecordTitle": "Record video",
+  "videoStart": "Start recording",
+  "videoStop": "Stop and save",
+  "videoRecording": "Recording: {time} of up to {limit}",
+  "@videoRecording": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "videoGuideFirst": "Safety comes first. Film only if it is safe.",
+  "videoGuideFrame": "Step back a little so the whole body is in view. Talk while filming, so the video shows the response.",
+  "videoGuideStored": "The video is kept in the app, encrypted, and does not go to the gallery. It enters a backup only if you choose.",
+  "videoPicture": "What the camera sees",
+  "videoSaving": "Saving the video",
+  "videoSavingBody": "It is being encrypted. Please keep the app open for a moment.",
+  "videoSaved": "Video saved, only in the app.",
+  "videoSaveError": "The recording could not be written on the phone.",
+  "videoLittleSpace": "Little free space: you can record up to {limit}.",
+  "@videoLittleSpace": {
+    "placeholders": {
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "videoNoSpace": "Not enough free space for a video.",
+  "videoNoSpaceBody": "Free up some space on the phone and try again. The episode is still being timed.",
+  "videoDenied": "The app may not use the camera.",
+  "videoDeniedBody": "Allow it in the phone settings if you want to record video. Everything else works without it.",
+  "videoNoCamera": "The camera did not start.",
+  "videoNoCameraBody": "Another app may be using it. The episode is still being timed.",
+  "videoTryAgain": "Try again",
+  "videoOpening": "Opening the video…",
+  "videoPlay": "Play",
+  "videoPause": "Pause",
+  "videoMissing": "The file is not on this phone.",
+  "videoNoKey": "The video cannot be unlocked on this phone.",
+  "videoDamaged": "The video cannot be played: the file is damaged or locked with a key that is no longer on this phone.",
+  "videoGone": "This video has been deleted.",
+  "videoMegabytes": "{size} MB",
+  "@videoMegabytes": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "videoLengthLabel": "length {time}",
+  "@videoLengthLabel": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "videoDelete": "Delete video",
+  "videoDeleteOne": "Delete the video from {time}",
+  "@videoDeleteOne": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "videoDeleteTitle": "Delete the video?",
+  "videoDeleteBody": "It will be deleted from this phone for good. The episode stays. If another phone has the video, that copy is kept: when your backup is imported there, the app asks whether to delete it.",
+  "videoDeleted": "Video deleted.",
+  "videoInArchive": "Include the videos and photos",
+  "videoInArchiveHint": "{count, plural, =1{1 video or photo} other{{count} videos and photos}}, {size}. The backup becomes larger and sending it may take longer.",
+  "@videoInArchiveHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "videoFromArchive": "Import the videos and photos too",
+  "videoFromArchiveHint": "{count, plural, =1{1 video or photo} other{{count} videos and photos}}, {size} on this phone.",
+  "@videoFromArchiveHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "videoFromArchiveFailed": "{count, plural, =1{1 video or photo was not imported} other{{count} videos and photos were not imported}}. Import the same file again to retry.",
+  "@videoFromArchiveFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoFromArchiveSpace": "There is not enough free space for the videos and photos. The records can be imported without them.",
+  "detailsTitle": "Details",
+  "detailsTitleFor": "Details: {name}",
+  "@detailsTitleFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsMoreHint": "side effects, measurements, visits",
+  "detailsForChild": "For {name}",
+  "@detailsForChild": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsGroupRecords": "Signs and events",
+  "detailsGroupMeasurements": "Measurements",
+  "detailsGroupDaily": "In the daily entry",
+  "detailsGroupEpisode": "During an episode",
+  "detailsEpisodeResponds": "Whether there is a response",
+  "detailsEpisodeColourChange": "Change of colour",
+  "detailsEpisodeBreathingPause": "Pause in breathing",
+  "detailsEpisodeStridor": "Whistling breath (stridor)",
+  "detailsEpisodeSwallowing": "Trouble swallowing",
+  "detailsEpisodeOwnType": "My own type of episode",
+  "detailsEpisodeSeries": "Series of short episodes",
+  "detailsEpisodeContinuation": "Continues after sleep",
+  "detailsEpisodePlace": "Where it happened",
+  "detailsEpisodeDoctorConfirmed": "According to a doctor or EEG, was it a seizure?",
+  "detailsEpisodeBackToUsual": "Back to usual afterwards",
+  "detailsSymptom": "Signs and side effects",
+  "detailsSymptomHint": "what, from when to when and how strong",
+  "detailsSkill": "Skills",
+  "detailsSkillHint": "a new or lost skill, with a date",
+  "detailsProcedure": "Procedures and anaesthesia",
+  "detailsProcedureHint": "with complications, if there were any",
+  "detailsTest": "ECG and EEG",
+  "detailsTestHint": "the date and what the doctor said",
+  "detailsVisit": "Doctor's visits",
+  "detailsVisitHint": "who you saw and what was said",
+  "detailsPhoto": "Photo of the package or label",
+  "detailsPhotoHint": "for each product in the treatment",
+  "detailsSaturationHint": "oxygen in the blood, if you have a device",
+  "detailsFatigue": "Fatigue",
+  "detailsPain": "Pain",
+  "detailsFalls": "Falls",
+  "detailsFallsCount": "Falls, count",
+  "detailsChoking": "Choking",
+  "detailsChokingHint": "on food, drink or saliva",
+  "detailsChokingCount": "Choking, times",
+  "detailsBowelMovement": "Bowel movement",
+  "detailsVomiting": "Vomiting",
+  "detailsSettingsWhy": "Turn on only what you need or what the doctor asked for. The fewer fields there are, the easier it is to fill them in every day and the more accurate the records stay.",
+  "detailsSettingsKept": "The choice is separate for each profile. If you turn a field off, what you recorded in it stays.",
+  "detailsSettingsHint": "Extra fields, separate for each profile. They are hidden by default so that recording stays short.",
+  "detailsSettingsCount": "{count, plural, =0{none is on} =1{1 is on} other{{count} are on}}",
+  "@detailsSettingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detailsGroupTreatment": "In the treatment",
+  "detailsForm": "Form",
+  "detailsFormOptions": "tablets; capsules; drops; solution; oil; powder",
+  "detailsDropsPerMl": "Drops in 1 ml, from the pack",
+  "detailsDropsPerMlHint": "This is only recorded. The app does not calculate a dose.",
+  "detailsDropsIn": "{count} drops in 1 ml",
+  "@detailsDropsIn": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsDropsMarks": "{count, plural, one{1 dose has no drops in 1 ml recorded} other{{count} doses have no drops in 1 ml recorded}}",
+  "@detailsDropsMarks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detailsDropsAid": "{count, plural, one{Aid during an episode is recorded once with no drops in 1 ml} other{Aid during an episode is recorded {count} times with no drops in 1 ml}}",
+  "@detailsDropsAid": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "detailsDropsQuestion": "Were they given with {drops}?",
+  "@detailsDropsQuestion": {
+    "placeholders": {
+      "drops": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsWasNow": "Was: {before}. Now: {after}.",
+  "@detailsWasNow": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsExpiresOn": "Expiry date",
+  "detailsMissedReason": "Why it was not given or not given in full",
+  "detailsMissedReasonOptions": "we forgot; refused; was vomiting; was asleep; had an episode; ran out; doctor's advice",
+  "detailsGivenBy": "Who gave the dose",
+  "detailsGivenByShort": "given by {name}",
+  "@detailsGivenByShort": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsOxygenStop": "Why was the oxygen stopped?",
+  "detailsOxygenStopHint": "If it was stopped earlier than planned.",
+  "detailsOxygenStopFormer": "1=the child could not bear the mask",
+  "@detailsOxygenStopFormer": {
+    "description": "Never shown and never edited. Old texts of detailsOxygenStopOptions, as number=text, so that existing records are still recognised."
+  },
+  "detailsOxygenStopOptions": "the episode ended; the mask could not be tolerated; the oxygen ran out",
+  "detailsOxygenAfter": "What did you notice after the oxygen?",
+  "detailsOxygenAfterOptions": "dry mouth or nose; skin irritation; cough; blocked nose; nausea; change in breathing; sleepiness; I noticed nothing",
+  "detailsOxygenDetail": "After oxygen",
+  "detailsOxygenDetailHint": "why it was stopped and what you noticed",
+  "detailsOxygenSafety": "Oxygen safety",
+  "detailsOxygenSafetySmoking": "Nobody smokes nearby. No open flames or sparks.",
+  "detailsOxygenSafetyDistance": "Away from open flames, electrical appliances and radiators, at the distance your supplier gives.",
+  "detailsOxygenSafetyGrease": "No greasy creams, oils or petroleum jelly on the face and hands.",
+  "detailsOxygenSafetyAlarm": "There are working smoke alarms at home.",
+  "detailsOxygenSafetyCylinder": "The cylinder stands upright, is secured and protected from knocks.",
+  "detailsOxygenSafetySource": "A reminder based on the NHS guidance on home oxygen, the medicinal oxygen product information (HPRA) and London Fire Brigade advice. The flow and the time come only from your doctor.",
+  "detailsWeightOn": "{weight}, measured on {date}",
+  "@detailsWeightOn": {
+    "placeholders": {
+      "weight": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsCareSection": "General details",
+  "detailsOxygenSafetyChildren": "Children cannot reach the equipment.",
+  "detailsExpiresOnHint": "If the pack shows only a month, choose its last day.",
+  "detailsLoading": "loading…",
+  "detailsWeightAdd": "Record weight",
+  "detailsUsualEpisode": "The usual episode",
+  "detailsUsualEpisodeHint": "How it starts, which side, how long it lasts and what is different in a seizure.",
+  "detailsCalming": "What helps calm",
+  "detailsCalmingHint": "For example darkness, quiet, a familiar object, someone close nearby.",
+  "detailsFeeding": "Feeding",
+  "detailsFeedingHint": "By mouth or by tube, thickness, trouble swallowing.",
+  "detailsNoneTitle": "Nothing is turned on yet",
+  "detailsNoneBody": "Here you can record side effects, measurements, skills, procedures and visits. Most people do not need all of it.",
+  "detailsChoose": "Choose what is shown",
+  "detailsAdd": "New record",
+  "detailsRecorded": "Recorded so far",
+  "detailsNothingRecorded": "Nothing recorded yet.",
+  "detailsShowMore": "Show more",
+  "detailsGone": "This record is no longer here.",
+  "detailsKind": "Kind",
+  "detailsKindMissing": "Choose the kind.",
+  "detailsDayMissing": "Choose the date.",
+  "detailsDayAhead": "This date has not come yet.",
+  "detailsTimeAhead": "This time has not come yet today.",
+  "detailsEndBeforeStart": "The end is before the start.",
+  "detailsTextMissing": "Write what it was.",
+  "detailsNumberRange": "Enter a number from {min} to {max}.",
+  "@detailsNumberRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsOptional": "optional",
+  "detailsNote": "Note",
+  "detailsToday": "Today",
+  "detailsYesterday": "Yesterday",
+  "detailsNow": "Now",
+  "detailsTimeOptional": "If you don't remember the time, leave it empty.",
+  "detailsSince": "Since",
+  "detailsUntil": "Until",
+  "detailsUntilHint": "Leave it empty if it is still going on or you don't know.",
+  "detailsSymptomWhat": "What did you notice?",
+  "detailsSkillWhat": "Which skill?",
+  "detailsProcedureWhat": "Which procedure?",
+  "detailsVisitWhat": "Who did you see and what were you told?",
+  "detailsTestResult": "What did the doctor say?",
+  "detailsHowStrongTitle": "How strong",
+  "detailsHowStrong": "How strong: {grade}",
+  "@detailsHowStrong": {
+    "placeholders": {
+      "grade": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsProduct": "With which product?",
+  "detailsProductHint": "Optional. This records what you noticed; it does not mean the product is the cause.",
+  "detailsProductSince": "{name}, since {date}",
+  "@detailsProductSince": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsProductStopped": "{name} (stopped)",
+  "@detailsProductStopped": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsWithProduct": "Recorded with: {product}",
+  "@detailsWithProduct": {
+    "placeholders": {
+      "product": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsAnaesthesia": "Anaesthesia or sedation",
+  "detailsComplications": "Complications",
+  "detailsComplicationsWhat": "What complications?",
+  "detailsLine": "{label}: {value}",
+  "@detailsLine": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsSinceNoEnd": "Since {start}, no end recorded",
+  "@detailsSinceNoEnd": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsFromTo": "From {start} to {end}",
+  "@detailsFromTo": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsUnitPulse": "beats per minute",
+  "detailsUnitWeight": "kg",
+  "detailsValue": "Value",
+  "detailsSaved": "Saved.",
+  "detailsDeleted": "The record is deleted.",
+  "detailsDailyTitle": "More about the day",
+  "detailsDailyHint": "Fill in only what you noticed. What you leave empty stays “no data”.",
+  "detailsUnfilledTitle": "Days with no answer about episodes",
+  "detailsUnfilledBody": "If you remember something, you can add it. If not, leave them as they are: in reports they stay without an answer, not as “no episodes”.",
+  "detailsUnfilledNone": "no record",
+  "detailsUnfilledPartly": "something else is recorded for the day",
+  "detailsHistory": "Correction history",
+  "detailsHistoryHint": "What was written before each correction. The latest is first.",
+  "detailsHistoryImport": "Dropped during import ({who})",
+  "@detailsHistoryImport": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsHistoryImportDeletion": "The deletion of this record.",
+  "detailsHistoryImportLive": "The record as it was before it was deleted.",
+  "detailsHistoryNone": "No corrections",
+  "detailsHistoryNoneBody": "The record is as it was entered.",
+  "detailsHistoryParent": "Patient or family",
+  "detailsHistoryBefore": "Before this it said:",
+  "detailsHistoryEmpty": "empty",
+  "detailsHistoryUnseen": "Something that is not shown on the screen was changed.",
+  "detailsHistoryDeleted": "The record was deleted.",
+  "detailsHistoryRestored": "The record was restored.",
+  "detailsHistoryAdded": "Added: {what}",
+  "@detailsHistoryAdded": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsHistoryRemoved": "Removed: {what}",
+  "@detailsHistoryRemoved": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsHistoryReturned": "Restored: {what}",
+  "@detailsHistoryReturned": {
+    "placeholders": {
+      "what": {
+        "type": "String"
+      }
+    }
+  },
+  "detailsPhotoStored": "Photos stay only in the app, encrypted. They are not saved to the gallery.",
+  "detailsPhotoTake": "Take a photo",
+  "detailsPhotoSaving": "Saving…",
+  "detailsPhotoGuide": "Take it up close and in good light so the text can be read. You can cover the name on a pharmacy label.",
+  "detailsPhotoSaved": "The photo is saved, only in the app.",
+  "detailsPhotoDeleted": "The photo is deleted.",
+  "detailsPhotoNotSaved": "The photo was not saved.",
+  "detailsPhotoUnreadable": "The photo cannot be opened on this phone.",
+  "detailsPhotoCameraBusy": "Another app may be using it.",
+  "doctorTitle": "Doctor mode",
+  "doctorMoreHint": "several patients, read-only",
+  "doctorIntro": "Patients whose backups have been sent to you. Their records are read-only.",
+  "doctorNone": "No patients yet",
+  "doctorNoneBody": "Ask the patient or their family for a backup with a password. The password is best sent separately from the file.",
+  "doctorImport": "Import a patient's backup",
+  "doctorArchiveWhoseHint": "If you are not a doctor, choose “My profile”, also when the backup is from another phone.",
+  "doctorEmergency": "Emergency card details",
+  "doctorEmergencyFilled": "Fields not filled in in the diary are not shown.",
+  "doctorResponsible": "The doctor is responsible for the data on this phone. A patient can be fully deleted in one action.",
+  "doctorArchiveFrom": "Backup from {date}",
+  "@doctorArchiveFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorFilled": "{filled} of {days} days filled in, {count, plural, =1{1 episode} other{{count} episodes}}",
+  "@doctorFilled": {
+    "placeholders": {
+      "filled": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "doctorFilledHint": "The days are counted back from the date of the backup.",
+  "doctorPatient": "Patient: {name}",
+  "@doctorPatient": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorReadOnly": "Read-only",
+  "doctorConsentOn": "Consent confirmed on {date}",
+  "@doctorConsentOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorAlsoOwn": "This person is also among your own profiles. The copy here is separate and does not change your diary.",
+  "doctorReportHint": "one page, for printing or PDF",
+  "doctorCalendar": "Calendar, timeline and factors",
+  "doctorCalendarHint": "by day, with treatment changes",
+  "doctorUpdate": "Import a newer backup",
+  "doctorUpdateHint": "it updates the same patient",
+  "doctorConsentTitle": "Consent",
+  "doctorConsentBody": "You are importing a patient's health data. They stay only on this phone and you are responsible for them.",
+  "doctorConsentCheck": "The patient or their legal representative has agreed that I keep these records.",
+  "doctorConsentMissing": "Confirm the consent first.",
+  "doctorOlder": "This backup is older.",
+  "doctorOlderBody": "It is from {date}, and you already have {name} from {known}. Only what is missing will be added; newer records stay.",
+  "@doctorOlderBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      },
+      "known": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorImportButton": "Import as patient",
+  "doctorImported": "The patient has been imported",
+  "doctorImportedBody": "The records are read-only and separate from your own profiles.",
+  "doctorDelete": "Delete patient",
+  "doctorDeleteTitle": "Delete the patient for good?",
+  "doctorDeleteBody": "All records and videos of this patient will be deleted from this phone. This cannot be undone. The patient's own diary does not change.",
+  "doctorDeleted": "The patient has been deleted.",
+  "doctorDeleteError": "The patient could not be deleted. Try again.",
+  "doctorGone": "This patient is no longer on the phone.",
+  "videoSaveNoSpace": "There is no free space left on the phone.",
+  "videoNotSaved": "The video is not saved yet.",
+  "videoKept": "The recording waits here and on Today. Do not close the app until it is saved.",
+  "videoDiscard": "Give up on the video",
+  "videoDiscardTitle": "Give up on the video?",
+  "videoDiscardBody": "The recording is not saved and will be deleted. The episode stays.",
+  "videoCameraStopped": "The camera stopped and the recording was lost. The episode is still being timed.",
+  "videoKeyLost": "The key for the videos and photos saved so far is missing.",
+  "videoKeyLostBody": "They cannot be opened, but their files are not deleted. New ones will be locked with a new key.",
+  "videoInUse": "There is already a video with this name. Nothing was changed.",
+  "videoNoSound": "No sound: the microphone is not allowed.",
+  "videoPosition": "Position in the video",
+  "videoSkipped": "{count, plural, =1{1 video or photo could not be opened and is not included.} other{{count} videos and photos could not be opened and are not included.}}",
+  "@videoSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoCountDeleted": "Videos and photos to be deleted from this phone",
+  "backupPhotoConflict": "This photo has been deleted on the other phone, and its file is on this phone. If you delete it here too, it is gone for good.",
+  "videoConflictBody": "This video has been deleted on the other phone, and its file is on this phone. If you delete it here too, it is gone for good.",
+  "videoConflictEpisode": "It has a video on this phone. If the episode is deleted, the video is deleted too.",
+  "doctorImportStart": "A backup sent by the patient or their family",
+  "doctorCountUpdated": "Changed since the last backup",
+  "doctorCountDeleted": "Deleted since the last backup",
+  "doctorImportUndoable": "If versions differ, the newer one is used. The import can be undone.",
+  "doctorJoin": "It is the same patient",
+  "doctorJoinTitle": "Merge two patients?",
+  "doctorJoinBody": "The records of “{theirs}” from the file will be added to “{mine}”. Do this only if you are sure it is the same patient.",
+  "@doctorJoinBody": {
+    "placeholders": {
+      "theirs": {
+        "type": "String"
+      },
+      "mine": {
+        "type": "String"
+      }
+    }
+  },
+  "videoUnlinkedToo": "Delete the videos with no record too",
+  "videoUnlinkedWhose": "{count, plural, =1{There is 1 video or photo on this phone with no record} other{There are {count} videos and photos on this phone with no record}}. It is not known which profile or patient they belong to. Deleted ones cannot be recovered; if you do not choose this, they stay.",
+  "@videoUnlinkedWhose": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoUnlinkedTitle": "Videos from the previous diary",
+  "videoUnlinkedBody": "{count, plural, =1{There is 1 video or photo on this phone with no record in this diary} other{There are {count} videos and photos on this phone with no record in this diary}}. If you import the backup of the previous diary, they return to their episodes, even if the backup has no videos.",
+  "@videoUnlinkedBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoUnlinkedLater": "Keep them for now",
+  "videoUnlinkedDelete": "Delete them for good",
+  "videoUnlinkedDeleteTitle": "{count, plural, =1{Delete 1 video or photo?} other{Delete {count} videos and photos?}}",
+  "@videoUnlinkedDeleteTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "videoUnlinkedDeleteBody": "They cannot be recovered. A backup without videos does not bring them back either.",
+  "videoUnlinkedKept": "They are also in “{page}”.",
+  "@videoUnlinkedKept": {
+    "placeholders": {
+      "page": {
+        "type": "String"
+      }
+    }
+  },
+  "videoUnlinkedDeleted": "The videos have been deleted.",
+  "videoUnlinkedNotDeleted": "Not all videos were deleted. Please try again.",
+  "videoUnsavedTitle": "There is an unsaved video",
+  "videoLostTitle": "A video was not saved",
+  "videoLostBody": "The app was closed before the last video was saved, and the recording is gone. The episode itself is kept.",
+  "videoLostOk": "Understood",
+  "doctorCountDiffers": "Different answers",
+  "doctorDoubts": "{episodes, plural, =0{} =1{1 possible duplicate episode. } other{{episodes} possible duplicate episodes. }}{answers, plural, =0{} =1{In 1 place the answers differ; the newer one is shown.} other{In {answers} places the answers differ; the newer one is shown.}}",
+  "@doctorDoubts": {
+    "placeholders": {
+      "episodes": {
+        "type": "int"
+      },
+      "answers": {
+        "type": "int"
+      }
+    }
+  },
+  "videoEpisodeDeleted": "The episode has been deleted, so the video has nowhere to go. If you undo the deletion, try again; otherwise the video is deleted too.",
+  "emergencyTitle": "Emergency card",
+  "emergencyCallFailed": "The phone app did not open. Dial {number} yourself.",
+  "@emergencyCallFailed": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyCall": "Call {number}",
+  "@emergencyCall": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyNumber": "Emergency number",
+  "emergencyNumberHint": "It is dialled from the card. 112 works across the European Union.",
+  "emergencyNumberInvalid": "Enter a phone number.",
+  "emergencyLanguage": "Card language",
+  "emergencyChild": "Whose card",
+  "emergencyLanguageHint": "What you typed yourself stays in the language you typed it in.",
+  "emergencyDiagnosis": "Alternating Hemiplegia of Childhood (AHC)",
+  "emergencySummary": "Alternating Hemiplegia of Childhood. Attacks of paralysis or dystonia; not every attack is an epileptic seizure.",
+  "emergencyBorn": "Date of birth: {date}",
+  "@emergencyBorn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyVariant": "Genetic variant",
+  "emergencyRisks": "Risks",
+  "emergencyGeneral": "In general for AHC",
+  "emergencyDoNotGive": "Do not give (as the doctor said)",
+  "emergencyDoNotGiveLabel": "Do not give",
+  "emergencyDoNotGiveHint": "Medicines or substances the doctor said not to give.",
+  "emergencyKeepGoing": "Not to be stopped suddenly (as the doctor said)",
+  "emergencyEpilepsy": "Epilepsy",
+  "emergencyQtc": "Heart, QTc",
+  "emergencyQtcValue": "{ms} ms, {date}",
+  "@emergencyQtcValue": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyNoDate": "date not entered",
+  "emergencyNoResult": "no result entered",
+  "emergencyApnea": "Breathing pauses",
+  "emergencyAnaesthesia": "Anaesthesia",
+  "emergencyAnaesthesiaNote": "risk of complications; tell the anaesthetist",
+  "emergencyAllergies": "Allergies",
+  "emergencyNoData": "nothing entered",
+  "emergencyContacts": "Contacts",
+  "emergencyContactName": "Name",
+  "emergencyContactPhone": "Phone",
+  "emergencyContactAdd": "Add a contact",
+  "emergencyContactRemove": "Remove contact {number}",
+  "@emergencyContactRemove": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "emergencyContactCall": "Call {name}",
+  "@emergencyContactCall": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyContactsNote": "Contacts, note",
+  "emergencyContactMissing": "Enter the name and the phone.",
+  "emergencyContactExtension": "The phone cannot dial an extension. Write it in the note.",
+  "emergencyDoctorPlan": "Doctor's plan",
+  "emergencyPlanChanged": "Last changed: {date}",
+  "@emergencyPlanChanged": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyOngoing": "Ongoing treatment and supplements",
+  "emergencyDuplicate": "{name} is in the plan twice and both rows apply. It is not certain which one is given.",
+  "@emergencyDuplicate": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyStopped": "Stopped in the last 30 days",
+  "emergencyDuring": "During an episode, per the doctor's plan",
+  "emergencyPrescribedBy": "Prescribed by: {name}",
+  "@emergencyPrescribedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyChangePlan": "Change medicines and doses",
+  "emergencyLastGiven": "Given during episodes: the last one and the last 24 hours",
+  "emergencyIntakes": "Marked doses in the last 24 hours",
+  "emergencyDoseGiven": "given {amount}",
+  "@emergencyDoseGiven": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyDosePlanTime": "planned time {time}, actual time not recorded",
+  "@emergencyDosePlanTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyDosePlanned": "planned for {time}",
+  "@emergencyDosePlanned": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyDoseLater": "given later, the time was not recorded",
+  "emergencyDoseUnsure": "not certain whether it was given",
+  "emergencyDoseDiffers": "two people marked it differently",
+  "emergencyAmountOpen": "amount not confirmed",
+  "emergencyNoRecords": "no records",
+  "emergencyGivenAt": "{date} at {time}",
+  "@emergencyGivenAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "emergencyEdit": "Fill in or change the card",
+  "emergencyEditTitle": "Emergency card details",
+  "emergencyEditHint": "Write only what the doctor has told you. Anything left empty is shown on the card as not entered.",
+  "emergencyQtcMs": "QTc, in ms",
+  "emergencyQtcInvalid": "Enter a whole number of milliseconds.",
+  "emergencyQtcDate": "Date of the ECG",
+  "emergencyAnaesthesiaHint": "What the doctors have said about anaesthesia and sedation.",
+  "emergencyAllergiesHint": "If there are none, write that. Empty means “not entered”.",
+  "emergencyContactsHint": "Free text next to the contacts.",
+  "emergencyDoctorPlanHint": "The plan as the doctor wrote it.",
+  "backupTitle": "Backup and export",
+  "backupImportTitle": "Import a file",
+  "backupFormatArchive": "Encrypted backup",
+  "backupFormatArchiveHint": "everything, also deleted entries and old versions; with a password; can be imported back",
+  "backupFormatXlsx": "Excel",
+  "backupFormatXlsxHint": "a table for the doctor or for you",
+  "backupFormatCsv": "CSV",
+  "backupFormatCsvHint": "for other programs",
+  "backupPasswordTitle": "Backup password",
+  "backupPasswordField": "Password",
+  "backupPasswordHint": "Suggested by the app. Write it down outside the phone and give it to the recipient by another channel.",
+  "backupPasswordAnother": "Suggest another",
+  "backupPasswordMine": "Use my own password",
+  "backupPasswordSuggested": "Use a suggested password",
+  "backupPasswordOwn": "Your password",
+  "backupPasswordOwnHint": "It is shown so that you can copy it exactly. Do not reuse a password you have elsewhere. The app does not keep it.",
+  "backupPasswordLength": "At least {count} characters.",
+  "@backupPasswordLength": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupPasswordWritten": "I have written the password down",
+  "backupPasswordWrittenMissing": "Write the password down first and tick here.",
+  "backupPasswordShow": "Show the password",
+  "backupPasswordHide": "Hide the password",
+  "backupForgottenTitle": "A forgotten password cannot be recovered.",
+  "backupForgottenBody": "Without it nobody can open the file.",
+  "backupAuthor": "Who is making the backup",
+  "backupAuthorHint": "For example your name, or Mum. It appears only inside the backup and next to new records from this phone.",
+  "backupSheetPreview": "“{name}” sheet",
+  "@backupSheetPreview": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupXlsxSheets": "More sheets: Days (with weakness and stiffness between episodes), Plan, Doses, Episode aid, Episode course, Observations, Changes, Summary and Description.",
+  "backupCsvFiles": "One file for each chosen table.",
+  "backupCsvWhich": "Which tables",
+  "backupCsvNone": "Choose at least one table.",
+  "backupNoEpisodes": "No recorded episodes for this period.",
+  "backupUnprotectedTitle": "The file is not protected.",
+  "backupUnprotectedBody": "Anyone who receives it can read it. It contains the name and the records.",
+  "backupDelimiter": "Separator",
+  "backupDelimiterHint": "If everything opens in one column, choose the other one.",
+  "backupDelimiterSemicolon": "semicolon",
+  "backupDelimiterComma": "comma",
+  "backupForWhom": "For",
+  "backupAllChildren": "All profiles",
+  "backupPeriod": "Period",
+  "backupPeriodAll": "Everything",
+  "backupPeriodMonths": "Last {count} months",
+  "@backupPeriodMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupPeriodVisit": "Since the last visit",
+  "backupVisitDate": "Date of the last visit",
+  "backupDateMissing": "Choose a date.",
+  "backupWorking": "Creating. This may take a few seconds.",
+  "backupCreateShare": "Create and share",
+  "backupCreateSave": "Save as a file",
+  "backupDone": "Done.",
+  "backupCancelled": "Cancelled. The temporary files have been deleted.",
+  "backupLast": "{days, plural, =0{Last backup: today.} =1{Last backup: 1 day ago.} other{Last backup: {days} days ago.}} Without a backup, a broken or lost phone means lost data.",
+  "@backupLast": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "backupLastNone": "No backup yet. Without a backup, a broken or lost phone means lost data.",
+  "backupImportStart": "A backup from another phone, for example a family member's, or from an old phone",
+  "backupImportStartBody": "Choose the file the app made with “Encrypted backup”. Excel and CSV files cannot be imported.",
+  "backupImportPick": "Choose a file",
+  "backupImportSafe": "You see what is in the file before anything is added.",
+  "backupImportFile": "File: {name}",
+  "@backupImportFile": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportPassword": "Backup password",
+  "backupImportPasswordHint": "Exactly as written down: with the small letters and the hyphens.",
+  "backupImportOpen": "Open",
+  "backupImportOther": "Choose another file",
+  "backupImportRecords": "{count, plural, =1{Import 1 record} other{Import {count} records}}",
+  "@backupImportRecords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupImportUndoable": "Nothing is overwritten silently. The import can be undone.",
+  "backupImported": "{count, plural, =1{1 record imported} other{{count} records imported}}",
+  "@backupImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupFrom": "Backup from {date}",
+  "@backupFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "backupFromAuthor": "Backup from “{author}”, {date}",
+  "@backupFromAuthor": {
+    "placeholders": {
+      "author": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "backupInFile": "In the file",
+  "backupSideMine": "On this phone",
+  "backupCountNew": "New records",
+  "backupCountSame": "Already here",
+  "backupCountUpdated": "Changed on the other phone",
+  "backupCountDeleted": "Deleted on the other phone",
+  "backupCountConflicts": "Changed in both places",
+  "backupCountDuplicates": "Possible duplicates",
+  "backupNothingNew": "Nothing new. Everything in this file is already here.",
+  "backupAnswerFirst": "Answer the question about the profile first.",
+  "backupChildKnown": "{name}, recognised",
+  "@backupChildKnown": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupChildQuestion": "Which profile is “{name}”?",
+  "@backupChildQuestion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupChildQuestionBody": "In the file the profile was added separately. If it is for the same person, the records are put together.",
+  "backupChildSame": "The same person: {name}",
+  "@backupChildSame": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupChildOther": "Another profile, add it",
+  "backupChildPlanTwice": "Treatments may appear twice if you both entered them. Check the plan after importing.",
+  "backupConflictBody": "It was changed in both places. Which one should stay?",
+  "backupKeptWithAdded": "kept, with everything added to it",
+  "backupConflictDeleted": "One of you deleted it, and the other changed it or added to it, for example a medicine given. What should stay?",
+  "backupConflictChild": "The profile was deleted in one place. If it comes back, its records from the file come back too.",
+  "backupConflictSameDay": "You both filled this in, but differently. Which answer should stay?",
+  "backupDeletedVersion": "deleted",
+  "backupKeptVersion": "kept",
+  "backupEmptyValue": "empty",
+  "backupDuplicateTitle": "Is this the same episode?",
+  "backupDuplicateYes": "Yes, the same",
+  "backupDuplicateNo": "No, two episodes",
+  "backupDuplicateKept": "One record stays, with everything both of you entered. If the same aid is recorded twice, delete the repeated one.",
+  "backupDuplicateFields": "You answered differently. Choose which answer stays for each field; the other one stays in the history of the episode. The body parts, the course and the aid stay from both of you.",
+  "backupDuplicateAid": "If the same aid is recorded twice, delete the repeated one.",
+  "backupDuplicateFirst": "First answer the possible duplicate.",
+  "backupUpdatedTitle": "What changes",
+  "backupUpdatedInside": "a change in the course, body parts or aid",
+  "backupDeletedTitle": "What is deleted",
+  "backupFuture": "{count, plural, =1{1 record is} other{{count} records are}} dated in the future. Check the clock of the phone the backup came from.",
+  "@backupFuture": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupInvalidTitle": "Some records cannot go into the backup",
+  "backupInvalidBody": "They contain a value that is not valid. Correct them or make a backup without them. Nothing is deleted from the phone.",
+  "backupInvalidSkip": "{count, plural, =1{Create without 1 record} other{Create without {count} records}}",
+  "@backupInvalidSkip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupInvalidHistory": "History of corrections",
+  "backupSavedPartly": "{saved} of {count} files were saved.",
+  "@backupSavedPartly": {
+    "placeholders": {
+      "saved": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupLastFor": "{days, plural, =0{Last backup for {name}: today.} =1{Last backup for {name}: 1 day ago.} other{Last backup for {name}: {days} days ago.}} Without a backup, a broken or lost phone means lost data.",
+  "@backupLastFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "backupLastNoneFor": "No backup yet for {name}. Without a backup, a broken or lost phone means lost data.",
+  "@backupLastNoneFor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "backupConflictFields": "You both changed the same thing. Choose for each field. The other changes are already combined.",
+  "backupSettingsTitle": "Settings from the other phone",
+  "backupSettingsBody": "What is ticked will change here too. The PIN and the lock are not carried over.",
+  "backupSettingNumber": "Emergency number: {number}",
+  "@backupSettingNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSettingReminder": "Daily reminder at {time}",
+  "@backupSettingReminder": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "backupSettingReminderOff": "No daily reminder",
+  "backupSettingHere": "Now here: {value}",
+  "@backupSettingHere": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "backupTroubleUndo": "The records were imported, but the import cannot be undone.",
+  "backupTroubleSettings": "The records were imported, but the settings could not be saved.",
+  "backupTroubleVideos": "The records were imported, but the videos and photos could not be added.",
+  "backupTroubleDeletion": "The records were imported, but the profile could not be deleted. Delete it from “Profiles”.",
+  "backupImportedFinal": "Deleting a profile is permanent, so this import cannot be undone.",
+  "backupMovedAway": "{count, plural, =1{1 episode was moved to another profile and will not be in this backup.} other{{count} episodes were moved to another profile and will not be in this backup.}} Choose “All profiles” to include them.",
+  "@backupMovedAway": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupUndoneInPart": "The import was undone, but the settings could not be restored. Check the emergency number and the reminder.",
+  "backupMoreChanges": "and {count} more",
+  "@backupMoreChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSharedDays": "{count, plural, =1{1 day was} other{{count} days were}} filled in by both of you. Both records are kept, and empty answers are filled in from the other one.",
+  "@backupSharedDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupUndoTitle": "Last import",
+  "backupUndo": "Undo the import",
+  "backupUndoQuestion": "Undo the import?",
+  "backupUndoBody": "The diary goes back to how it was before it. Anything changed since then stays.",
+  "backupUndone": "The import has been undone.",
+  "backupUndoneKept": "The import has been undone. {count} rows changed since then were kept.",
+  "@backupUndoneKept": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backupErrorNotBackup": "This is not a backup made by the app.",
+  "backupErrorNewer": "The backup is from a newer version. Update the app and try again.",
+  "backupErrorCannotOpen": "The file cannot be opened. The password is wrong or the file is damaged. Nothing was changed.",
+  "backupErrorTooLarge": "The file is too large.",
+  "backupErrorInvalid": "The records in the file are not valid and cannot be imported. Nothing was changed.",
+  "backupErrorChanged": "The diary changed in the meantime. Review again and confirm.",
+  "backupErrorNoUndo": "The copy needed to undo could not be saved, so nothing was imported. Try again.",
+  "backupErrorCreate": "The file could not be created. Try again.",
+  "backupErrorImport": "That did not work. Your records were not changed.",
+  "backupSheetEpisodes": "Episodes",
+  "backupSheetDays": "Days",
+  "backupSheetPlan": "Plan",
+  "backupSheetIntakes": "Doses",
+  "backupSheetAid": "Episode aid",
+  "backupSheetCourse": "Episode course",
+  "backupSheetChanges": "Changes",
+  "backupSheetSummary": "Summary",
+  "backupSheetFields": "Description",
+  "backupColChild": "Name",
+  "backupColChildInfo": "The name as entered.",
+  "backupColDateInfo": "In local time when recorded.",
+  "backupColStart": "Start",
+  "backupColStartInfo": "Local time of the start.",
+  "backupColPrecision": "Start accuracy",
+  "backupColPrecisionInfo": "Whether the time is exact or approximate, or the episode was already under way when found.",
+  "backupColEndDate": "End date",
+  "backupColEndDateInfo": "Empty if the episode is still going or the end is not known.",
+  "backupColEnd": "End",
+  "backupColEndInfo": "Local time of the end. Empty if not known.",
+  "backupColMinutes": "Minutes",
+  "backupColMinutesInfo": "From start to end. Empty if there is no known end.",
+  "backupColType": "Type",
+  "backupColTypeInfo": "The type chosen when recording.",
+  "backupColWhere": "Where",
+  "backupColWhereInfo": "The body parts marked. Empty if none were marked.",
+  "backupColSeverity": "Severity",
+  "backupColSeverityInfo": "The most severe marked for the episode: mild, moderate or severe.",
+  "backupColPain": "Pain",
+  "backupColBreathing": "Trouble breathing or swallowing",
+  "backupColAnswerInfo": "Yes or no. Empty if not answered.",
+  "backupColSeizure": "Was it a seizure",
+  "backupColSeizureInfo": "An opinion recorded at home, not a diagnosis.",
+  "backupColEnding": "How it ended",
+  "backupColEndingInfo": "While awake, with sleep, or not seen.",
+  "backupColAid": "Aid",
+  "backupColAidInfo": "What was given and the actual amount, if recorded.",
+  "backupColAidEffect": "After the aid",
+  "backupColAidEffectInfo": "What was noticed. It does not show whether the aid was the cause.",
+  "backupColNote": "Note",
+  "backupColNoteInfo": "Free text from the diary.",
+  "backupColAuthor": "Recorded by",
+  "backupColAuthorInfo": "Who last changed the record, if stated.",
+  "backupColDayInfo": "Only days with some record. A missing day means there is no data.",
+  "backupColStatus": "Episodes that day",
+  "backupColStatusInfo": "The answer for the day. Empty if not answered.",
+  "backupColStarted": "Episodes started",
+  "backupColStartedInfo": "Those that started that day. Zero when it was marked that there were none, or when there is only an episode continuing from the day before. Empty when not known.",
+  "backupColDayMinutes": "Minutes in episodes",
+  "backupColDayMinutesInfo": "Overlapping minutes are counted once. An episode still going is counted until the file was made, and one without a known end until the last certain time.",
+  "backupColOverall": "Day overall",
+  "backupColWalking": "Walking",
+  "backupColSpeech": "Speech",
+  "backupColEating": "Eating and swallowing",
+  "backupColMood": "Mood",
+  "backupColUsualInfo": "Compared with what is usual. With two records for a day, the last changed one.",
+  "backupColSleep": "Hours of sleep",
+  "backupColSleepInfo": "During the night. Empty if not answered.",
+  "backupColAwakenings": "Awakenings",
+  "backupColAwakeningsInfo": "Number during the night. Empty if not answered.",
+  "backupColStateInfo": "State between episodes. “None” is an answer, empty means no answer.",
+  "backupColStateWhere": "{state}: where",
+  "@backupColStateWhere": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "backupColStateWhen": "{state}: when",
+  "@backupColStateWhen": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "backupColStateWhenInfo": "The parts of the day marked.",
+  "backupColFactors": "What happened that day",
+  "backupColFactorsInfo": "The factors marked. They are not the cause of an episode.",
+  "backupColProduct": "Treatment",
+  "backupColProductInfo": "The name as entered.",
+  "backupColRole": "When it is used",
+  "backupColRoleInfo": "Ongoing or only during an episode.",
+  "backupColCategory": "What it is",
+  "backupColCategoryInfo": "Medicine, supplement, oxygen or other.",
+  "backupColDose": "Dose",
+  "backupColDoseInfo": "For one dose, as entered. The app does not check it.",
+  "backupColStrength": "Strength",
+  "backupColStrengthInfo": "As entered from the package.",
+  "backupColRoute": "How it is given",
+  "backupColRouteInfo": "The way it is given.",
+  "backupColTimes": "Times",
+  "backupColTimesInfo": "The planned times. Empty if given during the day.",
+  "backupColWhen": "When to give it",
+  "backupColWhenInfo": "The instruction from the doctor's plan, as entered.",
+  "backupColRepeat": "Repeat dose",
+  "backupColRepeatInfo": "As entered from the doctor's plan.",
+  "backupColDetails": "Details",
+  "backupColDetailsInfo": "Brand, type of oil, food, mask and oxygen source.",
+  "backupColPrescribed": "Prescribed by",
+  "backupColPrescribedInfo": "Who and when, as entered.",
+  "backupColFrom": "From",
+  "backupColFromInfo": "First day. Empty if not stated.",
+  "backupColUntil": "Until",
+  "backupColUntilInfo": "The first day it is no longer given. Empty if ongoing.",
+  "backupColReminder": "Reminder",
+  "backupColIntakeDayInfo": "The day of the dose. A day without a row has no record and is not a missed dose.",
+  "backupColPlanned": "Planned time",
+  "backupColPlannedInfo": "Empty if there is no set time.",
+  "backupColIntake": "Dose taken",
+  "backupColIntakeInfo": "What was marked.",
+  "backupColTaken": "Actual time",
+  "backupColTakenInfo": "Empty if not recorded. With a date if given on another day.",
+  "backupColAmount": "Actual amount",
+  "backupColAmountInfo": "As recorded. Empty if not confirmed.",
+  "backupRecordGone": "no longer there",
+  "backupColMarkedDose": "Dose when marked",
+  "backupColMarkedDoseInfo": "By the plan at the moment of marking. It does not change if the plan is corrected.",
+  "backupColGivenInfo": "Local time it was given.",
+  "backupColEpisodeStart": "Episode from",
+  "backupColEpisodeStartInfo": "The start of the episode, to find it in the “Episodes” sheet.",
+  "backupColAidEndInfo": "For oxygen: when it was stopped.",
+  "backupColTolerance": "Tolerated",
+  "backupColToleranceInfo": "Whether the mask was tolerated.",
+  "backupColEventTimeInfo": "Local time of the change.",
+  "backupColEvent": "What happened",
+  "backupColEventInfo": "The changes during the episode, in order.",
+  "backupColChangeDayInfo": "The day the change takes effect.",
+  "backupColChange": "Change",
+  "backupColChangeInfo": "Started, stopped, new dose or other.",
+  "backupColBefore": "Before",
+  "backupColBeforeInfo": "Before the change, as entered.",
+  "backupColAfter": "After",
+  "backupColAfterInfo": "After the change, as entered.",
+  "backupColReason": "Reason",
+  "backupColReasonInfo": "As written in the diary.",
+  "backupColPeriodInfo": "The limits of the period in the file.",
+  "backupColDays": "Days in the period",
+  "backupColDaysInfo": "All days, including those without data.",
+  "backupColFilled": "Days with data",
+  "backupColFilledInfo": "With an answer about episodes or at least one episode.",
+  "backupColWith": "Days with an episode",
+  "backupColWithInfo": "Days touched by at least one episode.",
+  "backupColWithout": "Days without an episode",
+  "backupColWithoutInfo": "Only days explicitly marked as having none.",
+  "backupColCount": "Number of episodes",
+  "backupColCountInfo": "Started in the period.",
+  "backupColTotalInfo": "For the whole period, overlapping minutes once.",
+  "backupColPlegia": "Plegia minutes",
+  "backupColDystonia": "Dystonia minutes",
+  "backupColMixedInfo": "A mixed episode counts in both.",
+  "backupColSheet": "Sheet",
+  "backupColColumn": "Column",
+  "backupColMeaning": "What it means",
+  "backupChildVariant": "Genetic variant",
+  "backupChildEpilepsy": "Epilepsy",
+  "backupChildQtc": "QTc, milliseconds",
+  "backupChildQtcDate": "QTc date",
+  "backupChildApnea": "Breathing pauses",
+  "backupChildAnaesthesia": "Anaesthesia",
+  "backupChildAllergies": "Allergies",
+  "backupChildPlanChanged": "Doctor's plan, last change",
+  "backupColNoStopInfo": "“Yes” if the doctor said so. Empty means not marked, not that it is safe.",
+  "backupChildPlan": "Doctor's plan",
+  "backupChildFactors": "Chosen factors",
+  "backupErasedHere": "This profile was deleted from this phone. Bring it back?",
+  "backupErasedReturn": "Yes, bring it back from the file",
+  "backupErasedKeep": "No, keep it deleted",
+  "backupErasedThere": "This profile was deleted from the other phone. Delete it here too?",
+  "backupErasedDelete": "Yes, delete for good",
+  "backupErasedStay": "No, keep it here",
+  "backupErasedQuestion": "Delete for good?",
+  "backupErasedBody": "All of this profile's records on this phone will disappear. This and the whole import cannot be undone.",
+  "backupSheetObservations": "Observations",
+  "backupColEndPrecision": "End accuracy",
+  "backupColEndPrecisionInfo": "Exact, approximate or unknown end. Empty if not marked.",
+  "backupColSeries": "Approximate count",
+  "backupColSeriesInfo": "When one record stands for several episodes in a row.",
+  "backupColSwallowing": "Trouble swallowing",
+  "backupColResponds": "Responds",
+  "backupColColour": "Change of colour",
+  "backupColPause": "Breathing pause",
+  "backupColStridor": "Noisy breathing in",
+  "backupColDoctorInfo": "Whether it was a seizure according to a doctor or EEG, as entered in the diary.",
+  "backupColBeforeIt": "Before the episode",
+  "backupColBeforeItInfo": "“Nothing special” or “not sure”. The factors marked are in the “Days” sheet.",
+  "backupColPlace": "Place",
+  "backupColPlaceInfo": "At home or away.",
+  "backupColUsual": "Back to usual",
+  "backupColContinues": "Continues",
+  "backupColContinuesInfo": "The start of the episode that this record continues.",
+  "backupColFatigue": "Fatigue",
+  "backupColDayPain": "Pain during the day",
+  "backupColGradeInfo": "Graded when recording. “None” is an answer, empty means no answer.",
+  "backupColFalls": "Falls",
+  "backupColChoking": "Choking",
+  "backupColNumberInfo": "Number that day. Zero is an answer, empty means no answer.",
+  "backupColBowel": "Bowel movement",
+  "backupColVomiting": "Vomiting",
+  "backupColWeekdays": "Days of the week",
+  "backupColWeekdaysInfo": "Empty if it is for every day.",
+  "backupColAhead": "Coming change",
+  "backupColAheadInfo": "From which date and what the schedule will be. The dose, times and days on the left are before it.",
+  "backupColForm": "Form",
+  "backupColFormInfo": "Tablet, syrup or other, as entered.",
+  "backupColDrops": "Drops in 1 ml",
+  "backupColDropsInfo": "As entered from the package.",
+  "backupColExpires": "Expiry date",
+  "backupColExpiresInfo": "As entered from the package.",
+  "backupColPlannedAmount": "Planned amount",
+  "backupColPlannedAmountInfo": "For this time, by the plan in force that day.",
+  "backupColMissed": "Why it was not given",
+  "backupColGivenBy": "Given by",
+  "backupColGivenByInfo": "Who gave it, as entered.",
+  "backupColByTwo": "Two authors",
+  "backupColByTwoInfo": "Marked when two people recorded this dose. Whatever the other person recorded differently, or only they recorded, is here with their name.",
+  "backupColDayByTwoInfo": "The different answers for the day, with the name of who recorded each. The first one is counted. Empty when they are the same.",
+  "backupShownBy": "the record of {who} is shown",
+  "@backupShownBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "backupColStopReason": "Why it was stopped",
+  "backupColAfterEffects": "Afterwards",
+  "backupColObservedInfo": "Local time. Empty if not recorded.",
+  "backupColKind": "What was observed",
+  "backupColKindInfo": "A measurement, symptom, skill, test or visit.",
+  "backupColValue": "Value",
+  "backupColValueInfo": "The number measured. The app does not judge it.",
+  "backupColUnit": "Unit",
+  "backupColUnitInfo": "The unit of the value.",
+  "backupColGrade": "Grade",
+  "backupColLastDay": "Last day",
+  "backupColLastDayInfo": "If it lasted several days.",
+  "backupColAnaesthesia": "Anaesthesia or sedation",
+  "backupColHadComplications": "Were there complications",
+  "backupColComplications": "Complications",
+  "backupColText": "Description",
+  "backupUnitPerMinute": "beats per minute",
+  "backupUnitKilogram": "kg",
+  "backupChildUsual": "Usual episode",
+  "backupChildCalming": "What calms",
+  "backupChildFeeding": "Feeding",
+  "backupChildNoStop": "Not to be stopped suddenly",
+  "quickRecordTitle": "Lock screen",
+  "quickRecordMoreHint": "quick entry without opening the app",
+  "quickRecordUnavailable": "Quick entry is not available in this version of the app.",
+  "quickRecordIntroTitle": "One tap when an episode starts",
+  "quickRecordIntro": "The start time is saved at once. You add the details later in the app. “Daily entry” is only in the large widget and opens the app.",
+  "quickRecordPreviewLabel": "How it looks: a button for an episode and a button for the daily entry",
+  "quickRecordChildNumber": "{number}",
+  "@quickRecordChildNumber": {
+    "placeholders": {
+      "number": { "type": "int" }
+    }
+  },
+  "quickRecordCheckHint": "After a tap, look: the button lights up and says “Saved” with the start time of this episode, and the widget starts counting. If not, tap again. A locked phone sometimes ignores a tap, and a second tap does not make a second entry.",
+  "quickRecordUndoHint": "Tapped by mistake? The widget has “Undo” for 5 minutes, and in the app you can delete the episode at any time. A second tap never undoes: it only shows that the entry is saved.",
+  "quickRecordPrivacy": "Apart from the name of the app, no diagnosis, type of episode or number of records is shown there. While an episode is running, its start time is visible.",
+  "quickRecordShowNames": "Show names",
+  "quickRecordShowNamesHint": "Anyone holding the phone will see them, also when the diary is locked. When off, it shows only “1” and “2”.",
+  "quickRecordTileTitle": "Button on the lock screen",
+  "quickRecordTileSteps": "Swipe down from the top of the screen twice.\nTap the pencil or “Edit”.\nDrag “Episode now” up to the other buttons.",
+  "quickRecordTileHint": "Also records while the phone is locked, if the phone allows these buttons then: swipe down and tap. “Saved” is lit for a few seconds, then the button is ready again.",
+  "quickRecordTileLate": "If the app was force-stopped, the time may be up to half a minute late. You can correct it in the episode.",
+  "quickRecordTileAdd": "Add the button",
+  "quickRecordWidgetTitle": "Widget on the home screen",
+  "quickRecordWidgetSteps": "Touch and hold an empty place on the home screen.\nTap “Widgets” and find “AHC Diary”.\nDrag the widget where you want it.",
+  "quickRecordWidgetHint": "A wide widget has a button for each profile. On some tablets and phones with a newer Android it can also be added to the lock screen, from the phone settings.",
+  "quickRecordWidgetAdd": "Add the widget",
+  "quickRecordAppleControlTitle": "Button on the lock screen",
+  "quickRecordAppleControlSteps": "Touch and hold the lock screen, then tap “Customise” and “Lock Screen”.\nRemove one of the two buttons at the bottom.\nTap the plus and choose “Episode now” from “AHC Diary”.",
+  "quickRecordAppleControlHint": "Needs iOS 18 or later. It can also be added to Control Centre. The iPhone may ask to be unlocked first.",
+  "quickRecordAppleWidgetTitle": "Widget",
+  "quickRecordAppleWidgetSteps": "Lock screen: touch and hold it, tap “Customise” and then the place under the clock.\nHome screen: touch and hold an empty place, tap “Edit” and “Add Widget”.\nChoose “AHC Diary”.",
+  "quickRecordAppleWidgetHint": "From iOS 17 it records once the iPhone is unlocked. On iOS 16 it opens the app and starts the entry. On iOS 15 there is no quick entry.",
+  "quickRecordAgainHint": "If an episode has been running for more than an hour, a new tap is kept separately and the app asks whether it is a new one.",
+  "quickRecordRestartHint": "After the phone restarts, unlock it once: until then the buttons do not record.",
+  "quickRecordButtonChildTitle": "Who is the button for?",
+  "quickRecordButtonChildHint": "The lock screen button and the small widget record for the one chosen here. Reminders and the choice on other screens do not change it.",
+  "quickRecordButtonChildMissing": "Choose who the button is for. Until then a tap is saved and the app asks whose it is.",
+  "quickRecordButtonChildItem": "{label}: {name}",
+  "@quickRecordButtonChildItem": {
+    "placeholders": {
+      "label": { "type": "String" },
+      "name": { "type": "String" }
+    }
+  },
+  "quickRecordWhen": "{day}, {time}",
+  "@quickRecordWhen": {
+    "placeholders": {
+      "day": { "type": "String" },
+      "time": { "type": "String" }
+    }
+  },
+  "quickRecordDamagedTitle": "Damaged quick entry",
+  "quickRecordDamagedBody": "The entry from {when} is damaged. The time is kept, but not whose it is.",
+  "@quickRecordDamagedBody": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordFutureTitle": "Is the time right?",
+  "quickRecordFutureBody": "A quick entry has the time {when}, but it may be wrong: the phone clock seems to have been changed.",
+  "@quickRecordFutureBody": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordFutureKeep": "Keep this time",
+  "quickRecordCancelledTitle": "Undone quick entry from {when}. Bring it back?",
+  "@quickRecordCancelledTitle": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordCancelledRestore": "Bring it back",
+  "quickRecordCancelledDelete": "No, delete it",
+  "quickRecordRunningTitle": "Is this a new episode?",
+  "quickRecordRunningBody": "The episode from {since} is still open, and at {when} you tapped “Episode now”.",
+  "@quickRecordRunningBody": {
+    "placeholders": {
+      "since": { "type": "String" },
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordRunningNew": "New, the old one has ended",
+  "quickRecordRunningSame": "Still the same one",
+  "quickRecordRunningHint": "If it is new, the end of the old one stays unknown. You can correct it in its details.",
+  "quickRecordSameTitle": "Is it the same episode?",
+  "quickRecordSameBody": "You tapped “Episode now” at {when}, and there is an episode recorded from {since}.",
+  "@quickRecordSameBody": {
+    "placeholders": {
+      "since": { "type": "String" },
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordSameHint": "If it is the same one, its start becomes {when}.",
+  "@quickRecordSameHint": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordSameYes": "The same one",
+  "quickRecordSameNo": "Different episodes",
+  "quickRecordPendingTitle": "{count, plural, =1{1 quick entry from {when} is waiting} other{{count} quick entries are waiting, the first from {when}}}",
+  "@quickRecordPendingTitle": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordPendingBody": "It is saved on the phone, but not in the diary yet.",
+  "quickRecordPendingUnknown": "{count, plural, =1{1 quick entry is waiting} other{{count} quick entries are waiting}}",
+  "@quickRecordPendingUnknown": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "quickRecordQuestionsTitle": "{count, plural, =1{1 quick entry is waiting for an answer} other{{count} quick entries are waiting for an answer}}",
+  "@quickRecordQuestionsTitle": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "quickRecordQuestionsBody": "{count, plural, =1{You tapped at {when}.} other{The first tap was at {when}.}}",
+  "@quickRecordQuestionsBody": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordQuestionsOpen": "Answer",
+  "quickRecordUnassignedBody": "You tapped at {when}, before it was chosen who the button is for.",
+  "@quickRecordUnassignedBody": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordFutureCorrected": "It started at {when}",
+  "@quickRecordFutureCorrected": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordFutureChoose": "Choose the time",
+  "quickRecordFutureChooseTitle": "When did it start?",
+  "quickRecordFutureDay": "Day",
+  "quickRecordFutureHour": "Time",
+  "quickRecordWaitingTitle": "Whose episode is this?",
+  "quickRecordWaitingBody": "There is a quick entry from {when} whose profile is not in the diary.",
+  "@quickRecordWaitingBody": {
+    "placeholders": {
+      "when": { "type": "String" }
+    }
+  },
+  "quickRecordWaitingUnreadable": "One quick entry is damaged and its time cannot be read.",
+  "quickRecordWaitingAssign": "Add to {name}",
+  "@quickRecordWaitingAssign": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "quickRecordDeleteTitle": "Delete this quick entry?",
+  "quickRecordDeleteBody": "It cannot be brought back.",
+  "moreTitle": "More",
+  "moreEmergencyHint": "for the 112 crew and the anaesthetist",
+  "moreReportHint": "one page, to print or save as PDF",
+  "moreBackup": "Backup, Excel and CSV",
+  "moreBackupHint": "save and share",
+  "moreImportHint": "from another phone or an old one",
+  "moreChildren": "Profiles",
+  "moreChildrenHint": "name and date of birth",
+  "moreSettingsHint": "reminder, lock, language",
+  "moreLicenses": "Licences",
+  "moreLicensesHint": "fonts and open-source software",
+  "feedbackTitle": "Feedback",
+  "feedbackMoreHint": "a problem, an idea or a question",
+  "feedbackStopped": "The app stopped unexpectedly on {date}.",
+  "@feedbackStopped": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackScreenFailed": "A screen was not shown properly on {date}.",
+  "@feedbackScreenFailed": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackReviewQuestion": "Shall we look at the details?",
+  "feedbackDecline": "No, delete them",
+  "feedbackClearMessage": "Clear the message",
+  "feedbackMessageCleared": "The message has been cleared.",
+  "feedbackLongConfirm": "Copy and open email",
+  "feedbackCopyDetails": "Copy the details",
+  "feedbackStartupTitle": "The app could not open",
+  "feedbackStartupKept": "Nothing has been deleted.",
+  "feedbackStartupAdvice": "Try again. If it does not help, do not uninstall the app: that would delete the diary. Copy the details and send them to us.",
+  "feedbackStartupAdviceAddress": "Try again. If it does not help, do not uninstall the app: that would delete the diary. Copy the details and send them to {address}.",
+  "@feedbackStartupAdviceAddress": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackBrokenPart": "This part was not shown. Open another screen or restart the app.",
+  "feedbackDatabase": "The diary could not be opened on {date}.",
+  "@feedbackDatabase": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackErrorContinued": "There was an error in the app, but it kept working.",
+  "feedbackRecordsSafe": "What was already saved has not been deleted. Check your last entry.",
+  "feedbackDetailsLocal": "The error details stay on this phone unless you choose to send them.",
+  "feedbackReview": "Review",
+  "feedbackAbout": "What is it about?",
+  "feedbackKindBug": "Problem",
+  "feedbackKindIdea": "Idea",
+  "feedbackKindQuestion": "Question",
+  "feedbackMessage": "Message",
+  "feedbackHintBug": "What did you do, and what happened?",
+  "feedbackHintIdea": "What is missing or in your way?",
+  "feedbackHintQuestion": "What would you like to ask?",
+  "feedbackNoHealthData": "Do not include names or health details, or attach a backup or screenshots of the diary.",
+  "feedbackNoHealthDataWhy": "We do not need them to help you.",
+  "feedbackTechnical": "Technical details",
+  "feedbackTechnicalHint": "They help us find the problem. They contain nothing from the diary.",
+  "feedbackTechnicalAdd": "Include",
+  "feedbackTechnicalSkip": "Leave out",
+  "feedbackHide": "Hide",
+  "feedbackPreview": "See exactly what is sent",
+  "feedbackLanguageAndText": "{language}, text size {percent} %",
+  "@feedbackLanguageAndText": {
+    "description": "Technical details in the letter",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "feedbackSubject": "AHC Diary: {kind}",
+  "@feedbackSubject": {
+    "description": "Subject of the letter; no health details here",
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackOpenMail": "Open in email",
+  "feedbackCopy": "Copy the text",
+  "feedbackCopied": "The text has been copied.",
+  "feedbackNothingSent": "The app does not connect to the internet and never sends anything by itself. Your email app opens and you decide whether to send.",
+  "feedbackAddressHint": "our address, tap to copy",
+  "feedbackAddressCopied": "The address has been copied.",
+  "feedbackNoAddress": "There is no feedback address yet. Choose the recipient yourself in your email app.",
+  "feedbackDelete": "Delete the error details",
+  "feedbackDeleted": "The error details have been deleted.",
+  "feedbackWriteMessage": "Write a message.",
+  "feedbackLongTitle": "The text is long",
+  "feedbackLongBody": "It may not fit in the email. The whole text will be copied: paste it into the empty email that opens.",
+  "feedbackNoMailTitle": "No email app was found",
+  "feedbackNoMailBody": "You can copy the text and send it another way.",
+  "feedbackNoMailBodyAddress": "You can copy the text and send it to {address} another way, for example from a web page or a computer.",
+  "@feedbackNoMailBodyAddress": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "settingsLanguage": "Language",
+  "settingsLanguageEnglish": "English",
+  "@settingsLanguageEnglish": {
+    "description": "Always in its own language"
+  },
+  "settingsLanguageBulgarian": "Български",
+  "@settingsLanguageBulgarian": {
+    "description": "Always in its own language"
+  },
+  "settingsTheme": "Appearance",
+  "settingsThemeSystem": "As the phone",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsDaily": "Daily entry reminder",
+  "settingsDailyTime": "Reminder time",
+  "settingsDailyRepeat": "If the entry is still empty, remind once more after an hour?",
+  "settingsDailyHint": "Skipped if the day is already complete for all profiles. The lock screen shows the name of the app, but not who the diary is for.",
+  "settingsPreview": "It will look like this:",
+  "settingsDoses": "Medicine reminders",
+  "settingsDosesFrom": "Times come from Treatment, where each one can be turned on or off.",
+  "settingsDosesEmpty": "No medicines with a dose time.",
+  "settingsDosesChange": "Change times",
+  "settingsDosesRepeat": "If not ticked, remind once more after 30 minutes?",
+  "settingsDoseNames": "Medicine name in the notification",
+  "settingsDoseNamesHidden": "Hidden",
+  "settingsDoseNamesShown": "Shown",
+  "settingsDoseNamesHint": "Anyone who sees the phone can read the medicine name. The name in the profile is never shown.",
+  "settingsDosesHint": "Medicines due at the same time share one notification. It goes away when the next dose of the same medicine comes. None is sent for doses already ticked. An unticked dose stays “no record”, not “missed”.",
+  "settingsNoticeDailyTitle": "How was the day?",
+  "settingsNoticeDailyBody": "Takes under a minute.",
+  "settingsNoticeFill": "Fill in",
+  "settingsNoticeInHour": "In 1 hour",
+  "settingsNoticeDosesTitle": "{time}: time for a dose",
+  "@settingsNoticeDosesTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeYesterday": "Yesterday, {time}",
+  "@settingsNoticeYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeCount": "{count, plural, =1{1 product.} other{{count} products.}}",
+  "@settingsNoticeCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsNoticeFamily": "{count, plural, =1{1 product} other{{count} products}} for {children, plural, =2{two} other{{children}}}.",
+  "@settingsNoticeFamily": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "children": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsNoticeAllGiven": "All given",
+  "settingsNoticeMissedTitle": "The {time} dose is not ticked",
+  "@settingsNoticeMissedTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeMissedYesterday": "Yesterday's {time} dose is not ticked",
+  "@settingsNoticeMissedYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeMissedBody": "Open to check.",
+  "settingsHourTitle": "Doses at {time}",
+  "@settingsHourTitle": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsRemindersFailedToday": "Do not rely on them until this is fixed.",
+  "settingsAlarmsWarning": "A phone setting opens. If you turn it off later, the phone closes the app and removes the waiting reminders. Open the app again to set them.",
+  "settingsZoneApple": "On iPhone, open the app after you change the time zone, so that the reminders move to the new local time.",
+  "settingsScreenshotsRefused": "The phone did not accept this choice. Screenshots may still be possible. Open the app again and check here.",
+  "settingsPinForgotten": "I forgot the PIN",
+  "settingsPinForgottenTitle": "If you forgot the PIN",
+  "settingsPinForgottenIntact": "The records are intact and nothing is deleted, but without the PIN they cannot be opened, not even by us. Take your time and try again.",
+  "settingsPinForgottenBackup": "If you have a backup: first make sure that you have the file outside this phone and its password. Records added after the backup will be lost.",
+  "settingsPinForgottenReinstall": "Then uninstall the app, install it again and choose “I have a backup from another phone”.",
+  "settingsPinForgottenNoBackup": "If you have no backup, do not uninstall the app: that would delete the records for good.",
+  "settingsNoticeWeekdays": "Monday Tuesday Wednesday Thursday Friday Saturday Sunday",
+  "settingsNoticeOnDay": "{day}, {time}",
+  "@settingsNoticeOnDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeMissedOn": "Not ticked: {when}",
+  "@settingsNoticeMissedOn": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeUnclearTitle": "Not recorded: {when}",
+  "@settingsNoticeUnclearTitle": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsNoticeUnclearBody": "You tapped “Given” after the next dose was due. Open and tick the right one.",
+  "settingsNoticeDosesBody": "Open to see the details.",
+  "settingsNoticeGiven": "Given",
+  "settingsNoticeInMinutes": "In 15 min",
+  "settingsNoticeResumeTitle": "Reminders are about to stop",
+  "settingsNoticeResumeBody": "Open the app so that they continue.",
+  "settingsChannelDaily": "Daily entry",
+  "settingsChannelDoses": "Doses",
+  "settingsAccessOff": "Notifications are not allowed.",
+  "settingsAccessOffBody": "No reminder will arrive until you allow them.",
+  "settingsAccessAllow": "Allow notifications",
+  "settingsAccessPartly": "Some notifications are turned off in the phone settings.",
+  "settingsAccessPartlyBody": "Those reminders will not arrive.",
+  "settingsAccessOpen": "Open",
+  "settingsAlarmsOff": "Medicine reminders may be late.",
+  "settingsAlarmsOffBody": "To save battery, the phone may delay them, sometimes by an hour or more. Allow exact alarms if the time matters.",
+  "settingsAlarmsAllow": "Allow exact alarms",
+  "settingsRemindersFailed": "The reminders could not be set.",
+  "settingsRemindersFailedBody": "Close the app, open it again and check here.",
+  "settingsDoseUnsaved": "A dose you marked from a notification is not saved yet. Check the doses for the day.",
+  "settingsArchiveUnreadable": "The other app did not hand over the file. Save it on the phone and pick it from “Import”.",
+  "settingsArchiveWhose": "Whose diary is in this backup?",
+  "settingsArchiveOwn": "My profile",
+  "settingsArchivePatient": "A patient's, I am a doctor",
+  "settingsArchiveWaiting": "A backup is waiting",
+  "settingsArchiveWaitingBody": "You opened it from another app. Nothing is imported until you review it.",
+  "settingsArchiveReview": "Review",
+  "settingsArchiveDiscard": "Do not import",
+  "settingsArchiveCopying": "Opening the file…",
+  "settingsArchiveLater": "The backup is waiting in Today.",
+  "settingsBackup": "Backup reminder",
+  "settingsBackupHint": "At most one notification per period, and none if every profile has a recent backup. Without a backup the records are only on this phone.",
+  "settingsBackupWeeks": "{count, plural, =1{1 week} other{{count} weeks}}",
+  "@settingsBackupWeeks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBackupEvery": "How many weeks after the last backup?",
+  "settingsNoticeBackupTitle": "A good time for a backup",
+  "settingsNoticeBackupBody": "It keeps the diary if the phone is lost.",
+  "settingsChannelBackup": "Backup",
+  "settingsLock": "Fingerprint or face unlock",
+  "settingsLockHint": "The diary asks for your fingerprint, face or phone code when you open it and when you come back to it.",
+  "settingsLockPinHint": "The diary asks for your own PIN when you open it and when you come back to it.",
+  "settingsLockNone": "This phone has no screen lock.",
+  "settingsLockNoneBody": "Anyone who picks it up can open the diary. The best protection is to set a lock in the phone settings. You can also choose a PIN just for the diary.",
+  "settingsLockEmergency": "Open the emergency card without unlocking?",
+  "settingsLockEmergencyHint": "Without unlocking, anyone holding the phone will see the whole card of every profile: name, date of birth, weight, diagnosis and genetic variant, allergies, risks, contact phones, treatment, recently given medicines and whatever you wrote in it.",
+  "settingsLockedTitle": "The diary is locked",
+  "settingsLockedBody": "Unlock it to continue.",
+  "settingsLockRefused": "The phone did not confirm that it is you. Try again, or lock and unlock the phone first.",
+  "settingsLockStorage": "The secure storage of this phone did not respond. Your records are not deleted.",
+  "settingsUnlock": "Unlock",
+  "settingsUnlockTitle": "AHC Diary",
+  "settingsUnlockReason": "Confirm that it is you",
+  "settingsPinTitle": "PIN for the diary",
+  "settingsPinChoose": "Choose a PIN",
+  "settingsPinChange": "Change the PIN",
+  "settingsPinRemove": "Remove the PIN",
+  "settingsPinToDevice": "Use the phone lock instead",
+  "settingsPinEnter": "Enter your PIN.",
+  "settingsPinCurrent": "Current PIN",
+  "settingsPinNew": "Choose 6 digits",
+  "settingsPinRepeat": "Enter them once more",
+  "settingsPinDifferent": "The two PINs are different. Start again.",
+  "settingsPinSaved": "The PIN is set.",
+  "settingsPinErase": "Delete the last digit",
+  "settingsPinWrong": "Wrong PIN. Try again.",
+  "settingsPinForgot": "A forgotten PIN cannot be recovered.",
+  "settingsPinForgotBody": "The records stay on the phone and nothing is deleted, but you will not be able to open the diary. You would have to start again from a backup, so make one now and write the PIN down somewhere safe.",
+  "settingsPinBetter": "A screen lock set in the phone settings protects everything on the phone and needs no separate PIN.",
+  "settingsPinBackup": "Make a backup",
+  "settingsPinContinue": "Continue",
+  "settingsScreenshots": "Allow screenshots",
+  "settingsScreenshotsHint": "When they are off, the phone does not let the diary be photographed or recorded from the screen. In the list of open apps the content is always covered.",
+  "settingsFactors": "Factors shown",
+  "settingsFactorsHint": "Pick only the factors that matter and add your own. That keeps the daily entry short.",
+  "settingsFactorsPageHint": "Tap to show or hide a factor in the daily entry.",
+  "settingsFactorsOwn": "Your own",
+  "settingsFactorName": "New factor",
+  "settingsFactorAdd": "Add",
+  "settingsFactorsKept": "A hidden factor stays in the days where you marked it and in the reports.",
+  "settingsAbout": "About the app",
+  "settingsAboutHint": "what it is not, author, license",
+  "settingsAboutWhat": "An offline diary for people with alternating hemiplegia and their families. You write down what happens and show it to the doctor.",
+  "settingsAboutNotDevice": "Not a medical device",
+  "settingsAboutNotDeviceBody": "This app is not a medical device and does not diagnose, treat, cure, or prevent any medical condition. It does not judge whether a treatment works and does not calculate doses.",
+  "settingsAboutDoctor": "It does not replace the doctor. Discuss every change in treatment with the doctor. In an emergency, follow the doctor's plan and call 112 or your local emergency number.",
+  "settingsAboutData": "The data stay on this phone",
+  "settingsAboutDataBody": "There is no account and no server. If the phone is lost, only a backup you have made brings the records back.",
+  "settingsAboutQuestions": "When you write to us with a question",
+  "settingsAboutQuestionsBody": "Do not send names, photos, videos, reports, backups or passwords. Describe what you tapped and what the screen said. A screenshot can show health data: check it first.",
+  "settingsAboutAuthor": "Author and license",
+  "settingsAboutSource": "Source code",
+  "settingsAboutSourceHint": "On GitHub. Opens the phone’s browser.",
+  "settingsNoBrowserTitle": "No browser was found",
+  "settingsNoBrowserBody": "The source code is at {address}. You can copy the address and open it on another device.",
+  "@settingsNoBrowserBody": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsCopyAddress": "Copy the address",
+  "settingsAboutAuthorName": "Anton Katsarov and the other authors of AHC Diary, 2026.",
+  "settingsAboutLicense": "Free software under the GNU General Public License, version 3 or later, with an additional permission for application stores. You may use, study, share and change it.",
+  "settingsAboutWarranty": "It comes with absolutely no warranty. The full text is under Licenses.",
+  "settingsPrivacy": "Privacy",
+  "settingsPrivacyHint": "where the data are and who sees them",
+  "settingsPrivacyShort": "In short",
+  "settingsPrivacyShortBody": "We collect nothing. The app has no server, account, advertising or analytics and sends nothing by itself. The released Android version has no internet permission.",
+  "settingsPrivacyWhat": "What you enter",
+  "settingsPrivacyWhatBody": "In the profile: name, date of birth, genetic variant and an emergency card with allergies, risks and contact phone numbers. Health records: episodes with what was given and videos, daily entries and factors, treatment, doses and photos of medicine packages, measurements, symptoms and side effects, skills, tests, procedures and doctor visits. The history of corrections is kept too: what the record said, when it was changed and by whom. If you import a backup from someone else, their records are here as well; in doctor mode these are the patients' records. Enter only what you need.",
+  "settingsPrivacyWhere": "Where it is kept",
+  "settingsPrivacyWhereBody": "In an encrypted database on this phone. The key is in the secure storage of the phone. The unlock only hides the screens; it does not change the encryption.",
+  "settingsPrivacySettingsFile": "Some things are outside the database, in files that are not encrypted. The settings hold the language, appearance, reminders and their times, the lock, the choices for screenshots and the quick record, the emergency number, the name of the person making backups (and names used before on this phone), internal numbers of this phone and of the profiles, when the last backup was made, and up to when records from other phones were imported. Kept separately are taps on a notification or on the quick record button and snoozed reminders, with only the day, the time and internal numbers, until they are processed; for two days, the dose times you were already told are not ticked; and what that button shows: when a running episode started, the profiles' internal numbers and colours and, only if you allow it, their names. There are no other health records in these files.",
+  "settingsPrivacyTemporary": "Some copies are for a short time in the app's private temporary folder and are not encrypted: a video while it is recorded, waiting to be saved or watched; a photo while it is taken or viewed; and the PDF, Excel and CSV files you share or save. Shared files are deleted about 10 minutes later, the others right after use. If the app stops before that, they are deleted the next time it opens.",
+  "settingsPrivacyCloud": "The app is excluded from the phone's cloud backup. On iPhone the system treats this as a request, but without the key a copy cannot be read.",
+  "settingsPrivacyLeaves": "When data leave the phone",
+  "settingsPrivacyLeavesBody": "Only when you save, print or share a backup, report or table. From then on, whoever receives the file and the app you send it with are responsible for it.",
+  "settingsPrivacyPlainFiles": "Backups are encrypted with your password. PDF, Excel and CSV files are not encrypted.",
+  "settingsPrivacyErrors": "Error descriptions",
+  "settingsPrivacyErrorsBody": "The last three error descriptions are kept only on this phone, in an unencrypted file: the date, the type and place of the error in the code, the app version, the phone model and system, the language and the text size. There is nothing from the diary in them, and they do not enter backups. They leave the phone only if you send them from Feedback, and you can delete them there.",
+  "settingsPrivacyFeedback": "Feedback opens a letter in your own mail app, and only you can send it. We receive only what you send, together with your email address, and use it only to reply and fix the problem.",
+  "settingsPrivacyUndo": "After an import, the app keeps an encrypted copy of what the import changed, so that you can undo it. A backup opened from another app is copied for a short time to an internal folder, and the copy is deleted once the file is read or you decline. Nothing is imported that way until you review the file and confirm.",
+  "settingsPrivacyPin": "If you choose your own PIN, the PIN itself is not kept: the phone's secure storage holds only a value used to check it and the number of wrong attempts.",
+  "settingsPrivacyAccessVibration": "Vibration (Android): for the notifications.",
+  "settingsPrivacyVideo": "Videos of episodes and photos of medicine packages are kept in encrypted files in the app, not in the phone's gallery. They enter a backup only if you choose.",
+  "settingsPrivacyAccessCamera": "Camera: when you record a video of an episode or photograph a medicine package. Microphone: only for the video. Optional.",
+  "settingsPrivacyNotices": "Notifications",
+  "settingsPrivacyNoticesBody": "They never contain a person's name, and the condition shows only in the name of the app, “AHC Diary”. The phone keeps the waiting notifications outside the encrypted database: with the times and internal numbers. The medicine name is in them only if you allow it.",
+  "settingsPrivacyAccess": "Permissions",
+  "settingsPrivacyAccessNotices": "Notifications: for the reminders. Everything else works without them.",
+  "settingsPrivacyAccessAlarms": "Exact alarms (Android): so that medicine reminders come on time. Optional. Without them a reminder may be late, sometimes by an hour or more.",
+  "settingsPrivacyAccessRestart": "Start after a restart (Android): to set the reminders again.",
+  "settingsPrivacyAccessUnlock": "Fingerprint, face or phone code: the phone does the check and tells the app only yes or no.",
+  "settingsPrivacyDelete": "Deleting",
+  "settingsPrivacyDeleteBody": "“Delete profile” removes the profile and all its records from this phone for good. Only a mark with an internal number and the time stays, so that an old backup does not bring the profile back. A single deleted entry disappears from the screens, but stays in full, marked as deleted, on this phone and in encrypted backups. So do the earlier versions of corrected entries. Whoever has a backup and its password gets them too, for example a family member or a doctor. Only an episode moved to another profile leaves nothing behind. Uninstalling the app removes the diary from this phone. On iPhone the database key and the PIN may stay in the phone's secure storage; without the diary the key opens nothing, and the PIN is erased when a new diary starts. Files you have already saved or shared, and copies on other phones, are not affected.",
+  "settingsPrivacyLimits": "What it cannot protect",
+  "settingsPrivacyLimitsBody": "A phone with malicious software, an unlocked phone in someone else's hands when the diary lock is off, and a backup whose password someone knows. The print preview is a window of Android and can stay visible from the recent apps until you close it. Close it before you hand the phone to someone.",
+  "settingsPrintOpen": "Close the print preview before you hand the phone to someone: the diary lock does not cover it.",
+  "settingsPrivacyDate": "Last changed: 23 December 2026.",
+  "settingsFactorsCount": "{count, plural, =0{none is shown} =1{1 is shown} other{{count} are shown}}",
+  "@settingsFactorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsFactorsTitle": "Factors: {name}",
+  "@settingsFactorsTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsFactorAdded": "Added: {name}.",
+  "@settingsFactorAdded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsPinEntered": "{count} of {total} digits entered",
+  "@settingsPinEntered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsPinWait": "Too many wrong attempts. Nothing is deleted. You can try again at {time}.",
+  "@settingsPinWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsAboutVersion": "Version {version}",
+  "@settingsAboutVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "childWelcomeTitle": "Welcome",
+  "childWelcomeAdd": "Add a profile to get started",
+  "childWelcomeBody": "A name and date of birth are enough. Everything stays on this phone, with no account and no internet.",
+  "childHaveArchive": "I have a backup from another phone",
+  "childWelcomeNotice": "The diary records and shows what you enter. It does not diagnose and does not replace your doctor.",
+  "childEdit": "Edit",
+  "childListHint": "With one profile, Today shows no selector at the top. It appears when you add a second one.",
+  "childVariant": "Genetic variant",
+  "childVariantOptional": "optional",
+  "childFormHint": "A name and date of birth are enough. Risks, allergies and contacts go in the emergency card when you have time.",
+  "childDelete": "Delete profile",
+  "childDeleteTitle": "Delete this profile and all its records from this phone?",
+  "childDeleteBody": "This cannot be undone. Make a backup first.",
+  "childDeleteRunning": "An episode is running in this profile. It will be deleted too.",
+  "childDeleteBackup": "Make a backup",
+  "childDeleteForever": "Delete permanently",
+  "childDeleted": "The profile and its records have been deleted.",
+  "childDeleteError": "The profile was not deleted. Please try again.",
+  "childAdded": "The profile has been added.",
+  "childUndoHasRecords": "The profile already has records or changes and was kept. To remove it, use “Profiles”.",
+  "childSaved": "Saved.",
+  "childVariantExample": "e.g. ATP1A3, D801N",
+  "childListTitle": "Profiles",
+  "childAdd": "Add a profile",
+  "childAddTitle": "New profile",
+  "childEditTitle": "Profile details",
+  "childName": "Name",
+  "childBirthDate": "Date of birth",
+  "childNameMissing": "Enter the name.",
+  "childBirthDay": "Day",
+  "childBirthMonth": "Month",
+  "childBirthYear": "Year",
+  "childBirthDateHint": "In numbers, the year with four digits.",
+  "childBirthDateInvalid": "There is no such date, it is in the future, or it is more than 120 years ago.",
+  "childBirthDateMissing": "Enter the day, month and year of birth.",
+  "childPrivacy": "The name stays on this phone. It is never shown in notifications.",
+  "childNone": "No profiles added yet.",
+  "childSwitcher": "Profile",
+  "childDiscardTitle": "Leave without saving?",
+  "childDiscardBody": "What you changed here will be lost.",
+  "childDiscardLeave": "Leave",
+  "childDiscardStay": "Keep editing",
+  "databaseMissingTitle": "The diary was not found",
+  "databaseMissingBody": "A diary has been kept on this phone, but its file is not here now. The app has not deleted it.",
+  "databaseMissingAdvice": "Restart the phone and try again. If you have a backup, import it. A new diary starts empty.",
+  "databaseMissingImport": "Import a backup",
+  "databaseMissingNew": "Start a new diary",
+  "databaseMissingNewTitle": "Start an empty diary?",
+  "databaseMissingNewBody": "If the old file turns up later, the app will no longer use it.",
+  "databaseErrorFull": "There is no free space on the phone. Free up some space and try again.",
+  "databaseErrorRead": "The phone could not read or write the diary file.",
+  "databaseErrorTitle": "The diary could not be opened",
+  "databaseErrorKept": "The app has not deleted or overwritten anything. The diary file is still on this phone.",
+  "databaseErrorFeedback": "Write to us about this",
+  "databaseErrorKeyMissing": "The key that unlocks the diary is missing from the secure storage of this phone.",
+  "databaseErrorKeyUnavailable": "The secure storage of this phone did not respond. Unlock the phone and try again.",
+  "databaseErrorCannotRead": "The diary file cannot be read with the saved key.",
+  "databaseErrorNoEncryption": "Encryption is not available in this version of the app, so the diary was not opened.",
+  "databaseErrorOther": "An unexpected error occurred while opening the diary.",
+  "databaseErrorAdvice": "Do not uninstall the app: that would delete the records. Restart the phone and try again.",
+  "childEpisodeRunning": "episode in progress",
+  "dayStatusDiffers": "The answers differ",
+  "dayStatusWho": "{who}: {answer}",
+  "@dayStatusWho": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      },
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "dayStatusYou": "You",
+  "dayStatusOther": "Another phone",
+  "dayStatusChoose": "Choose which one stays. The other answer is kept in its own entry.",
+  "dayStatusDecided": "You have chosen: {answer}.",
+  "@dayStatusDecided": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "dayStatusKeep": "Keep “{answer}”",
+  "@dayStatusKeep": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "dayLaneOther": "Seizure, other",
+  "dayLanesEmpty": "No recorded episodes",
+  "dayLanesAbout": "about {value}",
+  "@dayLanesAbout": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "dayLanesUnknownEnd": "end time unknown",
+  "dayLanesItem": "{type}, {time}, {duration}",
+  "@dayLanesItem": {
+    "description": "For screen readers: type, start time, duration",
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "bodyLabel": "Affected body parts",
+  "bodyLeftMark": "left",
+  "bodyRightMark": "right",
+  "bodyFrontHint": "The figure faces you: left and right are the person's own, not yours.",
+  "bodyLeftSide": "Left side",
+  "bodyRightSide": "Right side",
+  "bodyBothSides": "Both sides",
+  "bodyNotRecorded": "body part not recorded",
+  "enumEpisodePlegia": "Plegia",
+  "enumEpisodeDystonia": "Dystonia",
+  "enumEpisodeMixed": "Mixed",
+  "enumEpisodeSeizure": "Seizure",
+  "enumEpisodeEyes": "Eyes",
+  "enumEpisodeUnknown": "Not sure",
+  "enumEpisodeOther": "Other",
+  "enumEpisodePlegiaHint": "floppy, weak",
+  "enumEpisodeDystoniaHint": "stiff, twisted",
+  "enumEpisodeMixedHint": "both",
+  "enumEpisodeSeizureHint": "jerking, unresponsive",
+  "enumEpisodeEyesHint": "flickering, darting",
+  "enumEpisodeUnknownHint": "decide later",
+  "enumSeverityMild": "Mild",
+  "enumSeverityModerate": "Moderate",
+  "enumSeveritySevere": "Severe",
+  "enumSeverityCannotTell": "Can't tell",
+  "enumSeverityMildHint": "can do some usual things",
+  "enumSeverityModerateHint": "stops, but swallows and can be calmed",
+  "enumSeveritySevereHint": "can't swallow or speak, or severe pain",
+  "enumBodyFace": "face",
+  "enumBodyRightArm": "right arm",
+  "enumBodyLeftArm": "left arm",
+  "enumBodyTrunk": "trunk",
+  "enumBodyRightLeg": "right leg",
+  "enumBodyLeftLeg": "left leg",
+  "enumStateWeakness": "Weakness through the day",
+  "enumStateStiffness": "Stiffness through the day",
+  "enumGradeNone": "None",
+  "enumGradeMild": "Mild",
+  "enumGradeModerate": "Moderate",
+  "enumGradeSevere": "Severe",
+  "enumGradeMildHint": "moves, but weaker",
+  "enumGradeModerateHint": "hard to use it",
+  "enumGradeSevereHint": "can't use it",
+  "enumDayPartMorning": "Morning",
+  "enumDayPartAfternoon": "Afternoon",
+  "enumDayPartEvening": "Evening",
+  "enumDayPartAll": "All day",
+  "enumOverallMuchWorse": "Much worse",
+  "enumOverallWorse": "Worse",
+  "enumOverallSlightlyWorse": "A little worse",
+  "enumOverallUsual": "Usual",
+  "enumOverallSlightlyBetter": "A little better",
+  "enumOverallBetter": "Better",
+  "enumOverallMuchBetter": "Much better",
+  "enumLevelWorse": "Worse",
+  "enumLevelUsual": "Usual",
+  "enumLevelBetter": "Better",
+  "enumFactorWater": "Bath, water",
+  "enumFactorEmotion": "Excitement, stress",
+  "enumFactorTemperature": "Hot or cold",
+  "enumFactorExertion": "Exertion",
+  "enumFactorTiredness": "Tired, little sleep",
+  "enumFactorLight": "Bright light",
+  "enumFactorIllness": "Illness, fever",
+  "enumFactorTravel": "Travel, change",
+  "enumFactorFood": "Food, missed meal",
+  "enumFactorNoise": "Noise, crowds",
+  "enumFactorMedicineOrProcedure": "New medicine or procedure",
+  "enumFactorPainOrConstipation": "Pain or constipation",
+  "enumFactorRoutineChange": "Change of routine",
+  "enumFactorMenstruation": "Menstruation",
+  "enumFactorAlcohol": "Alcohol",
+  "enumIntakeGiven": "Given",
+  "enumIntakePartly": "Partly",
+  "enumIntakeMissed": "Missed",
+  "enumIntakeVomited": "Vomited",
+  "enumIntakeLater": "Later",
+  "enumIntakeUnknown": "Not sure",
+  "enumCategoryMedicine": "Medicine",
+  "enumCategorySupplement": "Supplement",
+  "enumCategoryCbd": "CBD, oil",
+  "enumCategoryDiet": "Diet, food",
+  "enumCategoryOxygen": "Oxygen",
+  "enumCategoryMeasure": "Other measure",
+  "enumCategoryOther": "Other",
+  "enumUnitMg": "mg",
+  "enumUnitMl": "ml",
+  "enumUnitMcg": "µg",
+  "enumUnitG": "g",
+  "enumUnitIu": "IU",
+  "enumUnitDrops": "drops",
+  "enumUnitTablets": "tabs.",
+  "enumUnitCapsules": "caps.",
+  "enumRouteMouth": "by mouth",
+  "enumRouteCheek": "in the cheek (buccal)",
+  "enumRouteNose": "in the nose (nasal)",
+  "enumRouteRectal": "rectal",
+  "enumRouteTube": "by feeding tube",
+  "enumRouteInhaled": "inhaled",
+  "enumRouteOther": "other",
+  "enumChangeStarted": "started",
+  "enumChangeStopped": "stopped",
+  "enumChangeDose": "new dose",
+  "enumChangeTime": "new time",
+  "enumChangeDays": "new days",
+  "enumBeforeNothing": "Nothing special",
+  "enumBeforeUnknown": "Not sure",
+  "enumEndExact": "Exact end",
+  "enumEndApproximate": "Approximate end",
+  "enumEndUnknown": "End not seen",
+  "enumPlaceHome": "At home",
+  "enumPlaceAway": "Away from home",
+  "enumOriginOwn": "My profile",
+  "enumOriginPatient": "Patient",
+  "enumObservationTemperature": "Temperature",
+  "enumObservationOxygenSaturation": "Oxygen saturation",
+  "enumObservationPulse": "Pulse",
+  "enumObservationWeight": "Weight",
+  "enumObservationSymptom": "Symptom or side effect",
+  "enumObservationSkillLost": "Lost skill",
+  "enumObservationSkillGained": "New skill",
+  "enumObservationProcedure": "Procedure or anaesthesia",
+  "enumObservationEcg": "ECG",
+  "enumObservationEeg": "EEG",
+  "enumObservationVisit": "Doctor's visit",
+  "enumObservationOther": "Other",
+  "enumAttachmentVideo": "Video",
+  "enumAttachmentPhoto": "Photo",
+  "enumChangeOther": "other change",
+  "setupTitle": "Setup",
+  "setupStep": "Step {step} of {total}",
+  "@setupStep": {
+    "placeholders": {
+      "step": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "setupProfileHint": "Once you save it, the diary is ready. A few short steps follow and each can be skipped.",
+  "setupSaveContinue": "Save and continue",
+  "setupSaveStart": "Save and set up step by step",
+  "setupStart": "Set up step by step",
+  "setupFinishTitle": "Finish the setup",
+  "setupFinishHint": "step by step",
+  "setupFinishBody": "Next: {step}. What you have entered so far is saved.",
+  "@setupFinishBody": {
+    "placeholders": {
+      "step": { "type": "String" }
+    }
+  },
+  "setupResume": "Continue",
+  "setupHide": "Do not show again",
+  "setupHidden": "It stays in “More”.",
+  "setupLater": "Finish later",
+  "setupNext": "Next",
+  "setupSkip": "Skip",
+  "setupTreatment": "Treatment taken regularly",
+  "setupTreatmentBody": "Medicines, supplements, CBD oil, diet. Add them one by one, exactly as prescribed. Doses are then marked with one tap in “Today”.",
+  "setupAdd": "Add",
+  "setupAddMore": "Add another",
+  "setupTakesNothing": "Takes nothing",
+  "setupTakesNothingMarked": "Answered: takes nothing.",
+  "setupAnswerLater": "Later",
+  "setupReminders": "Dose reminders",
+  "setupRemindersBody": "The reminder comes at the times you entered. The dose can be marked right from the notification.",
+  "setupAccessWhy": "A reminder needs permission from the phone.",
+  "setupAccessHow": "After you tap, the phone asks whether the app may show notifications. They are only for reminders; there are no ads.",
+  "setupNamesHidden": "The name of the medicine is not shown in the notification unless you allow it in “Settings”.",
+  "setupEpisode": "During an episode",
+  "setupEpisodeBody": "Enter only what the doctor has prescribed for an episode. It appears as a button during the episode and on the emergency card. The app does not suggest a medicine, a dose or when to give it.",
+  "setupEpisodePlan": "From the doctor's plan",
+  "setupPhones": "Phone numbers for the emergency card",
+  "setupPhonesNone": "No phone numbers entered yet.",
+  "setupPhonesEdit": "Add or change a phone number",
+  "setupDetails": "What else to track",
+  "setupDetailsBody": "Episodes, the daily entry and the treatment are already tracked. This is optional. Turn on only what you need: fewer fields are easier to fill in.",
+  "setupDetailsCount": "{count} of {total}",
+  "@setupDetailsCount": {
+    "placeholders": {
+      "count": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "setupDetailsChoose": "Choose one by one",
+  "setupDetailsTreatment": "The fields for the treatment are there too: dosage form, drops in 1 ml, expiry date, who gave the dose, a photo.",
+  "setupGroupEffects": "Side effects and skills",
+  "setupGroupEffectsHint": "what you noticed and since when",
+  "setupGroupWellbeing": "Tiredness, pain and falls",
+  "setupGroupWellbeingHint": "questions in the daily entry",
+  "setupGroupEating": "Eating and digestion",
+  "setupGroupEatingHint": "choking, vomiting and bowel movements",
+  "setupGroupMeasurements": "Measurements with a device",
+  "setupGroupMeasurementsHint": "temperature, saturation, pulse and weight",
+  "setupGroupVisits": "Visits and tests",
+  "setupGroupVisitsHint": "doctor visits, ECG and EEG, procedures",
+  "setupGroupEpisodes": "More about episodes",
+  "setupGroupEpisodesHint": "response, colour, breathing, where it happened and more",
+  "setupDailyBody": "The daily entry takes under a minute. With it, reports show the calm days too, not only the episodes.",
+  "setupQuick": "Quick entry from the lock screen",
+  "setupQuickBody": "An episode is recorded with one tap, without looking for the app. Details are added later.",
+  "setupData": "Keeping the data safe",
+  "setupDataBody": "The records are only on this phone. There is no account and nothing is sent. If the phone breaks or is lost, they can only come back from a backup: it is made from “More”.",
+  "setupDone": "Done",
+  "setupDoneBody": "The diary is ready. Everything can be changed at any time.",
+  "setupToToday": "Go to “Today”",
+  "setupNotSet": "not set up",
+  "setupEntered": "entered: {count}",
+  "@setupEntered": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "setupPhonesCount": "phone numbers: {count}",
+  "@setupPhonesCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "setupOnCount": "turned on: {count}",
+  "@setupOnCount": {
+    "placeholders": {
+      "count": { "type": "int" }
+    }
+  },
+  "setupTakesNothingAnswer": "takes nothing, as you answered",
+  "setupOn": "turned on",
+  "setupNoAccess": "notifications are not allowed",
+  "setupDailyAt": "every day at {time}",
+  "@setupDailyAt": {
+    "placeholders": {
+      "time": { "type": "String" }
+    }
+  },
+  "setupQuickCheck": "check that it shows on the screen",
+  "setupLockOn": "the lock is on",
+  "setupBackupOn": "there is a backup reminder",
+  "setupWhere": "Where: {place}",
+  "@setupWhere": {
+    "placeholders": {
+      "place": { "type": "String" }
+    }
+  },
+  "setupInTreatment": "“Treatment”",
+  "setupInSettings": "“More”, “Settings”",
+  "setupInEpisode": "“Treatment” and “Emergency card”",
+  "setupInDetails": "“More”, “Details”",
+  "setupInQuick": "“More”, “Lock screen”",
+  "setupInData": "“More”, “Settings” and “Backup”",
+  "detailsTemperatureHint": "if you take it during illness or an episode",
+  "detailsPulseHint": "if you have a device",
+  "detailsWeightHint": "also shown on the emergency card",
+  "detailsFatigueHint": "how strong it was during the day",
+  "detailsPainHint": "how strong it was during the day",
+  "detailsFallsHint": "number for the day",
+  "detailsBowelMovementHint": "whether it happened during the day",
+  "detailsVomitingHint": "whether it happened during the day",
+  "detailsFormHint": "tablets, drops, solution and others",
+  "detailsExpiresHint": "for each product in the treatment",
+  "detailsMissedReasonHint": "the reason stays with the dose",
+  "detailsGivenByHint": "if several people give the medicines",
+  "detailsEpisodeRespondsHint": "whether there is a response during the episode",
+  "detailsEpisodeColourChangeHint": "of the skin or lips",
+  "detailsEpisodeBreathingPauseHint": "whether breathing stopped",
+  "detailsEpisodeStridorHint": "noise on breathing in during the episode",
+  "detailsEpisodeSwallowingHint": "separately from trouble breathing",
+  "detailsEpisodeOwnTypeHint": "your own name, when the kinds are not enough",
+  "detailsEpisodeSeriesHint": "one entry for many in a row",
+  "detailsEpisodeContinuationHint": "when the episode returns after waking",
+  "detailsEpisodePlaceHint": "at home or elsewhere",
+  "detailsEpisodeDoctorConfirmedHint": "the doctor's answer, separate from your opinion",
+  "detailsEpisodeBackToUsualHint": "and after how long"
+}

@@ -1,0 +1,6 @@
+/* Името под иконата и над известията. */
+"CFBundleDisplayName" = "AHC Diary";
+"CFBundleName" = "AHC Diary";
+"NSFaceIDUsageDescription" = "To unlock the diary.";
+"NSCameraUsageDescription" = "To record a video of an episode or photograph a medicine package. They are kept in the app and enter a backup only if you choose.";
+"NSMicrophoneUsageDescription" = "To record sound with the video of an episode.";

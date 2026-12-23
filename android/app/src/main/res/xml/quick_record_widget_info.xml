@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- keyguard: дали заключеният екран приема
+     widget, решава производителят на телефона.
+     Началният вид е празна рамка: нарисуван бутон, който още не записва, лъже. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="180dp"
+    android:minHeight="110dp"
+    android:minResizeWidth="110dp"
+    android:minResizeHeight="48dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="2"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:initialLayout="@layout/quick_record_widget"
+    android:initialKeyguardLayout="@layout/quick_record_widget"
+    android:previewLayout="@layout/quick_record_preview"
+    android:previewImage="@drawable/quick_record_icon"
+    android:description="@string/quick_record_description"
+    android:widgetCategory="home_screen|keyguard" />
