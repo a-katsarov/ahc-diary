@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Създава се от tool/icon/make_icons.py. -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
-    <gradient android:angle="270" android:startColor="#125C7F" android:endColor="#0B3447"/>
+    <solid android:color="#0B3447"/>
 </shape>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/icon.webp" width="128" height="128" alt="The AHC Diary icon: a white notebook with a coral bookmark ribbon on a dark blue background">
+  <img src="docs/images/icon.webp" width="128" height="128" alt="The AHC Diary icon: a white notebook with a red bookmark ribbon on a dark blue background">
 </p>
 
 <h1 align="center">AHC Diary</h1>
